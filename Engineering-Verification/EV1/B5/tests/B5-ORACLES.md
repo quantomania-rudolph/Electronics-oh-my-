@@ -1,0 +1,36 @@
+# Independent B5 oracle freeze
+
+Baseline worker 19b14850dfa8b2ecaa99857170e8a1a0f55fd292, integration cc56343528b622cbf698c7c287d6093201a84daa. Expected outcomes below were fixed before opening B5 implementation or executing the candidate, using Phase B plan B5, study S8/S9, B5 public interface handoff and accepted B1–B4 fixture contracts.
+
+| Case | Authored inputs and expected observations |
+| --- | --- |
+| Scoped supply windows | TPS54302 IC 4.5–28 V recommended and −0.3–30 V absolute maximum. EVM 8–28 V. At 6 V IC raw PASS and EVM raw FAIL. At 29 V IC recommended FAIL and separately labeled stress predicate PASS. Wrong component evidence cannot give verified PASS. |
+| Shared bus and boundary | Synthetic ideal battery supplies DRV8876EVM and TPS54302EVM on shared rail and return, reusing the B4 documented pair. VM 4.5–37 V and VIN 8–28 V independently. [8,28] V raw PASS both, [7,8] V driver PASS and buck UNKNOWN (possible violation), [6,7] V driver PASS and buck FAIL. 8 V strict buck FAIL, inclusive PASS. Provisional topology remains blocked. |
+| Uncertain threshold | Using a separate synthetic threshold [1.6,1.8] A, a demand at 1.6 A proves inclusive at-most, 1.7 A is indeterminate and 1.9 A certainly fails. The 1.7 A point is not an uncertain manufacturer threshold. |
+| Obligations | Only the exact B1 owner/scope/revision and required typed role mapping can discharge a bound invariant. Missing check, wrong owner, wrong revision, or omitted required role must block. B3 bound but uncomputed relation must block. A computed B4 exploratory value cannot be a verified B5 demand under the published scoped interface. |
+| Coverage and evidence | False guard emits N/A, unknown guard blocks. Approved stub/N/A can record reviewed disposition without changing raw verdict or frozen gate. An absent expected output/state read/check and absent source evidence stay visible; an unresolved requested item must route to its exact blocked owners, with unmapped missing-check evidence visible to review. |
+| Change and replay | Canonical repeat and semantic-order permutations are byte-identical. Changing source identity with equal numbers or changing topology invalidates exact override, even if the comparison still fails. Approved noncritical exception leaves raw FAIL intact. Dedupe identical logical needs and union blocked paths, idempotently replay exact event; reject ambiguous event ID, premature follow-up, duplicate send; reply stops future follow-up. Compare UTC three-day boundary. |
+| Deliberate mutants | Introduce isolated sign/equality, interval-overlap, invariant identity, staleness and request timing mutations. Require independent assertions detecting each divergence. |
+
+TI TPS54302 SLVSDG6C printed p4 §§5.1 and 5.3, TPS54302EVM-716 SLVUAP9B printed p2 §§1.1–1.2, DRV8876EVM SLVUBG7C printed pp1 and 3. The DRV EVM guide p1 cautions 1.7 A continuous each channel at 25 °C for extended operation vs 3.5 A peak. All synthetic circuit demands and approvals are contract fixtures, and no raw PASS is physical qualification.
+
+## Observations at the frozen worker head
+
+The four worker implementation/test blobs in the execution checkout matched GitHub at `19b14850dfa8b2ecaa99857170e8a1a0f55fd292`. All 14 private PDF files matched manifest signature, byte count and SHA-256. The audit directly used the two EVM guides above and the B1/B3 bare IC source chain. Additional independently checked rows: TI DRV8876 SLVSDS7B p4 §6.3 VM 4.5–37 V (SHA-256 `0e7682bd43a3366f7de81c7bec3e1ce719d88e2fd9b6396997873fd25ecb591a`), TI ADS1115 SBAS444E p4 §5.3 VDD 2–5.5 V to GND (`eefff4d412ce2dcd7e659f47238edc9b2fa02e5971f2625af730502033701834`), and TPS54302 IC (`d81679ba6ba0a366e372ff8184c4e4b6c20383bdad41c90d636b75d097ae51b8`). DRV8876EVM (`a51d0e2b9375c7cdbc41fc628c1086a8709e9a63ca5929afb5a33dd7424be0ef`) and TPS54302EVM (`6b899344dda01d5cc4ddc729b98d11525e66b849a8dd6a6c50e2544a547ce18e`) remain board-level ratings. The two unique multi-component fixture architectures are the motor/buck EVM shared bus and the bare motor/buck common supply with independently supplied control ADC. Rail sweeps, stress-class and review mutations reuse those architectures. The ADC check evaluates the supply pin exclusively. The synthetic threshold is not a manufacturer uncertainty claim. No physical validation, circuit simulation or qualified design is asserted.
+
+The expected raw verdicts, scope poisons, exact invariant obligations, bound-but-uncomputed relation, false guard and stub dispositions, locally blocked evidence lookup, canonical order/repeat, review staleness, and queue replay/timing all passed. A B4-derived exploratory demand with an explicit requirement returns ERROR `WRONG_REQUIREMENT_BINDING`; without one it returns UNKNOWN `UNREVIEWED_DEMAND`. Both are safe under the scoped handoff. Evaluation of an approved derived envelope requires the future lineage/proof interface described there. The main case for expansion is that a derating or coupled limit cannot generally be represented as a direct fact plus an authored envelope without hiding its provenance.
+
+### Reproduced blockers
+
+1. `report_requests` at operations.py:211 enumerates only UNKNOWN check and unbound obligation paths. The report visibly and correctly blocks four other active coverage gaps, but the operational queue returns no items for the unchecked requirement, unconsumed required scenario condition, missing required output or missing required manifest check. Each subtest expected a blocked path naming the exact affected target and observed `[]`. Route discoverable B1 requests by exact blocked paths and emit deduplicated unset owner-review entries for unmapped active gaps. These entries are not automatic supplier requests. Preserve deliberate stubs separately.
+2. `Report` at checks.py:433 is publicly replaceable and `review_dispositions` at operations.py:26 trusts the supplied report. Changing PASS to FAIL and the diagnostic to VIOLATION_PROVED while retaining both digests changes an exact note from INELIGIBLE to APPROVED. The original report is unaffected. The review entry point has accepted an altered artifact under the genuine identity. Restrict report construction or validate immutable report integrity on intake and reject altered reports. This test does not assume externally authenticated reviewer identities.
+
+At the exact worker head, the focused independent run counted 14 methods, 12 passed and two failed. The full changed B5 run counted 48 methods, 46 passed and the same two failed. The runner reports five assertion failures because four missing-path subtests fail independently. No accumulated suite was run. Six isolated implementation mutations were detected by their targeted passing-baseline methods: inclusive-to-strict, overlap-to-PASS, favorable threshold endpoint, missing invariant-owner protection, ignored review subject digest, and early follow-up.
+
+```sh
+python Engineering-Verification/EV1/run_contract_tests.py B5 --pattern 'test_independent_b5.py'
+python Engineering-Verification/EV1/run_contract_tests.py B5
+python Engineering-Verification/EV1/B5/tests/check_b5_mutations.py
+```
+
+Audit disposition at this head is BLOCKED pending regressions passing against a corrected worker candidate. Preserve the original freeze commit `fbc8e73a961f45b61d587c7a4797bd9f50878ee5`.

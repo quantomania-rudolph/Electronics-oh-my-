@@ -1,0 +1,142 @@
+[
+  {
+    "id": "drv8876",
+    "url": "https://www.ti.com/lit/ds/symlink/drv8876.pdf",
+    "resolved_url": "https://www.ti.com/lit/ds/symlink/drv8876.pdf",
+    "bytes": 2266401,
+    "sha256": "0e7682bd43a3366f7de81c7bec3e1ce719d88e2fd9b6396997873fd25ecb591a",
+    "status": "retrieved",
+    "revision": "SLVSDS7B",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "tps54302",
+    "url": "https://www.ti.com/lit/ds/symlink/tps54302.pdf",
+    "resolved_url": "https://www.ti.com/lit/ds/symlink/tps54302.pdf",
+    "bytes": 2316963,
+    "sha256": "d81679ba6ba0a366e372ff8184c4e4b6c20383bdad41c90d636b75d097ae51b8",
+    "status": "retrieved",
+    "revision": "SLVSDG6C",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "ina226",
+    "url": "https://www.ti.com/lit/ds/symlink/ina226.pdf",
+    "resolved_url": "https://www.ti.com/lit/ds/symlink/ina226.pdf",
+    "bytes": 1516957,
+    "sha256": "d47ac326aebaaa45c5502c2a1000c8441e37808e8d3a0c961f8349827e705dcb",
+    "status": "retrieved",
+    "revision": "SBOS547C",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "tps7a20",
+    "url": "https://www.ti.com/lit/ds/symlink/tps7a20.pdf",
+    "resolved_url": "https://www.ti.com/lit/ds/symlink/tps7a20.pdf",
+    "bytes": 8987733,
+    "sha256": "c01cf6ec61df34b6f42d989b25dd16a5aa8c0d080a528a900bdaa1a062158554",
+    "status": "retrieved",
+    "revision": "SBVS338H",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "lm74700-q1",
+    "url": "https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf",
+    "resolved_url": "https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf",
+    "bytes": 2657068,
+    "sha256": "e16b3a8c0023201fafa5825436f5f2dd6f885b92b84e65602b3f50d741c58b6f",
+    "status": "retrieved",
+    "revision": "SNOSD17G",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "tps25947",
+    "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+    "resolved_url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+    "bytes": 5316794,
+    "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+    "status": "retrieved",
+    "revision": "SLVSFC9C",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "drv8871",
+    "url": "https://www.ti.com/lit/ds/symlink/drv8871.pdf",
+    "resolved_url": "https://www.ti.com/lit/ds/symlink/drv8871.pdf",
+    "bytes": 1582709,
+    "sha256": "09de551aa0c6d090fd14b000634cfd894d782a050eed13110fe2eb10f1b548bf",
+    "status": "retrieved",
+    "revision": "SLVSCY9B",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "iso1042",
+    "url": "https://www.ti.com/lit/ds/symlink/iso1042.pdf",
+    "resolved_url": "https://www.ti.com/lit/ds/symlink/iso1042.pdf",
+    "bytes": 2508181,
+    "sha256": "6b8f06c3db2e7bd8f5febd6b1b60b94614f3bc1571528be9dcc6df7a7fd6623e",
+    "status": "retrieved",
+    "revision": "SLLSF09F",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "sn65hvd230",
+    "url": "https://www.ti.com/lit/ds/symlink/sn65hvd230.pdf",
+    "resolved_url": "https://www.ti.com/lit/ds/symlink/sn65hvd230.pdf",
+    "bytes": 812033,
+    "sha256": "e98fc0c59168c035d7958111924dae7e21e46ab45bdfd6400aef048299d6d716",
+    "status": "retrieved",
+    "revision": "SLOS346O",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "ads1115",
+    "url": "https://www.ti.com/lit/ds/symlink/ads1115.pdf",
+    "resolved_url": "https://www.ti.com/lit/ds/symlink/ads1115.pdf",
+    "bytes": 2654255,
+    "sha256": "eefff4d412ce2dcd7e659f47238edc9b2fa02e5971f2625af730502033701834",
+    "status": "retrieved",
+    "revision": "SBAS444E",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "tps54302evm",
+    "url": "https://www.ti.com/lit/ug/slvuap9b/slvuap9b.pdf",
+    "resolved_url": "https://www.ti.com/lit/ug/slvuap9b/slvuap9b.pdf",
+    "bytes": 1668373,
+    "sha256": "6b899344dda01d5cc4ddc729b98d11525e66b849a8dd6a6c50e2544a547ce18e",
+    "status": "retrieved",
+    "revision": "SLVUAP9B",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "drv8876evm",
+    "url": "https://www.ti.com/lit/ug/slvubg7c/slvubg7c.pdf",
+    "resolved_url": "https://www.ti.com/lit/ug/slvubg7c/slvubg7c.pdf",
+    "bytes": 1359470,
+    "sha256": "a51d0e2b9375c7cdbc41fc628c1086a8709e9a63ca5929afb5a33dd7424be0ef",
+    "status": "retrieved",
+    "revision": "SLVUBG7C",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "st-stps5l60",
+    "url": "https://www.st.com/resource/en/datasheet/stps5l60.pdf",
+    "resolved_url": "https://www.st.com/resource/en/datasheet/stps5l60.pdf",
+    "bytes": 485990,
+    "sha256": "91f17d1a6b98410593b9065df4c4f75e77dccc9ef9a482f83d08b4f56013d297",
+    "status": "retrieved",
+    "revision": "see PDF revision history",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  },
+  {
+    "id": "vishay-1n5819",
+    "url": "https://www.vishay.com/docs/88525/1n5817.pdf",
+    "resolved_url": "https://www.vishay.com/docs/88525/1n5817.pdf",
+    "bytes": 70784,
+    "sha256": "4465c825da3be36cc8a180c252d5d80e7651d9dc237cd3d09822a759f39c970b",
+    "status": "retrieved",
+    "revision": "2020-07-01",
+    "redistribution": "not authorized; original PDF retained in private local staging only"
+  }
+]
