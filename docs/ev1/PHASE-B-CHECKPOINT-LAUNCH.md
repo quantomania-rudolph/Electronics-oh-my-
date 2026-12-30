@@ -1,5 +1,7 @@
 # EV1 Phase B — datasheet-backed checkpoint launch packet
 
+> **Founder correction — launch [B6 implementation worker](B6-IMPLEMENTATION-WORKER.md) FIRST.** The larger fixture workers A/B do not launch until B6 is built, independently audited and accepted. This supersedes all earlier prepare-now language in this packet; after B6 acceptance follow the fixture/audit roles below.
+
 **Founder-authorized preparation, 2026-12-30 (America/Chicago).** This is a plan and role contract, not executed validation. B5 accepted in Roofing-robot PR #173 (merge `b8ee6199b87c3023dbe477ac27efa8b91bed4f64`). B6 was launched; verify its actual acceptance and commit before running the checkpoint. Do not infer success from this packet. The evidence/validation home is this Electronics-oh-my- repository; the accepted EV1 engine currently lives in the Roofing-robot integration branch. Pin the accepted B6 commit; don't fork or silently migrate the engine. No EV2 electrical invariant catalog, EV2.5 ngspice run, EV3 extraction system, STEP/CAD, or physical qualification in this checkpoint.
 
 ## Coordinator launcher (paste to Dot)
