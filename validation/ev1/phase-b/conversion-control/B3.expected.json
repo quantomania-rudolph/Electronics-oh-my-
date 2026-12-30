@@ -1,0 +1,44 @@
+{
+  "gold": {
+    "bounds": {
+      "observed_vcc": [
+        "5",
+        "5"
+      ]
+    },
+    "calculation": "5 in VCC window; 3.3 in VIO window; 120\u2225120=60 \u03a9 by hand, outside engine checks",
+    "checks": {
+      "vcc": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ],
+      "vio": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ]
+    },
+    "gate": "BLOCKED",
+    "qualification": "not_evaluated"
+  },
+  "poison": {
+    "bounds": {
+      "observed_vcc": [
+        "33/10",
+        "33/10"
+      ]
+    },
+    "calculation": "3.3 below VCC minimum; 5 lies in VIO window. No MCU interface safety conclusion.",
+    "checks": {
+      "vcc": [
+        "FAIL",
+        "VIOLATION_PROVED"
+      ],
+      "vio": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ]
+    },
+    "gate": "BLOCKED",
+    "qualification": "not_evaluated"
+  }
+}

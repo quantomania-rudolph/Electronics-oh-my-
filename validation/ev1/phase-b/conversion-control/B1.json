@@ -1,0 +1,328 @@
+{
+  "b6": {
+    "expected": "Lossless semantic round trip; reject unknown version and changed source/adapter lock.",
+    "input_revision": 1,
+    "prepared_input": "gold and poison declarative sections; B6 wire mapping pending",
+    "status": "API_UNAVAILABLE"
+  },
+  "design_id": "cp.conversion.1",
+  "evidence_class": "authentic_component_backed",
+  "family": "B1",
+  "gold": {
+    "checks": {
+      "adjustment": {
+        "component": "converter",
+        "demand": "target",
+        "limit": "adjust",
+        "predicate": "within",
+        "revision": 1
+      },
+      "input": {
+        "component": "converter",
+        "demand": "vin",
+        "limit": "vin_range",
+        "predicate": "within",
+        "revision": 1
+      }
+    },
+    "description": "Vertical DIN mount, 25 \u00b0C, below 2000 m, 24 V input, nominal 5 V adjustment, 2 A resistive target (10 W ideal). Keep input and output returns separate. Startup, installation and ripple excluded.",
+    "facts": {
+      "adjust": {
+        "bounds": [
+          "4.5",
+          "5.5"
+        ],
+        "component": "converter",
+        "conditions": "Static adjustment capability only at authored context",
+        "document": "DDR-30-SPEC.PDF",
+        "locator": "PDF p2 OUTPUT voltage adjustment row",
+        "property": "VADJ",
+        "unit": "V",
+        "variant": "DDR-30G-5"
+      },
+      "vin_range": {
+        "bounds": [
+          "9",
+          "36"
+        ],
+        "component": "converter",
+        "conditions": "24 V nominal avoids low-line derating; thermal context declared",
+        "document": "DDR-30-SPEC.PDF",
+        "locator": "PDF p2 INPUT voltage range / note 4",
+        "property": "VIN",
+        "unit": "V",
+        "variant": "DDR-30G-5"
+      }
+    },
+    "label": "DDR-30G-5",
+    "missing_information": {},
+    "nets": {
+      "in_pos": {
+        "domain": "power",
+        "endpoints": [
+          "source.p:source:n",
+          "converter.vin:load:in0"
+        ]
+      },
+      "in_ref": {
+        "domain": "power",
+        "endpoints": [
+          "source.n:return",
+          "converter.in0:return"
+        ]
+      },
+      "out_pos": {
+        "domain": "power",
+        "endpoints": [
+          "converter.out:source:out0",
+          "load.p:load:n"
+        ]
+      },
+      "out_ref": {
+        "domain": "power",
+        "endpoints": [
+          "converter.out0:return",
+          "load.n:return"
+        ]
+      }
+    },
+    "parts": {
+      "converter": "DDR-30G-5",
+      "load": "5 V resistive bank",
+      "source": "ideal 24 V supply"
+    },
+    "relations": {
+      "load_power": {
+        "operation": "power_vi",
+        "reads": {
+          "current": "current",
+          "voltage": "target"
+        },
+        "revision": 1,
+        "writes": {
+          "power": "modeled_power"
+        }
+      }
+    },
+    "required_outputs": [
+      "modeled_power"
+    ],
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions."
+    },
+    "unbound_evidence": {
+      "ddr.6a": "PDF p2 rated current 6 A; no system/thermal qualification inferred"
+    },
+    "values": {
+      "current": {
+        "bounds": [
+          "2",
+          "2"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "modeled_power": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "W"
+      },
+      "target": {
+        "bounds": [
+          "5",
+          "5"
+        ],
+        "component": "converter",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "vin": {
+        "bounds": [
+          "24",
+          "24"
+        ],
+        "component": "converter",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "observed": null,
+  "oracle_basis": "Independent hand arithmetic and document applicability",
+  "poison": {
+    "checks": {
+      "adjustment": {
+        "component": "converter",
+        "demand": "target",
+        "limit": "adjust",
+        "predicate": "within",
+        "revision": 1
+      },
+      "input": {
+        "component": "converter",
+        "demand": "vin",
+        "limit": "vin_range",
+        "predicate": "within",
+        "revision": 1
+      }
+    },
+    "description": "Vertical DIN mount, 25 \u00b0C, below 2000 m, 24 V input, nominal 5 V adjustment, 2 A resistive target (10 W ideal). Keep input and output returns separate. Startup, installation and ripple excluded.",
+    "facts": {
+      "adjust": {
+        "bounds": [
+          "9",
+          "13.2"
+        ],
+        "component": "converter",
+        "conditions": "Static adjustment capability only at authored context",
+        "document": "DDR-30-SPEC.PDF",
+        "locator": "PDF p2 OUTPUT voltage adjustment row",
+        "property": "VADJ",
+        "unit": "V",
+        "variant": "DDR-30G-12"
+      },
+      "vin_range": {
+        "bounds": [
+          "9",
+          "36"
+        ],
+        "component": "converter",
+        "conditions": "24 V nominal avoids low-line derating; thermal context declared",
+        "document": "DDR-30-SPEC.PDF",
+        "locator": "PDF p2 INPUT voltage range / note 4",
+        "property": "VIN",
+        "unit": "V",
+        "variant": "DDR-30G-12"
+      }
+    },
+    "label": "DDR-30G-12 substituted",
+    "missing_information": {},
+    "nets": {
+      "in_pos": {
+        "domain": "power",
+        "endpoints": [
+          "source.p:source:n",
+          "converter.vin:load:in0"
+        ]
+      },
+      "in_ref": {
+        "domain": "power",
+        "endpoints": [
+          "source.n:return",
+          "converter.in0:return"
+        ]
+      },
+      "out_pos": {
+        "domain": "power",
+        "endpoints": [
+          "converter.out:source:out0",
+          "load.p:load:n"
+        ]
+      },
+      "out_ref": {
+        "domain": "power",
+        "endpoints": [
+          "converter.out0:return",
+          "load.n:return"
+        ]
+      }
+    },
+    "parts": {
+      "converter": "DDR-30G-12",
+      "load": "5 V resistive bank",
+      "source": "ideal 24 V supply"
+    },
+    "relations": {
+      "load_power": {
+        "operation": "power_vi",
+        "reads": {
+          "current": "current",
+          "voltage": "target"
+        },
+        "revision": 1,
+        "writes": {
+          "power": "modeled_power"
+        }
+      }
+    },
+    "required_outputs": [
+      "modeled_power"
+    ],
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions."
+    },
+    "unbound_evidence": {
+      "ddr.6a": "PDF p2 rated current 6 A; no system/thermal qualification inferred"
+    },
+    "values": {
+      "current": {
+        "bounds": [
+          "2",
+          "2"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "modeled_power": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "W"
+      },
+      "target": {
+        "bounds": [
+          "5",
+          "5"
+        ],
+        "component": "converter",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "vin": {
+        "bounds": [
+          "24",
+          "24"
+        ],
+        "component": "converter",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "poison_change": "Install 12 V output model; retain 5 V target.",
+  "schema_version": 1,
+  "title": "DIN converter with isolated returns"
+}

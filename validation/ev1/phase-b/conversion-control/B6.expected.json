@@ -1,0 +1,52 @@
+{
+  "gold": {
+    "bounds": {
+      "difference": [
+        "0",
+        "0"
+      ],
+      "left_obs": [
+        "10",
+        "12"
+      ],
+      "right_obs": [
+        "10",
+        "12"
+      ]
+    },
+    "calculation": "Normal affine x\u2212x=[0,0]. Service-only scope edit leaves numeric interval unchanged and invalidates exact synthetic coverage review.",
+    "checks": {},
+    "gate": "BLOCKED",
+    "interchange": {
+      "correlation": "retain shared realization",
+      "lock": "reject stale",
+      "versions": "reject unknown"
+    },
+    "qualification": "not_evaluated",
+    "review_after": "STALE",
+    "review_before": "APPROVED"
+  },
+  "poison": {
+    "bounds": {
+      "difference": [
+        "-2",
+        "2"
+      ],
+      "left_obs": [
+        "10",
+        "12"
+      ],
+      "right_obs": [
+        "10",
+        "12"
+      ]
+    },
+    "calculation": "Independent x,y each in [10,12] give x\u2212y\u2208[\u22122,2]; equality of bounds cannot prove a zero difference.",
+    "checks": {},
+    "gate": "BLOCKED",
+    "interchange": {
+      "correlation": "retain independent realizations"
+    },
+    "qualification": "not_evaluated"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "gold": {
+    "bounds": {
+      "buck_i": [
+        "1/8",
+        "1/8"
+      ],
+      "logic_p": [
+        "6/5",
+        "6/5"
+      ],
+      "source_p": [
+        "159/10",
+        "159/10"
+      ],
+      "total_i": [
+        "53/40",
+        "53/40"
+      ]
+    },
+    "calculation": "1.2 W / (12 V\u00d70.8)=0.125 A; 1.325 A aggregate; 15.9 W ideal source draw",
+    "checks": {
+      "buck_vin_check": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ],
+      "driver_vm_check": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ]
+    },
+    "dormant": [
+      "standby_probe"
+    ],
+    "gate": "BLOCKED",
+    "qualification": "not_evaluated"
+  },
+  "poison": {
+    "bounds": {
+      "buck_i": null,
+      "logic_p": [
+        "6/5",
+        "6/5"
+      ],
+      "source_p": null,
+      "total_i": null
+    },
+    "calculation": "Logic power and local VIN checks remain; no buck current, aggregate or source power",
+    "checks": {
+      "buck_vin_check": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ],
+      "driver_vm_check": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ]
+    },
+    "dormant": [
+      "standby_probe"
+    ],
+    "gate": "BLOCKED",
+    "missing_outputs": [
+      "buck_i",
+      "source_p",
+      "total_i"
+    ],
+    "qualification": "not_evaluated",
+    "relation_status": {
+      "forward_input": "blocked_upstream",
+      "total": "blocked_upstream"
+    },
+    "value_issues": {
+      "buck_i": "missing producer"
+    }
+  }
+}

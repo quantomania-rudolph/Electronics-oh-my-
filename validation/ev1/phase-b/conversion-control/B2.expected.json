@@ -1,0 +1,50 @@
+{
+  "gold": {
+    "bounds": {
+      "total": [
+        "3/10",
+        "3/10"
+      ]
+    },
+    "calculation": "0.18+0.12=0.30 A; exploratory comparison is inside 0.50 A",
+    "checks": {
+      "input": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ],
+      "sum_limit": [
+        "UNKNOWN",
+        "UNREVIEWED_DEMAND"
+      ]
+    },
+    "exploratory": {
+      "sum_limit": "INCLUSION_PROVED"
+    },
+    "gate": "BLOCKED",
+    "qualification": "not_evaluated"
+  },
+  "poison": {
+    "bounds": {
+      "total": [
+        "11/20",
+        "11/20"
+      ]
+    },
+    "calculation": "0.18+0.37=0.55 A >0.50 A; current B5 still blocks derived demand",
+    "checks": {
+      "input": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ],
+      "sum_limit": [
+        "UNKNOWN",
+        "UNREVIEWED_DEMAND"
+      ]
+    },
+    "exploratory": {
+      "sum_limit": "VIOLATION_PROVED"
+    },
+    "gate": "BLOCKED",
+    "qualification": "not_evaluated"
+  }
+}

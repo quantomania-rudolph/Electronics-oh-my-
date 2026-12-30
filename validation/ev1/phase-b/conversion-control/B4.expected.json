@@ -1,0 +1,56 @@
+{
+  "gold": {
+    "bounds": {
+      "drop": [
+        "1/100",
+        "1/50"
+      ]
+    },
+    "calculation": "12 within VBUS window; 3.3 within VS window; [1,2]\u00d70.01 gives [0.01,0.02] V",
+    "checks": {
+      "bus_input": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ],
+      "supply": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ]
+    },
+    "gate": "BLOCKED",
+    "open_requests": [
+      "acs724",
+      "ads1115"
+    ],
+    "qualification": "not_evaluated"
+  },
+  "poison": {
+    "bounds": {
+      "drop": null
+    },
+    "calculation": "No drop enclosure without resistance; two local rail comparisons remain scoped",
+    "checks": {
+      "bus_input": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ],
+      "supply": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ]
+    },
+    "gate": "BLOCKED",
+    "missing_outputs": [
+      "drop"
+    ],
+    "open_requests": [
+      "acs724",
+      "ads1115",
+      "shunt"
+    ],
+    "qualification": "not_evaluated",
+    "relation_status": {
+      "sense_drop": "blocked_upstream"
+    }
+  }
+}
