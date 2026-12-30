@@ -252,6 +252,34 @@
     "destination_sha256": "aa92b36052ef61d22ff9be6ebddd3ab219afa5fd947db50e2bf0717c82bc1d7d"
   },
   {
+    "source_revision": "618f4913eb5530294cf7e84cc0dc308fc22b4734",
+    "source_path": "Engineering-Verification/EV1/B6/audit/ORACLES.md",
+    "destination_path": "Engineering-Verification/EV1/B6/audit/ORACLES.md",
+    "source_sha256": "9c8425f072b33552fe63f9d0d5824dfd5cdc9cf10d88ab963656a0b2b642e815",
+    "destination_sha256": "9c8425f072b33552fe63f9d0d5824dfd5cdc9cf10d88ab963656a0b2b642e815"
+  },
+  {
+    "source_revision": "618f4913eb5530294cf7e84cc0dc308fc22b4734",
+    "source_path": "Engineering-Verification/EV1/B6/audit/RESULTS.md",
+    "destination_path": "Engineering-Verification/EV1/B6/audit/RESULTS.md",
+    "source_sha256": "a7a3a000f8b50b600db046a9f6445bc895a5ec719438bb4892dafccb139ac9b1",
+    "destination_sha256": "a7a3a000f8b50b600db046a9f6445bc895a5ec719438bb4892dafccb139ac9b1"
+  },
+  {
+    "source_revision": "618f4913eb5530294cf7e84cc0dc308fc22b4734",
+    "source_path": "Engineering-Verification/EV1/B6/audit/check_mutations.py",
+    "destination_path": "Engineering-Verification/EV1/B6/audit/check_mutations.py",
+    "source_sha256": "9b3e498f2c2d6d24e7403a25913a2d2c752fa8435b8b3aa5a11342a9502f0d32",
+    "destination_sha256": "9b3e498f2c2d6d24e7403a25913a2d2c752fa8435b8b3aa5a11342a9502f0d32"
+  },
+  {
+    "source_revision": "618f4913eb5530294cf7e84cc0dc308fc22b4734",
+    "source_path": "Engineering-Verification/EV1/B6/audit/check_replay_mutations.py",
+    "destination_path": "Engineering-Verification/EV1/B6/audit/check_replay_mutations.py",
+    "source_sha256": "d4d1e2340c06fd421e1f422d79101dc4533798f7418290b5caef9968bddeabb9",
+    "destination_sha256": "d4d1e2340c06fd421e1f422d79101dc4533798f7418290b5caef9968bddeabb9"
+  },
+  {
     "source_revision": "259e3ea9f973c22b7f5833473710c4e509c3e067",
     "source_path": "Engineering-Verification/EV1/B6/cli.py",
     "destination_path": "Engineering-Verification/EV1/B6/cli.py",
@@ -287,6 +315,13 @@
     "destination_sha256": "60be86c8fc4e4a41fe78aa4228ca351bf3efbfcfa1c9e92b05c36ae19d8ae8f4"
   },
   {
+    "source_revision": "618f4913eb5530294cf7e84cc0dc308fc22b4734",
+    "source_path": "Engineering-Verification/EV1/B6/tests/test_independent_boundary.py",
+    "destination_path": "Engineering-Verification/EV1/B6/tests/test_independent_boundary.py",
+    "source_sha256": "bc19f7b5902b0a5f703349b27c0bcacb76b1f655cd17738c87c9e4eb9e721c46",
+    "destination_sha256": "bc19f7b5902b0a5f703349b27c0bcacb76b1f655cd17738c87c9e4eb9e721c46"
+  },
+  {
     "source_revision": "259e3ea9f973c22b7f5833473710c4e509c3e067",
     "source_path": "Engineering-Verification/EV1/B6/tests/test_source_replay.py",
     "destination_path": "Engineering-Verification/EV1/B6/tests/test_source_replay.py",
@@ -315,46 +350,53 @@
     "destination_sha256": "fe8c56ebe442b3e12a6d8de9f69554e9fddbb67e0feaab6eedf4be9ea439053d"
   },
   {
-    "source_revision": "618f4913eb5530294cf7e84cc0dc308fc22b4734",
-    "source_path": "Engineering-Verification/EV1/B6/audit/ORACLES.md",
-    "destination_path": "Engineering-Verification/EV1/B6/audit/ORACLES.md",
-    "source_sha256": "9c8425f072b33552fe63f9d0d5824dfd5cdc9cf10d88ab963656a0b2b642e815",
-    "destination_sha256": "9c8425f072b33552fe63f9d0d5824dfd5cdc9cf10d88ab963656a0b2b642e815"
+    "source_revision": "259e3ea9f973c22b7f5833473710c4e509c3e067",
+    "source_path": "Engineering-Verification/EV1/phase-b-reuse/fixtures/electronic_models.json",
+    "destination_path": "Engineering-Verification/EV1/phase-b-reuse/fixtures/electronic_models.json",
+    "source_sha256": "37647d3a9465af797735e23862aa1da7f8563ce7e4d43a8c6ba3607b5ddce833",
+    "destination_sha256": "37647d3a9465af797735e23862aa1da7f8563ce7e4d43a8c6ba3607b5ddce833"
   },
   {
-    "source_revision": "618f4913eb5530294cf7e84cc0dc308fc22b4734",
-    "source_path": "Engineering-Verification/EV1/B6/audit/RESULTS.md",
-    "destination_path": "Engineering-Verification/EV1/B6/audit/RESULTS.md",
-    "source_sha256": "a7a3a000f8b50b600db046a9f6445bc895a5ec719438bb4892dafccb139ac9b1",
-    "destination_sha256": "a7a3a000f8b50b600db046a9f6445bc895a5ec719438bb4892dafccb139ac9b1"
+    "source_revision": "259e3ea9f973c22b7f5833473710c4e509c3e067",
+    "source_path": "Engineering-Verification/EV1/phase-b-reuse/fixtures/source_facts.json",
+    "destination_path": "Engineering-Verification/EV1/phase-b-reuse/fixtures/source_facts.json",
+    "source_sha256": "e9b95211665fcfc005f2269f735f603add7c19ee585a3672e659fb7a830369fb",
+    "destination_sha256": "e9b95211665fcfc005f2269f735f603add7c19ee585a3672e659fb7a830369fb"
   },
   {
-    "source_revision": "618f4913eb5530294cf7e84cc0dc308fc22b4734",
-    "source_path": "Engineering-Verification/EV1/B6/audit/check_mutations.py",
-    "destination_path": "Engineering-Verification/EV1/B6/audit/check_mutations.py",
-    "source_sha256": "9b3e498f2c2d6d24e7403a25913a2d2c752fa8435b8b3aa5a11342a9502f0d32",
-    "destination_sha256": "9b3e498f2c2d6d24e7403a25913a2d2c752fa8435b8b3aa5a11342a9502f0d32"
+    "source_revision": "259e3ea9f973c22b7f5833473710c4e509c3e067",
+    "source_path": "Engineering-Verification/EV1/phase-b-reuse/phase_b_launch/spice_contract_spike.py",
+    "destination_path": "Engineering-Verification/EV1/phase-b-reuse/phase_b_launch/spice_contract_spike.py",
+    "source_sha256": "67f6c9f481fdba10b1984f5dd15e66a31959d6756efa3bf4aa145e596cdaa1e8",
+    "destination_sha256": "76cf360c30ef7d147296300084b3870ace99421e6cfa632cb853ef607c8c0aa8"
   },
   {
-    "source_revision": "618f4913eb5530294cf7e84cc0dc308fc22b4734",
-    "source_path": "Engineering-Verification/EV1/B6/audit/check_replay_mutations.py",
-    "destination_path": "Engineering-Verification/EV1/B6/audit/check_replay_mutations.py",
-    "source_sha256": "d4d1e2340c06fd421e1f422d79101dc4533798f7418290b5caef9968bddeabb9",
-    "destination_sha256": "d4d1e2340c06fd421e1f422d79101dc4533798f7418290b5caef9968bddeabb9"
+    "source_revision": "259e3ea9f973c22b7f5833473710c4e509c3e067",
+    "source_path": "Engineering-Verification/EV1/phase-b-reuse/phase_b_launch/test_spice_contract_spike.py",
+    "destination_path": "Engineering-Verification/EV1/phase-b-reuse/phase_b_launch/test_spice_contract_spike.py",
+    "source_sha256": "6de97554ceca95579677e0865823de415f7dce230e7fe78e3100fc132b9a271a",
+    "destination_sha256": "6de97554ceca95579677e0865823de415f7dce230e7fe78e3100fc132b9a271a"
   },
   {
-    "source_revision": "618f4913eb5530294cf7e84cc0dc308fc22b4734",
-    "source_path": "Engineering-Verification/EV1/B6/tests/test_independent_boundary.py",
-    "destination_path": "Engineering-Verification/EV1/B6/tests/test_independent_boundary.py",
-    "source_sha256": "bc19f7b5902b0a5f703349b27c0bcacb76b1f655cd17738c87c9e4eb9e721c46",
-    "destination_sha256": "bc19f7b5902b0a5f703349b27c0bcacb76b1f655cd17738c87c9e4eb9e721c46"
+    "source_revision": "259e3ea9f973c22b7f5833473710c4e509c3e067",
+    "source_path": "Engineering-Verification/EV1/phase-b-reuse/reuse_probe/screen.py",
+    "destination_path": "Engineering-Verification/EV1/phase-b-reuse/reuse_probe/screen.py",
+    "source_sha256": "f54231608b2eef95102d4fd4114a9a5b0cb4e0155a38ae71f50830575909eced",
+    "destination_sha256": "f54231608b2eef95102d4fd4114a9a5b0cb4e0155a38ae71f50830575909eced"
+  },
+  {
+    "source_revision": "259e3ea9f973c22b7f5833473710c4e509c3e067",
+    "source_path": "Engineering-Verification/EV1/phase-b-reuse/reuse_probe/test_screen.py",
+    "destination_path": "Engineering-Verification/EV1/phase-b-reuse/reuse_probe/test_screen.py",
+    "source_sha256": "cf8aaf7ac31e0fedde6d341dc597ebbbf5708812a6efe7cbbecd9f7936cf9d31",
+    "destination_sha256": "cf8aaf7ac31e0fedde6d341dc597ebbbf5708812a6efe7cbbecd9f7936cf9d31"
   },
   {
     "source_revision": "259e3ea9f973c22b7f5833473710c4e509c3e067",
     "source_path": "Engineering-Verification/EV1/run_contract_tests.py",
     "destination_path": "Engineering-Verification/EV1/run_contract_tests.py",
     "source_sha256": "475fc5b09ab30c558d060a0287964f5c1b656b51d58386af15a8d95a9d9c38ab",
-    "destination_sha256": "847c2f1d2522284fe871b5e6f5b40b2f42ad9f890468975c9c1bf6aa301d8735"
+    "destination_sha256": "475fc5b09ab30c558d060a0287964f5c1b656b51d58386af15a8d95a9d9c38ab"
   },
   {
     "source_revision": "259e3ea9f973c22b7f5833473710c4e509c3e067",

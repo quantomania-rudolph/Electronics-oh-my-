@@ -57,6 +57,14 @@ def main():
         status = run_suite(stage_dir(name) / "tests", paths, args.pattern)
         if status:
             failures.append((name, status))
+    if args.full:
+        history = ROOT / "phase-b-reuse"
+        if not history.is_dir():
+            history = ROOT
+        for name in ("reuse_probe", "phase_b_launch"):
+            status = run_suite(history / name, [history / name], "test*.py")
+            if status:
+                failures.append((name, status))
     print("Failed suites: " + repr(failures) if failures else "All requested suites passed.",
           flush=True)
     return 1 if failures else 0
