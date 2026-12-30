@@ -1,0 +1,161 @@
+{
+  "drv8256.pdf": {
+    "url": "https://www.ti.com/lit/ds/symlink/drv8256.pdf",
+    "revision": "SLOSE50A; Rev A, June 2021",
+    "path": "datasheets/drv8256.pdf",
+    "pinned": {
+      "bytes": 3454857,
+      "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f"
+    },
+    "actual": {
+      "bytes": 3454857,
+      "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f"
+    },
+    "locator": "pp. 7 and 14, \u00a76.3 VM and Table 7-3",
+    "result": "verified"
+  },
+  "STSPIN820.pdf": {
+    "url": "https://www.st.com/resource/en/datasheet/stspin820.pdf",
+    "revision": "DocID031065 Rev 2, December 2017",
+    "path": "datasheets/STSPIN820.pdf",
+    "pinned": {
+      "bytes": 593558,
+      "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455"
+    },
+    "actual": {
+      "bytes": 593558,
+      "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455"
+    },
+    "locator": "p. 6, Tables 1 and 2, output RMS and VS",
+    "result": "verified"
+  },
+  "MC33926.pdf": {
+    "url": "https://www.nxp.com/docs/en/data-sheet/MC33926.pdf",
+    "revision": "Rev 16, 19 February 2020",
+    "path": "datasheets/MC33926.pdf",
+    "pinned": {
+      "bytes": 745223,
+      "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e"
+    },
+    "actual": {
+      "bytes": 745223,
+      "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e"
+    },
+    "locator": "p. 1 and p. 6 Table 5 VPWR(SS), note 1",
+    "result": "verified"
+  },
+  "acs724-datasheet.pdf": {
+    "url": "https://www.allegromicro.com/~/media/files/datasheets/acs724-datasheet.pdf",
+    "revision": "ACS724-DS Rev 25, 31 March 2026",
+    "path": "datasheets/review-required/acs724-datasheet.pdf",
+    "pinned": {
+      "bytes": 1754789,
+      "sha256": "87148fef983738a5921596c131b2b9fb66a5373d0bf084eafb69b17ed47ec4c9"
+    },
+    "actual": null,
+    "locator": null,
+    "result": "skipped_flagged"
+  },
+  "DDR-30-SPEC.PDF": {
+    "url": "https://www.meanwell.com/Upload/PDF/DDR-30/DDR-30-SPEC.PDF",
+    "revision": "DDR-30-SPEC, 2026-03-31",
+    "path": "datasheets/DDR-30-SPEC.PDF",
+    "pinned": {
+      "bytes": 689843,
+      "sha256": "7f88cbe504a9688ead8c239941de58c8f1fde0b930c922461748804b9f615d72"
+    },
+    "actual": {
+      "bytes": 689843,
+      "sha256": "7f88cbe504a9688ead8c239941de58c8f1fde0b930c922461748804b9f615d72"
+    },
+    "locator": "PDF p. 2, specification table (outside Assignment A)",
+    "result": "verified"
+  },
+  "tps2660.pdf": {
+    "url": "https://www.ti.com/lit/ds/symlink/tps2660.pdf",
+    "revision": "SLVSDG2G; Rev G, December 2019",
+    "path": "datasheets/tps2660.pdf",
+    "pinned": {
+      "bytes": 4118722,
+      "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de"
+    },
+    "actual": {
+      "bytes": 4118722,
+      "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de"
+    },
+    "locator": "p. 6, \u00a77.1 and \u00a77.3 IN; \u00a78.3 operating mode",
+    "result": "verified"
+  },
+  "tcan1051hgv.pdf": {
+    "url": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf",
+    "revision": "SLLSES8E; Rev E, April 2021",
+    "path": "datasheets/tcan1051hgv.pdf",
+    "pinned": {
+      "bytes": 1161663,
+      "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87"
+    },
+    "actual": {
+      "bytes": 1161663,
+      "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87"
+    },
+    "locator": "p. 8, \u00a76.4 (outside Assignment A)",
+    "result": "verified"
+  },
+  "DR-RDN20-SPEC.PDF": {
+    "url": "https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF",
+    "revision": "DR-RDN20-SPEC, 2022-02-28",
+    "path": "datasheets/DR-RDN20-SPEC.PDF",
+    "pinned": {
+      "bytes": 584289,
+      "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439"
+    },
+    "actual": {
+      "bytes": 584289,
+      "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439"
+    },
+    "locator": "p. 1 specifications, input voltage range; p. 2 connection diagrams",
+    "result": "verified"
+  },
+  "mfr.pdf": {
+    "url": "https://www.bourns.com/docs/Product-Datasheets/mfr.pdf",
+    "revision": "MF-R series Rev AR, 09/26",
+    "path": "datasheets/review-required/mfr.pdf",
+    "pinned": {
+      "bytes": 1104267,
+      "sha256": "d22f0f06c89097844c15e7b29d9aa5704334f4aa76778b6bc2b11aa0d7db2c72"
+    },
+    "actual": null,
+    "locator": null,
+    "result": "skipped_flagged"
+  },
+  "R-78E-0.5.pdf": {
+    "url": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf",
+    "revision": "Rev 9/2025",
+    "path": "datasheets/R-78E-0.5.pdf",
+    "pinned": {
+      "bytes": 643924,
+      "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96"
+    },
+    "actual": {
+      "bytes": 643924,
+      "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96"
+    },
+    "locator": "p. 1, input voltage range (outside Assignment A)",
+    "result": "verified"
+  },
+  "tps25947.pdf": {
+    "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+    "revision": "SLVSFC9C, May 2026",
+    "path": "tps25947.pdf",
+    "pinned": {
+      "bytes": 5316794,
+      "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4"
+    },
+    "actual": {
+      "bytes": 5316794,
+      "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4"
+    },
+    "locator": "p. 4 variant table, p. 8 \u00a76.3 VIN and note 1",
+    "result": "verified"
+  }
+}

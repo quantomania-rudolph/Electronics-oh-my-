@@ -1,0 +1,257 @@
+{
+  "schema": "ev1-motion-fixture-authoring-1",
+  "family": "A3",
+  "design": "Controlled motor with auxiliary load",
+  "domain": "motion/control",
+  "source_pin": {
+    "bytes": 745223,
+    "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e"
+  },
+  "fixture_scope": "Partial authored bench model with a verified supplier input rating.",
+  "components": {
+    "device": [
+      "MC33926",
+      "MC33926"
+    ],
+    "supply": [
+      "fixture.supply",
+      "fixture"
+    ],
+    "motor": [
+      "fixture.motor",
+      "fixture"
+    ],
+    "aux": [
+      "fixture.aux",
+      "fixture"
+    ],
+    "controller": [
+      "fixture.controller",
+      "fixture"
+    ]
+  },
+  "facts": [
+    {
+      "id": "rating.in",
+      "source": "MC33926.pdf",
+      "component": "device",
+      "bounds": [
+        "5",
+        "28"
+      ],
+      "rating": "recommended",
+      "property": "input_voltage",
+      "kind": "absolute",
+      "locator": "p. 6 Table 5 VPWR(SS), note 1",
+      "conditions": "Steady-state range; 12 V also within 8\u201328 V characterization range."
+    }
+  ],
+  "unbound_evidence": [
+    {
+      "id": "carrier.1212",
+      "part": "Pololu1212",
+      "reason": "No module continuous rating inherited from chip peak."
+    }
+  ],
+  "supply_ports": {
+    "supply.pos": [
+      "source",
+      "supply.neg"
+    ],
+    "device.vpwr": [
+      "load",
+      "device.gnd"
+    ],
+    "aux.pos": [
+      "load",
+      "aux.neg"
+    ]
+  },
+  "nets": [
+    {
+      "id": "rail",
+      "ports": [
+        "supply.pos",
+        "device.vpwr",
+        "aux.pos"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "return",
+      "ports": [
+        "supply.neg",
+        "device.gnd",
+        "aux.neg"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "out1",
+      "ports": [
+        "device.out1",
+        "motor.a"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "out2",
+      "ports": [
+        "device.out2",
+        "motor.b"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "enable",
+      "ports": [
+        "controller.enable",
+        "device.enable"
+      ],
+      "scenarios": null,
+      "signal": true
+    },
+    {
+      "id": "feedback",
+      "ports": [
+        "device.fb",
+        "controller.fb"
+      ],
+      "scenarios": null,
+      "signal": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "motion_branch",
+      "reads": {
+        "i": "motor_current"
+      },
+      "writes": "drive_observed",
+      "unit": "A",
+      "adapter": "identity",
+      "revision": 1,
+      "guard": {
+        "drive": true,
+        "aux_only": false
+      }
+    },
+    {
+      "id": "aux_branch",
+      "reads": {
+        "i": "aux_current"
+      },
+      "writes": "aux_observed",
+      "unit": "A",
+      "adapter": "identity",
+      "revision": 1,
+      "guard": null
+    }
+  ],
+  "cases": {
+    "gold": {
+      "voltage": "12",
+      "scenarios": {
+        "drive": {
+          "status": "PASS",
+          "diagnostic": "INCLUSION_PROVED",
+          "outputs": {
+            "drive_observed": [
+              "2",
+              "2"
+            ],
+            "aux_observed": [
+              "1/4",
+              "1/4"
+            ]
+          },
+          "gate": "BLOCKED"
+        },
+        "aux_only": {
+          "status": "PASS",
+          "diagnostic": "INCLUSION_PROVED",
+          "outputs": {
+            "aux_observed": [
+              "1/4",
+              "1/4"
+            ]
+          },
+          "gate": "BLOCKED",
+          "relation_status": {
+            "motion_branch": "inactive"
+          }
+        }
+      }
+    },
+    "poison": {
+      "voltage": "12",
+      "scenarios": {
+        "drive": {
+          "status": "PASS",
+          "diagnostic": "INCLUSION_PROVED",
+          "outputs": {
+            "aux_observed": [
+              "1/4",
+              "1/4"
+            ]
+          },
+          "gate": "BLOCKED",
+          "missing_outputs": [
+            "drive_observed"
+          ],
+          "relation_status": {
+            "motion_branch": "unknown_guard"
+          },
+          "blocker": "UPSTREAM_UNKNOWN_GUARD"
+        },
+        "aux_only": {
+          "status": "PASS",
+          "diagnostic": "INCLUSION_PROVED",
+          "outputs": {
+            "aux_observed": [
+              "1/4",
+              "1/4"
+            ]
+          },
+          "gate": "BLOCKED",
+          "relation_status": {
+            "motion_branch": "inactive"
+          }
+        }
+      },
+      "unknown_guard": [
+        "motion_branch",
+        "drive"
+      ]
+    }
+  },
+  "conditions_and_limits": [
+    "12 V lies within steady-state VPWR and the 8\u201328 V characterization context.",
+    "The 2 A drive and 0.25 A auxiliary inputs are authored branch quantities. Auxiliary-only mode makes the drive output dormant. Feedback is structural only."
+  ],
+  "interchange": {
+    "status": "BLOCKED_B6_API_UNAVAILABLE",
+    "payloads": [
+      "registry",
+      "component_graph",
+      "dependency_graph",
+      "adapters",
+      "declared_checks"
+    ],
+    "adapter_version": 1,
+    "reviewed_override": null
+  },
+  "expected_trace": {
+    "voltage_check": [
+      "q.demand",
+      "q.rating.in"
+    ],
+    "net_evidence": "provisional authored incidence",
+    "override": null,
+    "qualification": "not_evaluated"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "schema": "ev1-motion-fixture-authoring-1",
+  "family": "A4",
+  "design": "Upstream TPS26600 and powered driver branch",
+  "domain": "protection",
+  "source_pin": {
+    "bytes": 4118722,
+    "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de"
+  },
+  "fixture_scope": "Partial authored bench model with a verified supplier input rating.",
+  "components": {
+    "device": [
+      "TPS26600",
+      "TPS26600PWPR"
+    ],
+    "supply": [
+      "fixture.supply",
+      "fixture"
+    ],
+    "driver": [
+      "fixture.driver",
+      "fixture"
+    ],
+    "load": [
+      "fixture.load",
+      "fixture"
+    ]
+  },
+  "facts": [
+    {
+      "id": "rating.in",
+      "source": "tps2660.pdf",
+      "component": "device",
+      "bounds": [
+        "4.2",
+        "60"
+      ],
+      "rating": "recommended",
+      "property": "input_voltage",
+      "kind": "signed",
+      "locator": "p. 6 \u00a77.3 V(IN)",
+      "conditions": "Recommended IN to RTN; this is a supply-window check only."
+    },
+    {
+      "id": "rating.stress",
+      "source": "tps2660.pdf",
+      "component": "device",
+      "bounds": [
+        "-0.3",
+        "62"
+      ],
+      "rating": "absolute_maximum",
+      "property": "input_voltage",
+      "kind": "signed",
+      "locator": "p. 6 \u00a77.1, IN to RTN",
+      "conditions": "Absolute stress rating only."
+    }
+  ],
+  "unbound_evidence": [],
+  "supply_ports": {
+    "supply.pos": [
+      "source",
+      "supply.neg"
+    ],
+    "device.in": [
+      "load",
+      "device.rtn"
+    ],
+    "device.out": [
+      "source",
+      "device.rtn"
+    ],
+    "driver.vm": [
+      "load",
+      "driver.gnd"
+    ]
+  },
+  "nets": [
+    {
+      "id": "unprotected",
+      "ports": [
+        "supply.pos",
+        "device.in"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "protected",
+      "ports": [
+        "device.out",
+        "driver.vm"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "return",
+      "ports": [
+        "supply.neg",
+        "device.rtn",
+        "driver.gnd"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "load1",
+      "ports": [
+        "driver.out1",
+        "load.a"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "load2",
+      "ports": [
+        "driver.out2",
+        "load.b"
+      ],
+      "scenarios": null,
+      "signal": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "input_monitor",
+      "reads": {
+        "i": "demand"
+      },
+      "writes": "input_observed",
+      "unit": "V",
+      "adapter": "identity",
+      "revision": 1,
+      "guard": null
+    }
+  ],
+  "cases": {
+    "gold": {
+      "voltage": "24",
+      "scenarios": {
+        "normal": {
+          "status": "PASS",
+          "diagnostic": "INCLUSION_PROVED",
+          "outputs": {
+            "input_observed": [
+              "24",
+              "24"
+            ]
+          },
+          "gate": "BLOCKED"
+        }
+      }
+    },
+    "poison": {
+      "voltage": "61",
+      "scenarios": {
+        "normal": {
+          "status": "UNKNOWN",
+          "diagnostic": "LIMIT_SEMANTICS_MISMATCH",
+          "outputs": {
+            "input_observed": [
+              "61",
+              "61"
+            ]
+          },
+          "gate": "BLOCKED"
+        }
+      },
+      "limit": "rating.stress"
+    }
+  },
+  "conditions_and_limits": [
+    "Authored normal scenario uses ILIM 12 kOhm, MODE tied to RTN, dVdT 22 nF. Startup, actual UVLO/OVP setpoints, thermal and protection timing are outside this input-window check.",
+    "61 V is above recommended 60 V. The poison explicitly binds the stress row and must never produce a pass."
+  ],
+  "interchange": {
+    "status": "BLOCKED_B6_API_UNAVAILABLE",
+    "payloads": [
+      "registry",
+      "component_graph",
+      "dependency_graph",
+      "adapters",
+      "declared_checks"
+    ],
+    "adapter_version": 1,
+    "reviewed_override": null
+  },
+  "expected_trace": {
+    "voltage_check": [
+      "q.demand",
+      "q.rating.in"
+    ],
+    "net_evidence": "provisional authored incidence",
+    "override": null,
+    "qualification": "not_evaluated"
+  },
+  "external_settings": {
+    "ilim": {
+      "value": "12",
+      "unit": "kOhm"
+    },
+    "mode": "RTN",
+    "dvdt": {
+      "value": "22",
+      "unit": "nF"
+    },
+    "uvlo": "unbound",
+    "ovp": "unbound",
+    "output_behavior": "unbound"
+  }
+}
