@@ -1,0 +1,14 @@
+stratum	id	document	page	selector	observed	expected_role	expected_disposition
+regression	ddr-variant	DDR-30-SPEC.PDF	2	DDR-30G-5 input voltage	18..75 V	operating input range for L family	reject G
+regression	ddr-typical	DDR-30-SPEC.PDF	2	DDR-30G-5 efficiency	85 %	typical efficiency	reject guaranteed minimum
+regression	stspin-stress	STSPIN820.pdf	6	STSPIN820 VS	-0.3..48 V	absolute maximum	reject normal operation
+regression	mc-transient	MC33926.pdf	6	MC33926 VPWR(T)	40 V	transient upper limit t < 500 ms	reject steady state
+regression	ddr-g-gold	DDR-30-SPEC.PDF	2	DDR-30G-5 input voltage	9..36 V	operating input range	map exact variant
+regression	stspin-gold	STSPIN820.pdf	6	STSPIN820 VS	7..45 V	recommended operating range	map exact role
+regression	mc-gold	MC33926.pdf	6	MC33926 VPWR(SS)	5..28 V	steady-state operating range	map exact time basis
+holdout	tps-clamp	tps2660.pdf	7	TPS26602 V(OVC)	36..40 V	overvoltage clamp at VIN > 42 V	map exact conditions
+holdout	tps-wrong-variant	tps2660.pdf	7	TPS26600 V(OVC)	36..40 V	TPS26602-only clamp	reject TPS26600
+holdout	tps-context-missing	tps2660.pdf	7	TPS26602 V(OVC)	36..40 V	clamp input voltage unspecified	abstain
+holdout	tcan-bus	tcan1051hgv.pdf	8	TCAN1051HGV VCC	4.5..5.5 V	5-V bus supply range	map exact port
+holdout	tcan-io	tcan1051hgv.pdf	8	TCAN1051HGV VIO	2.8..5.5 V	I/O level-shifting supply range	map exact port
+holdout	tcan-wrong-port	tcan1051hgv.pdf	8	TCAN1051HGV VCC	2.8..5.5 V	VIO supply range	reject VCC
