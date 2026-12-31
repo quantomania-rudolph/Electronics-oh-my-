@@ -243,12 +243,12 @@
         "reason": "Quarantine from executable pilot: Upstream changes the stress key by class and collapses signed voltage to a magnitude. Rating role and polarity need qualified mappings.",
         "source": {
           "license": "MIT",
-          "locator": "line 39",
+          "locator": "line 118",
           "method": "adapted",
           "native_id": "Rules.CheckAt.V/Vmax",
           "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
           "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
-          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L118"
         }
       },
       {
@@ -269,12 +269,12 @@
         "reason": "Imported source comparison over compatible, explicitly qualified operands.",
         "source": {
           "license": "MIT",
-          "locator": "line 39",
+          "locator": "line 120",
           "method": "adapted",
           "native_id": "Rules.CheckAt.P/Pmax",
           "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
           "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
-          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
         },
         "target": "EOM-R-200015@1"
       },
@@ -1513,12 +1513,21 @@
       "sources": [
         {
           "license": "MIT",
-          "locator": "line 39",
+          "locator": "line 120",
           "method": "adapted",
           "native_id": "Rules.CheckAt.P/Pmax",
           "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
           "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
-          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
+        },
+        {
+          "license": "MIT",
+          "locator": "lines 225–230",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.hard-overstress-predicate",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L225"
         }
       ],
       "title": "DC dissipated power magnitude fits rating at local conditions"

@@ -590,12 +590,12 @@
       "sources": [
         {
           "license": "MIT",
-          "locator": "line 39",
+          "locator": "line 120",
           "method": "adapted",
           "native_id": "Rules.CheckAt.P/Pmax.concept.demand",
           "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
           "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
-          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
         }
       ],
       "unit": "W"
@@ -614,12 +614,12 @@
       "sources": [
         {
           "license": "MIT",
-          "locator": "line 39",
+          "locator": "line 120",
           "method": "adapted",
           "native_id": "Rules.CheckAt.P/Pmax.concept.limit",
           "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
           "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
-          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
         }
       ],
       "unit": "W"
@@ -1362,12 +1362,12 @@
         "reason": "Proposed typed operand for this selected source semantics.",
         "source": {
           "license": "MIT",
-          "locator": "line 39",
+          "locator": "line 120",
           "method": "adapted",
           "native_id": "Rules.CheckAt.P/Pmax.concept.demand",
           "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
           "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
-          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
         },
         "target": "EOM-Q-200025@1"
       },
@@ -1376,12 +1376,12 @@
         "reason": "Retains the observed operand without enabling alias binding.",
         "source": {
           "license": "MIT",
-          "locator": "line 39",
+          "locator": "line 120",
           "method": "adapted",
           "native_id": "Rules.CheckAt.P/Pmax.operand.demand",
           "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
           "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
-          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
         },
         "target": "EOM-T-200029@1"
       },
@@ -1390,12 +1390,12 @@
         "reason": "Proposed typed operand for this selected source semantics.",
         "source": {
           "license": "MIT",
-          "locator": "line 39",
+          "locator": "line 120",
           "method": "adapted",
           "native_id": "Rules.CheckAt.P/Pmax.concept.limit",
           "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
           "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
-          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
         },
         "target": "EOM-Q-200026@1"
       },
@@ -1404,12 +1404,12 @@
         "reason": "Retains the observed operand without enabling alias binding.",
         "source": {
           "license": "MIT",
-          "locator": "line 39",
+          "locator": "line 120",
           "method": "adapted",
           "native_id": "Rules.CheckAt.P/Pmax.operand.limit",
           "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
           "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
-          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
         },
         "target": "EOM-T-200030@1"
       }
@@ -1989,12 +1989,12 @@
       "sources": [
         {
           "license": "MIT",
-          "locator": "line 39",
+          "locator": "line 120",
           "method": "adapted",
           "native_id": "Rules.CheckAt.P/Pmax.operand.demand",
           "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
           "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
-          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
         }
       ],
       "state": "unknown",
@@ -2009,12 +2009,12 @@
       "sources": [
         {
           "license": "MIT",
-          "locator": "line 39",
+          "locator": "line 120",
           "method": "adapted",
           "native_id": "Rules.CheckAt.P/Pmax.operand.limit",
           "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
           "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
-          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
         }
       ],
       "state": "unknown",

@@ -72,6 +72,18 @@ class PowerPilot(unittest.TestCase):
                        rule["bindings"]["limit"]["concept"], rule["expression"]["op"]) for rule in self.rules}
         self.assertEqual(len(signatures), len(self.rules))
 
+    def test_fitcalc_table_locators_and_predicate(self):
+        traces = json.loads(self.component.read_bytes())["import"]["trace"]
+        sources = {entry["source"]["native_id"]: entry["source"] for entry in traces}
+        for name, line in (("V/Vmax", 118), ("P/Pmax", 120)):
+            with self.subTest(ratio=name):
+                source = sources[f"Rules.CheckAt.{name}"]
+                self.assertEqual(source["locator"], f"line {line}")
+                self.assertTrue(source["uri"].endswith(f"#L{line}"))
+        rule = next(rule for rule in self.rules if rule["pin"] == "EOM-R-200015@1")
+        self.assertEqual(rule["sources"][1]["locator"], "lines 225–230")
+        self.assertTrue(rule["sources"][1]["uri"].endswith("#L225"))
+
     def test_exact_comparator_and_source_differential_for_every_rule(self):
         for rule in self.rules:
             number = int(rule["pin"].split("-")[-1].split("@")[0]) - 200000

@@ -172,16 +172,19 @@ def import_edg(blobs, component, vocabulary):
 def import_fitcalc(blobs, component, vocabulary):
     path = "derating/derating.go"
     text = blobs[path]
-    table = text.split("var checks =", 1)[1].split("\n}", 1)[0]
-    rows = re.findall(r'\{"([^"]+)", "([a-z]+)", "([a-z]+)"\}', table)
-    if len(rows) != 7 or {name for name, _, _ in rows} != FIT_DEFERRED.keys() | {"P/Pmax"}:
+    table_start = text.index("var checks =")
+    table_end = text.index("\n}", table_start)
+    table = text[table_start:table_end]
+    rows = list(re.finditer(r'^[ \t]*\{"([^"]+)", "([a-z]+)", "([a-z]+)"\},$', table, re.MULTILINE))
+    if len(rows) != 7 or {row[1] for row in rows} != FIT_DEFERRED.keys() | {"P/Pmax"}:
         raise ValueError("Selected fitcalc ratio inventory changed")
     if (Fraction(re.search(r"\bMaxRatio\s*=\s*([\d.]+)", text)[1]) != 1
             or "case x.Value > MaxRatio:" not in text
             or "Value: q.Value / rating" not in text or "q.Value = math.Abs(q.Value)" not in text):
         raise ValueError("Unsupported fitcalc hard overstress predicate")
-    for name, stress, rating in rows:
-        line = next(n for n, row in enumerate(text.splitlines(), 1) if f'"{name}"' in row)
+    for row in rows:
+        name, stress, rating = row.groups()
+        line = text.count("\n", 0, table_start + row.start()) + 1
         source = citation("fit", path, line, f"Rules.CheckAt.{name}")
         if name in FIT_DEFERRED:
             defer(component, source, FIT_DEFERRED[name])
@@ -193,6 +196,10 @@ def import_fitcalc(blobs, component, vocabulary):
                  equality="inclusive", conditions={"power_basis": "qualified_steady_state_dc",
                  "stress_basis": "nonnegative_dc_dissipation_magnitude",
                  "rating_basis": "positive_and_applicable_at_local_thermal_and_mounting_conditions"})
+        predicate_line = text.count("\n", 0, text.index("q.Value = math.Abs(q.Value)")) + 1
+        predicate = citation("fit", path, predicate_line, "Rules.CheckAt.hard-overstress-predicate")
+        predicate["locator"] = f"lines {predicate_line}–{predicate_line + 5}"
+        component["rules"][-1]["sources"].append(predicate)
     for name, fragment, reason in (
         ("default-warning", "WarnRatio =", "80% is a configurable tool warning default; no selected engineering policy establishes it."),
         ("linear-power-derating", "rating *= f", "The generic linear curve and fallback rated temperatures do not establish vendor-specific derating."),

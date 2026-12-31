@@ -98,15 +98,15 @@ python Engineering-Verification/EV2/catalog.py import "$pilot"/packs/*.json
 sha256sum "$pilot"/packs/*.json
 ```
 
-Five scoped methods passed. They exercise the CLI importer twice against the
+Six scoped methods passed, including the fitcalc source locator regression. They exercise the CLI importer twice against the
 pinned originals and compare byte equality to both committed packs. They also
 test source hash and size poison, catalog counts, duplicate signatures and
 pack ordering. Catalog CLI validation returned `valid:true`. Both imports
 used real catalog mode.
 
-- Component SHA-256 `aeaa17a2541a5ec1142c54f22228f4785cd41f94981cae28a8e8ac49bc98e3cd`
-- Vocabulary SHA-256 `9c4ceb3ed5ba6224fdc73e0271033a404a3366a8ac30fcf07a0d646d7b841aff`
-- Semantic bundle SHA-256 `65983dcabe5251279df9380ad4dcfd906c48ceea9866774f68736fca262551aa`
+- Component SHA-256 `5d3f2eb5d8a2d05bcac6536e28e058e2833020f0c92f820855d1ddf5f96a0e76`
+- Vocabulary SHA-256 `c856f2f94671c42221f990f0e9f2cf18a8f52db5c7f169fad2346ef54644a984`
+- Semantic bundle SHA-256 `ab5c31d13b4aef8c4271ae7420b05f8ef9d92a0a6a1ba8f289e9b5ec7a3fefd0`
 
 The first scoped test run exposed a fixture directory creation error for a
 root-level pinned file. The fix made creation idempotent. Labels and emitted
@@ -135,7 +135,32 @@ sign and source/sink reversal, the exact diode/drop and priority projections,
 battery capacity quarantine, distinction between fuse threshold/specification
 and circuit demand, and the scope of the fitcalc rating. Review should verify
 that case labels cover the source meaning independently of the implementation.
-No independent review receipt is asserted.
+[Worker 3 reviewed the original PR head](https://github.com/quantomania-rudolph/Electronics-oh-my-/pull/13#issuecomment-8247071262).
+The review covered those 29 expressions and reported 46 additional comparator
+trials. This revision corrects both reported locator errors. Deferred
+`V/Vmax` anchors at line 118 and admitted-to-pack `P/Pmax` anchors at line
+120. The `P/Pmax` rule also cites lines 225–230 for the absolute-value,
+ratio and hard-overstress operations. Predicate and case labels are identical
+to the reviewed head. Rule activation still requires verified binding.
+
+### Foundation acceptance cases
+
+| Scope | Evidence-backed state | Expected binder behavior |
+| --- | --- | --- |
+| 200003–200006 | Reverse capability exists, and reviewed scenario evidence proves no reverse driver is driving | Reverse comparison is inapplicable in this scenario. |
+| 200003–200006 | Capability is declared, but driving state or incidence is unknown | Applicability is UNKNOWN. Keep the obligation open even when forward voltage is already available for 200005. |
+| 200003–200006 | One reverse driver is active on the exact net and the forward-source port is a verified absorber in that scenario | Evaluate with that driver's voltage and, for 200006, its current capability and the absorber's draw. Bind the actual reverse voltage hull from reviewed scenario lineage. |
+| 200003–200006 | A driver is active and support is missing or incompatible, or more than one driver can be active | Surface an unresolved or violated topology/capability obligation. An active driver does not become inapplicable through an empty/default voltage or missing rating. |
+| 200015 | Signed dissipation of −11 W and a valid 10 W rating for the same subject and conditions | A reviewed magnitude derivation yields 11 W and the comparison fails. A raw signed value is incompatible. |
+| 200015 | 0 W and zero rating, missing rating, or an interval whose lower rating bound is nonpositive | No verified comparison. Positive lower endpoint is required over the whole enclosure. |
+| 200015 | The positive rating comes from another variant or thermal/mounting condition, or the domain guard is merely asserted | Keep the obligation unresolved until reviewed applicability and lineage establish both operands. |
+| 200015 | Nonnegative magnitude enclosure and applicable positive rating enclosure with verified lineage | Compare the upper magnitude with the lower rating. Equality is allowed. |
+
+The reverse capability and cardinality requirements are independently deferred
+EDG topology obligations. The catalog conditions identify required evidence,
+while the frozen importer has no scenario binder to establish it. The fitcalc
+domain uses exact arithmetic after evidence checks and excludes fitcalc's
+warning thresholds and temperature fallback policies.
 
 Send Worker 1 the concept proposals for forward rail voltage, sink operating
 voltage, aggregate current demand, forward source current capability,
