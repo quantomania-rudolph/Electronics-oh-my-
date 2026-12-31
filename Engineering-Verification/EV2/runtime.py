@@ -181,6 +181,11 @@ def _reverse_flow(design, trace, key, declaration):
     if net is None or net["domain"] != "power" or trace is None:
         return None, "reverse_incidence_or_trace_unavailable"
     driver, absorber = declaration["driver"], declaration["absorber"]
+    participants = declaration["participants"]
+    if (participants.keys() != set(net["endpoints"])
+            or {port for port, state in participants.items() if state == "driving"} != {driver}
+            or participants.get(absorber) != "absorbing"):
+        return None, "reverse_participation_unverified"
     forward_sources = [port for port in net["endpoints"] if graph["ports"][port]["role"] == "source"]
     if (driver == absorber or driver not in net["endpoints"] or forward_sources != [absorber]
             or graph["ports"][driver]["role"] not in ("load", "bidirectional")):
@@ -354,10 +359,26 @@ def _numeric_domain(record, expr, demand, limit):
     return None
 
 
-def _compute(catalog, design, trace, facts, record, scope, subject, subjects, rule, translations):
+def compare_bound_intervals(record, demand_bounds, limit_bounds):
+    """Evaluate only the numeric predicate. The caller must establish admission and binding."""
     from checks import _compare
     from propagation import DomainError, Interval
 
+    if demand_bounds is None or limit_bounds is None:
+        return "UNKNOWN", "rule_binding_unresolved"
+    expression = record["expression"]
+    try:
+        demand = Interval(*map(exact, demand_bounds))
+        limit = Interval(*map(exact, limit_bounds))
+    except (TypeError, ValueError, DomainError):
+        return "UNKNOWN", "exact_arithmetic_budget"
+    domain_issue = _numeric_domain(record, expression, demand, limit)
+    if domain_issue:
+        return "UNKNOWN", domain_issue
+    return _compare(demand, limit, expression["op"], expression["equality"], expression["overlap"])
+
+
+def _compute(catalog, design, trace, facts, record, scope, subject, subjects, rule, translations):
     relation = design["dependency_graph"]["relations"].get(subject) if scope == "relation" else None
     role_values = relation["bindings"] if not rule and relation is not None else {}
     if not rule and (relation is None or role_values.keys() != (record["bindings"].keys() | record["outputs"].keys())):
@@ -405,15 +426,7 @@ def _compute(catalog, design, trace, facts, record, scope, subject, subjects, ru
          if key in ("conditions", "time_basis") or (key == "variant" and "concept" in limit)},
     ):
         return "UNKNOWN", "limit_context_unresolved", bindings, {}
-    try:
-        demand = Interval(*map(exact, bindings[expr["demand"]]["bounds"]))
-        enclosure = Interval(*map(exact, bounds))
-    except (ValueError, DomainError):
-        return "UNKNOWN", "exact_arithmetic_budget", bindings, {}
-    domain_issue = _numeric_domain(record, expr, demand, enclosure)
-    if domain_issue:
-        return "UNKNOWN", domain_issue, bindings, {}
-    status, reason = _compare(demand, enclosure, expr["op"], expr["equality"], expr["overlap"])
+    status, reason = compare_bound_intervals(record, bindings[expr["demand"]]["bounds"], bounds)
     return status, reason, bindings, {}
 
 

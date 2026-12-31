@@ -100,7 +100,7 @@ PYTHONDONTWRITEBYTECODE=1 python Engineering-Verification/EV1/run_contract_tests
 PYTHONDONTWRITEBYTECODE=1 python Engineering-Verification/EV1/run_contract_tests.py B6 --pattern test_b6.py
 ```
 
-Observed 10 EV2 unit methods, 3 pinned-source replay methods, 49 B5 methods,
+Observed 12 EV2 unit methods, 3 pinned-source replay methods, 49 B5 methods,
 and 16 scoped B6 methods passing. The source replay directly exercised all
 four PR #7 literal-pass semantic defects against the original pinned PDFs.
 All six test-drive designs matched the reviewed test-only input envelope
@@ -111,27 +111,53 @@ The originals are privately staged. The two flagged PDFs were excluded.
 
 ## Pre-admission pilot sweep
 
-The initial component and power heads (respectively
-`62a8c8e3b0862156288e08dc039445ef5dae5203` and
-`c4b779ad249eb30bfa28f7b1826380336c1ba8d2`) were read without merging.
-Stage those exact pack payloads outside the foundation worktree, or rerun
-against the subsequently integrated candidate:
+The integrated component and power heads are
+`f6e0136ac0ad6afdc86ebed6439c40e2ea1ff9f5` and
+`567d2aacce4d245454814a4065284dedd561ceb6`. Their final revisions
+preserve the acquisition and cross-review artifacts and correct the DDR-30
+efficiency and fitcalc table locators. Replay the supplied projections and
+the existing six-model applicability reports:
 
 ```sh
+python -B "$ev2/tests/pilot_predicates.py" > /tmp/ev2-pilot-predicates.json
 EV1_TEST_DRIVE_PDF_DIR=/tmp/ev2-pdfs python -B "$ev2/tests/pilot_replay.py" \
   "$ev2"/pilot/*/packs/*.json --report /tmp/ev2-pilot-sweep.json
 ```
 
-Initial combined semantic digest
-`1c2b65060d9954525e322f7a869ede541ddaab968cc21cc5299dff31cabae44f`.
+Integrated semantic digest
+`b50bb9aef76e1a7c544a4a67dfe0c47da5e96eb1bce1a1a3bb5ea49680543`.
 The sweep found 26 distinct rule candidates, zero exact duplicates, and 52
-unresolved observed terms. Across the six models, the test-only forward-rail
+unresolved observed terms. Of the source expressions inventoried for rule
+packs, 49 were rejected or deferred with trace records. The candidate count
+is below the 30–60 pilot target because the selected exact-source corpus
+provided 26 defensible executable projections. Acquisition scope and open
+evidence obligations limit how many can be admitted. Across the six models, the test-only forward-rail
 classification yielded 36 applicable, 162 inapplicable and 650 unresolved
 candidate instances. All 72 preview bindings for applicable candidates were
 missing. The candidates issued zero PASS outcomes. Cold and B4-cached runs
 matched. These results show where independently reviewed classifications,
 evidence and operand lineage are needed. A supplied class or condition in
 this synthetic sweep carries no hardware or checkpoint approval.
+
+The source-worker suites passed 4 component and 6 power methods at their
+pinned EDG and fitcalc revisions. Reimport reproduced the committed bytes.
+The separate runtime predicate replay uses the two workers' frozen labels
+for 26 gold, 26 poison, 26 boundary and 26 missing cases. It observed 51
+PASS, 27 FAIL and 26 UNKNOWN numeric predicate outcomes, including strict
+priority equality rejection. These outcomes exercise the exact comparator
+and numeric-domain checks after hypothetical binding. They carry no
+runtime admission or design applicability. The six-model replay above is
+the actual pre-admission applicability and binding run.
+
+The reverse links also require a trusted per-net `reverse_flow` in the
+classification overlay. An active declaration inventories each incident
+port as driving, absorbing or inactive and names exactly one reverse
+driver, the declared forward source as absorber, and the driver's
+scenario-active voltage value and reviewed lineage digest. The reverse-role
+bindings must attach to those ports. Missing or mismatched incidence,
+driving state or lineage leaves applicability unresolved. The DC power
+overstress check verifies nonnegative demand and strictly positive lower
+rating bound in addition to reviewed matching thermal and mounting context.
 
 The component ground-reference comparator is distinct from forward rail
 supply-window containment. Analog and digital aggregate current each have
@@ -142,8 +168,16 @@ nonnegative DC stress magnitude with an applicable positive rated power at
 local mounting and thermal conditions. Their shared dimension is insufficient
 for deduplication. The exact-scope decision preserves all these distinctions.
 
-Remaining work for the integrated candidate is to load the coordinator-approved
-source heads, independently review the classified subjects, terms and qualified
-lineage, promote eligible rules with receipts, and evaluate the admitted rules
-with the independent checkpoint fixtures. EV2 recomputes selectors and reports
-on each run. Incremental execution uses B4's existing memoization boundary.
+For the independent gate, start at the exact integrated PR head. Reproduce
+the two source-worker suites using the commands in their pilot READMEs, then
+the runtime predicates, six-model applicability sweep and source replay.
+Freeze independent applicability and binding expectations before examining the
+per-candidate report. Critical paths are `translation.translate`,
+`index.semantic_rule`, `runtime._reverse_flow`, `runtime._bind`,
+`runtime._admission`, `runtime.compare_bound_intervals`, and the additive
+B5/B6 cache path. Check wrong or missing source and conditions, stale lineage,
+wrong port and dual drivers, negative demand, zero rating, and equality.
+Eligibility, classifications, term mappings and lineage still require
+independent review before promotion. The Phase 1 checkpoint owns the full
+accumulated suite. EV2 recomputes selectors and reports on each run.
+Incremental execution uses B4's existing memoization boundary.

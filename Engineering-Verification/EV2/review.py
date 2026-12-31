@@ -29,6 +29,8 @@ _OBSERVATION = _object(_subject | {
 _REVERSE_FLOW = {"oneOf": [
     _object({"state": {"enum": ["inactive", "unknown"]}}),
     _object({"state": {"const": "active"}, "driver": _id, "absorber": _id,
+             "participants": {"type": "object", "propertyNames": _id,
+                              "additionalProperties": {"enum": ["driving", "absorbing", "inactive"]}},
              "drive_value": _id, "lineage_sha256": _sha}),
 ]}
 _OVERLAY = _object({}, {
