@@ -29,6 +29,8 @@ def run_suite(directory, import_dirs, pattern):
     discovery = """
 import sys
 import unittest
+# Prefer this suite over upstream test files with the same module name.
+sys.path.insert(0, sys.argv[1])
 suite = unittest.defaultTestLoader.discover(sys.argv[1], pattern=sys.argv[2])
 if not suite.countTestCases():
     print("No tests discovered", file=sys.stderr)

@@ -25,7 +25,7 @@ CASES = (
      "False", "external_identity_separate_from_result_file_pin"),
     ("external", 'for key in ("sha256", "revision")',
      'for key in ("sha256",)', "external_identity_separate_from_result_file_pin"),
-    ("verification", "if expected_lock is not None and canonical_json(detached(expected_lock)) != canonical_json(manifest[\"audit_lock\"]):",
+    ("verification", 'if canonical_json(lock) != canonical_json(manifest["audit_lock"]):',
      "if False:", "lock_current_and_changed_design"),
     ("verification", "if adapter.version != version_number:", "if False:", "unapproved_adapter_declarations"),
     ("verification", "report_sha256=external.sha256_payload(output)",

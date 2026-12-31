@@ -270,7 +270,7 @@
     "source_path": "Engineering-Verification/EV1/B6/audit/check_mutations.py",
     "destination_path": "Engineering-Verification/EV1/B6/audit/check_mutations.py",
     "source_sha256": "9b3e498f2c2d6d24e7403a25913a2d2c752fa8435b8b3aa5a11342a9502f0d32",
-    "destination_sha256": "9b3e498f2c2d6d24e7403a25913a2d2c752fa8435b8b3aa5a11342a9502f0d32"
+    "destination_sha256": "f7ee07819135c5b113b184252334de4a92e5f60247f1c059be7c628b9cf7263a"
   },
   {
     "source_revision": "618f4913eb5530294cf7e84cc0dc308fc22b4734",
@@ -396,7 +396,7 @@
     "source_path": "Engineering-Verification/EV1/run_contract_tests.py",
     "destination_path": "Engineering-Verification/EV1/run_contract_tests.py",
     "source_sha256": "475fc5b09ab30c558d060a0287964f5c1b656b51d58386af15a8d95a9d9c38ab",
-    "destination_sha256": "475fc5b09ab30c558d060a0287964f5c1b656b51d58386af15a8d95a9d9c38ab"
+    "destination_sha256": "0c847aad3a340363693c68909b81ed0d6fe0bf1a404c5d968cbc3368b4c50933"
   },
   {
     "source_revision": "259e3ea9f973c22b7f5833473710c4e509c3e067",
