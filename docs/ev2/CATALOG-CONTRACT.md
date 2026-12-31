@@ -101,10 +101,6 @@ original vendor PDFs outside Git. Report import provenance, exact source pins an
 licensing, independently reasoned case references, and duplicate proposals to Worker 1.
 The accepted Phase 1 gate follows integration and independent audit.
 
-This commit delivers the syntax and cross-reference import boundary. SQLite indexing,
-real term translation (including the four semantic false-acceptance cases with
-actual source fixtures), activation, typed binding, runtime provenance, deduplication,
-review verification, EV1 execution and incremental parity follow in Worker 1's
-foundation work. The current semantic tests exercise declared ledger mappings with
-synthetic data. The importer does no external source retrieval or digest/review
-verification and returns no electrical verdict.
+The [runtime handoff](CATALOG-RUNTIME.md) covers discovery, translation, the
+per-design review overlay and six-model replay. This schema remains the frozen
+adapter interface.
