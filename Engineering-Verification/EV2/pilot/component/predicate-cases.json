@@ -1,0 +1,16 @@
+{
+  "disclaimer": "Synthetic operand intervals only. Labels hand reasoned from the engineering role in each pair and from closed interval inclusion.",
+  "cases": {
+    "1": {"limit": ["0", "5"], "gold": ["1", "4"], "poison": ["1", "5.1"], "boundary": ["0", "5"], "missing": null},
+    "2": {"limit": ["-12", "12"], "gold": ["-10", "10"], "poison": ["-13", "9"], "boundary": ["-12", "12"], "missing": null},
+    "3": {"limit": ["0.25", "3"], "gold": ["0.5", "2.7"], "poison": ["0.125", "2.7"], "boundary": ["0.25", "3"], "missing": null},
+    "4": {"limit": ["-0.02", "0.03"], "gold": ["-0.01", "0.02"], "poison": ["-0.01", "0.04"], "boundary": ["-0.02", "0.03"], "missing": null},
+    "5": {"limit": ["0", "3.6"], "gold": ["0.1", "3.3"], "poison": ["0.1", "5"], "boundary": ["0", "3.6"], "missing": null},
+    "6": {"limit": ["-0.008", "0.008"], "gold": ["-0.005", "0.005"], "poison": ["-0.009", "0.005"], "boundary": ["-0.008", "0.008"], "missing": null},
+    "7": {"limit": ["0.4", "2.8"], "gold": ["0.8", "2"], "poison": ["0.3", "2.1"], "boundary": ["0.4", "2.8"], "missing": null},
+    "8": {"limit": ["8000000", "16000000"], "gold": ["11999990", "12000010"], "poison": ["15999990", "16000010"], "boundary": ["16000000", "16000000"], "missing": null},
+    "9": {"limit": ["-0.1", "0.1"], "gold": ["-0.02", "0.02"], "poison": ["0.08", "0.15"], "boundary": ["-0.1", "0.1"], "missing": null},
+    "10": {"limit": ["0", "0.25"], "gold": ["0.1", "0.16"], "poison": ["0.16", "0.36"], "boundary": ["0.25", "0.25"], "missing": null},
+    "11": {"limit": ["0.001", "0.01"], "gold": ["0.002", "0.008"], "poison": ["0.0005", "0.008"], "boundary": ["0.001", "0.01"], "missing": null}
+  }
+}

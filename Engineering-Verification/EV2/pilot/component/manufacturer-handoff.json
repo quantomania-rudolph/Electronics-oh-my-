@@ -1,0 +1,70 @@
+[
+  {
+    "axis": "variant",
+    "source": {
+      "source_url": "https://www.meanwell.com/Upload/PDF/DDR-30/DDR-30-SPEC.PDF",
+      "archive_path": "datasheets/DDR-30-SPEC.PDF",
+      "revision": "DDR-30-SPEC, 2026-03-31",
+      "sha256": "7f88cbe504a9688ead8c239941de58c8f1fde0b930c922461748804b9f615d72",
+      "page": 2,
+      "locator": "Specifications, INPUT voltage range, G and L column groups, note 4",
+      "license": "Manufacturer-owned; original restricted to private source inspection."
+    },
+    "applicant": "DDR-30G-5 input",
+    "offered": "DDR-30L input range of 18–75 V DC",
+    "expected": "incompatible",
+    "reason": "G uses 9–36 V DC subject to note 4. The L range comes from another input variant.",
+    "disposition": "rejected for pilot pack; illustrative cross-scope case owned by power"
+  },
+  {
+    "axis": "operating_vs_stress",
+    "source": {
+      "source_url": "https://www.st.com/resource/en/datasheet/stspin820.pdf",
+      "archive_path": "datasheets/STSPIN820.pdf",
+      "revision": "DocID031065 Rev 2, December 2017",
+      "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455",
+      "page": 6,
+      "locator": "Tables 1 and 2, VS",
+      "license": "Manufacturer-owned; original restricted to private source inspection."
+    },
+    "applicant": "STSPIN820 IC recommended VS",
+    "offered": "Absolute-maximum VS endpoints of −0.3 and 48 V",
+    "expected": "incompatible",
+    "reason": "The chip recommended operating window is 7–45 V. The stress rating cannot authorize normal operation.",
+    "disposition": "deferred pending independent manufacturer fact and binding review"
+  },
+  {
+    "axis": "typical_vs_guaranteed",
+    "source": {
+      "source_url": "https://www.meanwell.com/Upload/PDF/DDR-30/DDR-30-SPEC.PDF",
+      "archive_path": "datasheets/DDR-30-SPEC.PDF",
+      "revision": "DDR-30-SPEC, 2026-03-31",
+      "sha256": "7f88cbe504a9688ead8c239941de58c8f1fde0b930c922461748804b9f615d72",
+      "page": 2,
+      "locator": "Specifications, OUTPUT typical efficiency, DDR-30G-5 column",
+      "license": "Manufacturer-owned; original restricted to private source inspection."
+    },
+    "applicant": "Guaranteed minimum efficiency of DDR-30G-5",
+    "offered": "85% typical efficiency",
+    "expected": "incompatible",
+    "reason": "The typical column gives no guaranteed efficiency floor.",
+    "disposition": "rejected for pilot pack; illustrative cross-scope case owned by power"
+  },
+  {
+    "axis": "transient_vs_continuous",
+    "source": {
+      "source_url": "https://www.nxp.com/docs/en/data-sheet/MC33926.pdf",
+      "archive_path": "datasheets/MC33926.pdf",
+      "revision": "Rev 16, 19 February 2020",
+      "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e",
+      "page": 6,
+      "locator": "Maximum ratings, VPWR(SS) and VPWR(T)",
+      "license": "Manufacturer-owned; original restricted to private source inspection."
+    },
+    "applicant": "MC33926 steady-state supply rating",
+    "offered": "40 V transient maximum for t < 500 ms",
+    "expected": "incompatible",
+    "reason": "The 40 V transient ceiling has a strict duration guard. The separate steady-state maximum is 28 V in the same table. Neither is proof of normal operation.",
+    "disposition": "deferred pending independent manufacturer fact and binding review"
+  }
+]
