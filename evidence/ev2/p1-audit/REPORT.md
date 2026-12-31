@@ -66,8 +66,12 @@ EV1 manifest. Eight downloaded, two flagged originals excluded.
 See [matrices.csv](matrices.csv) and [binding-gaps.csv](binding-gaps.csv).
 The integrated applicability counts are observed categories without an
 independent full expected census. A pilot precision or recall estimate
-from them would be unsupported. The dedicated vocabulary identity study
-remains unmeasured. The translator cases exercise a test ledger and
+from them would be unsupported. The limited vocabulary spot check resolved one normalized French alias
+and four distinct same-unit role pairs. One unreviewed language lookup
+abstained. Eligible coverage 5/5 (95% Wilson 56.6–100%), positive
+precision and recall 1/1 (20.7–100%), specificity 4/4 (51.0–100%). The
+vocabulary assertions use a synthetic example and distinct pilot concept
+records, with no representative corpus or pre-output frozen pair IDs. The translator cases exercise a test ledger and
 test-only receipts. They do not establish actual integrated term coverage
 or authorization. Six negative claims abstained, so specificity by
 explicit rejection is 0/6 and abstention is 7/13. The six exact matches
@@ -116,7 +120,7 @@ for audit in evidence/ev2/p1-audit/check_*.py; do python -B "$audit" -v; done
 ```
 
 Scoped methods passed 12 foundation, 3 upstream manufacturer replay,
-4 component, 6 power and 3 independent, totaling 28. The source replay
+4 component, 6 power and 4 independent, totaling 29. The source replay
 included a declared B3 extension and exact cold/warm report comparisons.
 In a temporary copy, replacing the definite-violation FAIL in B5
 `checks._compare` with PASS caused the independent 49 V out-of-range
