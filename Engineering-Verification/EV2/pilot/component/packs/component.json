@@ -1,0 +1,1361 @@
+{
+  "import": {
+    "adapter": "EOM-ADAPTER-300001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "rejected",
+        "reason": "Approximate 10:1 signal-integrity heuristic needs explicit policy selection and reviewed impedance aggregation.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L55",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:55",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L119",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:119",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L147",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:147",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L152",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:152",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L159",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:159",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CanPort.py:L34",
+          "method": "adapted",
+          "native_id": "CanLogicLink.contents:34",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7f4d87e8c653104b1f57654c7ea637c32f48813e916a791dfd6980f1755fde98",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CanPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CanPort.py:L89",
+          "method": "adapted",
+          "native_id": "CanDiffLink.contents:89",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7f4d87e8c653104b1f57654c7ea637c32f48813e916a791dfd6980f1755fde98",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CanPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/I2cPort.py:L35",
+          "method": "adapted",
+          "native_id": "I2cLink.contents:35",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "97bcf845f8190207c6ba5fa74858bdc65957067dfa95389293d7c705be9c2b5f",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/I2cPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/I2cPort.py:L36",
+          "method": "adapted",
+          "native_id": "I2cLink.contents:36",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "97bcf845f8190207c6ba5fa74858bdc65957067dfa95389293d7c705be9c2b5f",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/I2cPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/I2cPort.py:L37",
+          "method": "adapted",
+          "native_id": "I2cLink.contents:37",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "97bcf845f8190207c6ba5fa74858bdc65957067dfa95389293d7c705be9c2b5f",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/I2cPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/I2cPort.py:L39",
+          "method": "adapted",
+          "native_id": "I2cLink.contents:39",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "97bcf845f8190207c6ba5fa74858bdc65957067dfa95389293d7c705be9c2b5f",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/I2cPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/I2cPort.py:L44",
+          "method": "adapted",
+          "native_id": "I2cLink.contents:44",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "97bcf845f8190207c6ba5fa74858bdc65957067dfa95389293d7c705be9c2b5f",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/I2cPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/I2sPort.py:L29",
+          "method": "adapted",
+          "native_id": "I2sLink.contents:29",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "3b5ae66278258e6c84a9874dea3c5355ee40ade83c739cef3e19618d44e7da88",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/I2sPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/I2sPort.py:L31",
+          "method": "adapted",
+          "native_id": "I2sLink.contents:31",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "3b5ae66278258e6c84a9874dea3c5355ee40ade83c739cef3e19618d44e7da88",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/I2sPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/SpiPort.py:L42",
+          "method": "adapted",
+          "native_id": "SpiLink.contents:42",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "6e0c1c817510510f187ca20605d55f982290e8ca7178c2e7e052e06012205836",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/SpiPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/UartPort.py:L24",
+          "method": "adapted",
+          "native_id": "UartLink.contents:24",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "422e731ad332864e7771c96e32712eeb71901785745923a14a5460d199f465d2",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/UartPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/UsbPort.py:L36",
+          "method": "adapted",
+          "native_id": "UsbLink.contents:36",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "32727957eaa8038f291f2272b6b962ca01de46a6cc4f5bbd8c731d37a5da43c8",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/UsbPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/UsbPort.py:L43",
+          "method": "adapted",
+          "native_id": "UsbLink.contents:43",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "32727957eaa8038f291f2272b6b962ca01de46a6cc4f5bbd8c731d37a5da43c8",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/UsbPort.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Connectivity implication requires the physical graph rather than a scalar comparison.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Resistor.py:L346",
+          "method": "adapted",
+          "native_id": "CurrentSenseResistor.__init__:346",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Resistor.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L101",
+          "method": "adapted",
+          "native_id": "IndicatorLed.__init__:101",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L165",
+          "method": "adapted",
+          "native_id": "IndicatorSinkLedResistor.__init__:165",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L258",
+          "method": "adapted",
+          "native_id": "IndicatorSinkRgbLed.__init__:258",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L259",
+          "method": "adapted",
+          "native_id": "IndicatorSinkRgbLed.__init__:259",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L260",
+          "method": "adapted",
+          "native_id": "IndicatorSinkRgbLed.__init__:260",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L261",
+          "method": "adapted",
+          "native_id": "IndicatorSinkRgbLed.__init__:261",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L328",
+          "method": "adapted",
+          "native_id": "IndicatorSinkPackedRgbLed.__init__:328",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L329",
+          "method": "adapted",
+          "native_id": "IndicatorSinkPackedRgbLed.__init__:329",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L330",
+          "method": "adapted",
+          "native_id": "IndicatorSinkPackedRgbLed.__init__:330",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/parts/Jacdac.py:L24",
+          "method": "adapted",
+          "native_id": "JacdacDataLink.contents:24",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d3bae81e9f4b64965a6fee9852061292090891b12b75e1d0188036ab4b25aad9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/parts/Jacdac.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/parts/Jacdac.py:L100",
+          "method": "adapted",
+          "native_id": "JacdacEdgeConnectorBare.contents:100",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d3bae81e9f4b64965a6fee9852061292090891b12b75e1d0188036ab4b25aad9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/parts/Jacdac.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/parts/Jacdac.py:L101",
+          "method": "adapted",
+          "native_id": "JacdacEdgeConnectorBare.contents:101",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d3bae81e9f4b64965a6fee9852061292090891b12b75e1d0188036ab4b25aad9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/parts/Jacdac.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Deprecated model: exact suffix and applicable operating conditions need independent manufacturer evidence.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/parts/Jacdac.py:L130",
+          "method": "adapted",
+          "native_id": "Rclamp0521p.contents:130",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d3bae81e9f4b64965a6fee9852061292090891b12b75e1d0188036ab4b25aad9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/parts/Jacdac.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Typical-only model capacitance cannot serve as a guaranteed upper bound.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/parts/Jacdac.py:L131",
+          "method": "adapted",
+          "native_id": "Rclamp0521p.contents:131",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d3bae81e9f4b64965a6fee9852061292090891b12b75e1d0188036ab4b25aad9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/parts/Jacdac.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Upstream explicitly widens this variant working-voltage window to suppress an ERC error.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/parts/Jacdac.py:L159",
+          "method": "adapted",
+          "native_id": "JacdacRclamp0521p.contents:159",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d3bae81e9f4b64965a6fee9852061292090891b12b75e1d0188036ab4b25aad9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/parts/Jacdac.py"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Typical-only model capacitance cannot serve as a guaranteed upper bound.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/parts/Jacdac.py:L160",
+          "method": "adapted",
+          "native_id": "JacdacRclamp0521p.contents:160",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d3bae81e9f4b64965a6fee9852061292090891b12b75e1d0188036ab4b25aad9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/parts/Jacdac.py"
+        }
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-native range containment adapted to declared, reviewed EV1 operands",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L61",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:61",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-R-300001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-native range containment adapted to declared, reviewed EV1 operands",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L63",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:63",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-R-300002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-native range containment adapted to declared, reviewed EV1 operands",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L64",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:64",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-R-300003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-native range containment adapted to declared, reviewed EV1 operands",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L66",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:66",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-R-300004@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-native range containment adapted to declared, reviewed EV1 operands",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L94",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:94",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-R-300005@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-native range containment adapted to declared, reviewed EV1 operands",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L105",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:105",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-R-300006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-native range containment adapted to declared, reviewed EV1 operands",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L117",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:117",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-R-300007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-native range containment adapted to declared, reviewed EV1 operands",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CrystalPort.py:L19",
+          "method": "adapted",
+          "native_id": "CrystalLink.contents:19",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "f4e369301bab0cdd73624b32465c632cf90ac41ed85cb2c4391f61da7ef57309",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CrystalPort.py"
+        },
+        "target": "EOM-R-300008@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-native range containment adapted to declared, reviewed EV1 operands",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/GroundPort.py:L49",
+          "method": "adapted",
+          "native_id": "GroundLink.contents:49",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7fc1e8c8398cb998f11016fd7a1e5dd51fcde1c21e371e7a7adcb911e15b9ca2",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/GroundPort.py"
+        },
+        "target": "EOM-R-300009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-native range containment adapted to declared, reviewed EV1 operands",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Resistor.py:L316",
+          "method": "adapted",
+          "native_id": "SeriesPowerResistor.__init__:316",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Resistor.py"
+        },
+        "target": "EOM-R-300010@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-native range containment adapted to declared, reviewed EV1 operands",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L222",
+          "method": "adapted",
+          "native_id": "VoltageIndicatorLed.__init__:222",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        },
+        "target": "EOM-R-300011@1"
+      }
+    ]
+  },
+  "library": "component",
+  "pack": "EOM-P-300001@1",
+  "policies": [],
+  "purpose": "catalog",
+  "rules": [
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-300001@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "analog_link"
+        },
+        "limit": {
+          "concept": "EOM-Q-300002@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "analog_link"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "component:1:boundary"
+        ],
+        "gold": [
+          "component:1:gold"
+        ],
+        "missing": [
+          "component:1:missing"
+        ],
+        "poison": [
+          "component:1:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-300001@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Source voltage must fit the intersection of modelled sink voltage windows.",
+      "review": {
+        "reason": "Awaiting independent source and binding review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "analog_link"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L61",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:61",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "title": "analog drive voltage containment"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-300003@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "analog_link"
+        },
+        "limit": {
+          "concept": "EOM-Q-300001@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "analog_link"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "component:2:boundary"
+        ],
+        "gold": [
+          "component:2:gold"
+        ],
+        "missing": [
+          "component:2:missing"
+        ],
+        "poison": [
+          "component:2:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-300002@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Source signal swing must lie within the same source model voltage envelope.",
+      "review": {
+        "reason": "Awaiting independent source and binding review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "analog_link"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L63",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:63",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "title": "analog drive signal containment"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-300003@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "analog_link"
+        },
+        "limit": {
+          "concept": "EOM-Q-300006@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "analog_link"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "component:3:boundary"
+        ],
+        "gold": [
+          "component:3:gold"
+        ],
+        "missing": [
+          "component:3:missing"
+        ],
+        "poison": [
+          "component:3:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-300003@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Source signal swing must fit the intersection of modelled sink signal windows.",
+      "review": {
+        "reason": "Awaiting independent source and binding review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "analog_link"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L64",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:64",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "title": "analog drive signal containment"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-300007@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "analog_link"
+        },
+        "limit": {
+          "concept": "EOM-Q-300008@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "analog_link"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "component:4:boundary"
+        ],
+        "gold": [
+          "component:4:gold"
+        ],
+        "missing": [
+          "component:4:missing"
+        ],
+        "poison": [
+          "component:4:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-300004@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "The sum of sink current draws must fit the source current window. Preserve the source sign convention.",
+      "review": {
+        "reason": "Awaiting independent source and binding review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "analog_link"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L66",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:66",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "title": "analog aggregate draw containment"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-300009@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "digital_link"
+        },
+        "limit": {
+          "concept": "EOM-Q-300010@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "digital_link"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "component:5:boundary"
+        ],
+        "gold": [
+          "component:5:gold"
+        ],
+        "missing": [
+          "component:5:missing"
+        ],
+        "poison": [
+          "component:5:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-300005@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Drive voltage hull over sources and bidirectional endpoints must fit all receiving endpoint voltage windows.",
+      "review": {
+        "reason": "Awaiting independent source and binding review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "digital_link"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L94",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:94",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "title": "digital drive voltage containment"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-300011@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "digital_link"
+        },
+        "limit": {
+          "concept": "EOM-Q-300012@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "digital_link"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "component:6:boundary"
+        ],
+        "gold": [
+          "component:6:gold"
+        ],
+        "missing": [
+          "component:6:missing"
+        ],
+        "poison": [
+          "component:6:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-300006@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Sum of sink and bidirectional current draws must fit the intersection of source and bidirectional current windows.",
+      "review": {
+        "reason": "Awaiting independent source and binding review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "digital_link"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L105",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:105",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "title": "digital aggregate draw containment"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-300013@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "digital_link"
+        },
+        "limit": {
+          "concept": "EOM-Q-300014@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "digital_link"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "component:7:boundary"
+        ],
+        "gold": [
+          "component:7:gold"
+        ],
+        "missing": [
+          "component:7:missing"
+        ],
+        "poison": [
+          "component:7:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-300007@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "The receiver threshold hull must lie inside the driver threshold intersection. Endpoints are source-model threshold intervals, not logic swing or typical threshold substitutes.",
+      "review": {
+        "reason": "Awaiting independent source and binding review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "digital_link"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L117",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:117",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "title": "digital receiver threshold hull containment"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-300015@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "crystal_link"
+        },
+        "limit": {
+          "concept": "EOM-Q-300016@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "crystal_link"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "component:8:boundary"
+        ],
+        "gold": [
+          "component:8:gold"
+        ],
+        "missing": [
+          "component:8:missing"
+        ],
+        "poison": [
+          "component:8:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-300008@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Crystal frequency must fit its oscillator driver window. Explicit finite windows are required before use.",
+      "review": {
+        "reason": "Awaiting independent source and binding review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "crystal_link"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CrystalPort.py:L19",
+          "method": "adapted",
+          "native_id": "CrystalLink.contents:19",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "f4e369301bab0cdd73624b32465c632cf90ac41ed85cb2c4391f61da7ef57309",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CrystalPort.py"
+        }
+      ],
+      "title": "crystal frequency containment"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-300017@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "ground_link"
+        },
+        "limit": {
+          "concept": "EOM-Q-300018@1",
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "ground_link"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "component:9:boundary"
+        ],
+        "gold": [
+          "component:9:gold"
+        ],
+        "missing": [
+          "component:9:missing"
+        ],
+        "poison": [
+          "component:9:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-300009@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Declared ground reference must fit the intersection of endpoint ground voltage windows. The EDG fallback to zero is outside the candidate.",
+      "review": {
+        "reason": "Awaiting independent source and binding review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "ground_link"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/GroundPort.py:L49",
+          "method": "adapted",
+          "native_id": "GroundLink.contents:49",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7fc1e8c8398cb998f11016fd7a1e5dd51fcde1c21e371e7a7adcb911e15b9ca2",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/GroundPort.py"
+        }
+      ],
+      "title": "ground reference voltage containment"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-300019@1",
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "series_power_resistor"
+        },
+        "limit": {
+          "concept": "EOM-Q-300020@1",
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "series_power_resistor"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "component:10:boundary"
+        ],
+        "gold": [
+          "component:10:gold"
+        ],
+        "missing": [
+          "component:10:missing"
+        ],
+        "poison": [
+          "component:10:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-300010@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Dissipation from the current enclosure and actual resistance must fit the selected resistor power window under matching conditions.",
+      "review": {
+        "reason": "Awaiting independent source and binding review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "series_power_resistor"
+        ],
+        "scope": "component"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Resistor.py:L316",
+          "method": "adapted",
+          "native_id": "SeriesPowerResistor.__init__:316",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Resistor.py"
+        }
+      ],
+      "title": "series resistor dissipation containment"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-300021@1",
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "voltage_indicator_led"
+        },
+        "limit": {
+          "concept": "EOM-Q-300022@1",
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "voltage_indicator_led"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "component:11:boundary"
+        ],
+        "gold": [
+          "component:11:gold"
+        ],
+        "missing": [
+          "component:11:missing"
+        ],
+        "poison": [
+          "component:11:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-300011@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Indicator branch current must fit the explicit requested current interval. This is a functional design target, distinct from a manufacturer limit.",
+      "review": {
+        "reason": "Awaiting independent source and binding review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "voltage_indicator_led"
+        ],
+        "scope": "component"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L222",
+          "method": "adapted",
+          "native_id": "VoltageIndicatorLed.__init__:222",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      ],
+      "title": "indicator led current draw containment"
+    }
+  ],
+  "schema_version": "ev2.catalog@1"
+}
