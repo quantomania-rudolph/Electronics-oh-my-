@@ -1,0 +1,2024 @@
+{
+  "concepts": [
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "rail forward source voltage",
+      "pin": "EOM-Q-200001@1",
+      "semantic_role": "rail_forward_source_voltage",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 66",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L66.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L66"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "rail sink operating voltage envelope",
+      "pin": "EOM-Q-200002@1",
+      "semantic_role": "rail_sink_operating_voltage_envelope",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 66",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L66.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L66"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "rail forward aggregate load current",
+      "pin": "EOM-Q-200003@1",
+      "semantic_role": "rail_forward_aggregate_load_current",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 69",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L69.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L69"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "guaranteed",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "rail forward source current envelope",
+      "pin": "EOM-Q-200004@1",
+      "semantic_role": "rail_forward_source_current_envelope",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 69",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L69.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L69"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "rail reverse source voltage",
+      "pin": "EOM-Q-200005@1",
+      "semantic_role": "rail_reverse_source_voltage",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 84",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L84.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L84"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "rail reverse sink voltage envelope",
+      "pin": "EOM-Q-200006@1",
+      "semantic_role": "rail_reverse_sink_voltage_envelope",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 84",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L84.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L84"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "rail reverse sink current draw",
+      "pin": "EOM-Q-200007@1",
+      "semantic_role": "rail_reverse_sink_current_draw",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 99",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L99.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L99"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "guaranteed",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "rail reverse source current envelope",
+      "pin": "EOM-Q-200008@1",
+      "semantic_role": "rail_reverse_source_current_envelope",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 99",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L99.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L99"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "diode path voltage ceiling after drop",
+      "pin": "EOM-Q-200009@1",
+      "semantic_role": "diode_path_voltage_ceiling_after_drop",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 32",
+          "method": "adapted",
+          "native_id": "SingleDiodePowerMerge.__init__.require.L32.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L32"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "preferred direct path voltage floor",
+      "pin": "EOM-Q-200010@1",
+      "semantic_role": "preferred_direct_path_voltage_floor",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 32",
+          "method": "adapted",
+          "native_id": "SingleDiodePowerMerge.__init__.require.L32.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L32"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "priority high path voltage floor",
+      "pin": "EOM-Q-200011@1",
+      "semantic_role": "priority_high_path_voltage_floor",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 113",
+          "method": "adapted",
+          "native_id": "PriorityPowerOr.contents.require.L113.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L113"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "priority low path voltage ceiling",
+      "pin": "EOM-Q-200012@1",
+      "semantic_role": "priority_low_path_voltage_ceiling",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 113",
+          "method": "adapted",
+          "native_id": "PriorityPowerOr.contents.require.L113.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L113"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "battery output voltage",
+      "pin": "EOM-Q-200013@1",
+      "semantic_role": "battery_output_voltage",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 16",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L16.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L16"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "battery ground adjusted voltage requirement",
+      "pin": "EOM-Q-200014@1",
+      "semantic_role": "battery_ground_adjusted_voltage_requirement",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 16",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L16.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L16"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "battery requested discharge current",
+      "pin": "EOM-Q-200015@1",
+      "semantic_role": "battery_requested_discharge_current",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 17",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L17.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L17"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "guaranteed",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "battery discharge current envelope",
+      "pin": "EOM-Q-200016@1",
+      "semantic_role": "battery_discharge_current_envelope",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 17",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L17.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L17"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "guaranteed",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "fuse trip current rating",
+      "pin": "EOM-Q-200017@1",
+      "semantic_role": "fuse_trip_current_rating",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 51",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L51.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L51"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "fuse trip current selection window",
+      "pin": "EOM-Q-200018@1",
+      "semantic_role": "fuse_trip_current_selection_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 51",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L51.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L51"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "guaranteed",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "fuse hold current rating",
+      "pin": "EOM-Q-200019@1",
+      "semantic_role": "fuse_hold_current_rating",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 52",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L52.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L52"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "fuse hold current selection window",
+      "pin": "EOM-Q-200020@1",
+      "semantic_role": "fuse_hold_current_selection_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 52",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L52.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L52"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "fuse applied open circuit voltage",
+      "pin": "EOM-Q-200021@1",
+      "semantic_role": "fuse_applied_open_circuit_voltage",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 53",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L53.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L53"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "absolute_maximum",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "fuse maximum operating voltage envelope",
+      "pin": "EOM-Q-200022@1",
+      "semantic_role": "fuse_maximum_operating_voltage_envelope",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 53",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L53.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L53"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "regulator output voltage",
+      "pin": "EOM-Q-200023@1",
+      "semantic_role": "regulator_output_voltage",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 41",
+          "method": "adapted",
+          "native_id": "VoltageRegulator.contents.require.L41.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "e6407caa9dbc6818183ac9e045593769e51218710ee4666ff8044ba9f9bc7268",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/VoltageRegulator.py#L41"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "regulator requested output voltage window",
+      "pin": "EOM-Q-200024@1",
+      "semantic_role": "regulator_requested_output_voltage_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 41",
+          "method": "adapted",
+          "native_id": "VoltageRegulator.contents.require.L41.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "e6407caa9dbc6818183ac9e045593769e51218710ee4666ff8044ba9f9bc7268",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/VoltageRegulator.py#L41"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "power",
+      "label": "component dc dissipated power magnitude",
+      "pin": "EOM-Q-200025@1",
+      "semantic_role": "component_dc_dissipated_power_magnitude",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "line 39",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.P/Pmax.concept.demand",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "guaranteed",
+        "time_basis": "steady_state"
+      },
+      "dimension": "power",
+      "label": "component dc dissipation rating at local conditions",
+      "pin": "EOM-Q-200026@1",
+      "semantic_role": "component_dc_dissipation_rating_at_local_conditions",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "line 39",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.P/Pmax.concept.limit",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+        }
+      ],
+      "unit": "W"
+    }
+  ],
+  "import": {
+    "adapter": "EOM-ADAPTER-200001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 66",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L66.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L66"
+        },
+        "target": "EOM-Q-200001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 66",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L66.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L66"
+        },
+        "target": "EOM-T-200001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 66",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L66.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L66"
+        },
+        "target": "EOM-Q-200002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 66",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L66.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L66"
+        },
+        "target": "EOM-T-200002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 69",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L69.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L69"
+        },
+        "target": "EOM-Q-200003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 69",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L69.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L69"
+        },
+        "target": "EOM-T-200003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 69",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L69.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L69"
+        },
+        "target": "EOM-Q-200004@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 69",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L69.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L69"
+        },
+        "target": "EOM-T-200004@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 84",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L84.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L84"
+        },
+        "target": "EOM-Q-200005@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 84",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L84.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L84"
+        },
+        "target": "EOM-T-200005@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 84",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L84.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L84"
+        },
+        "target": "EOM-Q-200006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 84",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L84.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L84"
+        },
+        "target": "EOM-T-200006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 88",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L88.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L88"
+        },
+        "target": "EOM-T-200007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 88",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L88.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L88"
+        },
+        "target": "EOM-T-200008@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 92",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L92.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L92"
+        },
+        "target": "EOM-T-200009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 92",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L92.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L92"
+        },
+        "target": "EOM-T-200010@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 99",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L99.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L99"
+        },
+        "target": "EOM-Q-200007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 99",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L99.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L99"
+        },
+        "target": "EOM-T-200011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 99",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L99.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L99"
+        },
+        "target": "EOM-Q-200008@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 99",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L99.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L99"
+        },
+        "target": "EOM-T-200012@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 32",
+          "method": "adapted",
+          "native_id": "SingleDiodePowerMerge.__init__.require.L32.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L32"
+        },
+        "target": "EOM-Q-200009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 32",
+          "method": "adapted",
+          "native_id": "SingleDiodePowerMerge.__init__.require.L32.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L32"
+        },
+        "target": "EOM-T-200013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 32",
+          "method": "adapted",
+          "native_id": "SingleDiodePowerMerge.__init__.require.L32.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L32"
+        },
+        "target": "EOM-Q-200010@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 32",
+          "method": "adapted",
+          "native_id": "SingleDiodePowerMerge.__init__.require.L32.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L32"
+        },
+        "target": "EOM-T-200014@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 113",
+          "method": "adapted",
+          "native_id": "PriorityPowerOr.contents.require.L113.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L113"
+        },
+        "target": "EOM-Q-200011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 113",
+          "method": "adapted",
+          "native_id": "PriorityPowerOr.contents.require.L113.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L113"
+        },
+        "target": "EOM-T-200015@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 113",
+          "method": "adapted",
+          "native_id": "PriorityPowerOr.contents.require.L113.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L113"
+        },
+        "target": "EOM-Q-200012@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 113",
+          "method": "adapted",
+          "native_id": "PriorityPowerOr.contents.require.L113.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L113"
+        },
+        "target": "EOM-T-200016@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 16",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L16.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L16"
+        },
+        "target": "EOM-Q-200013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 16",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L16.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L16"
+        },
+        "target": "EOM-T-200017@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 16",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L16.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L16"
+        },
+        "target": "EOM-Q-200014@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 16",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L16.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L16"
+        },
+        "target": "EOM-T-200018@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 17",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L17.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L17"
+        },
+        "target": "EOM-Q-200015@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 17",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L17.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L17"
+        },
+        "target": "EOM-T-200019@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 17",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L17.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L17"
+        },
+        "target": "EOM-Q-200016@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 17",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L17.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L17"
+        },
+        "target": "EOM-T-200020@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 51",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L51.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L51"
+        },
+        "target": "EOM-Q-200017@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 51",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L51.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L51"
+        },
+        "target": "EOM-T-200021@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 51",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L51.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L51"
+        },
+        "target": "EOM-Q-200018@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 51",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L51.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L51"
+        },
+        "target": "EOM-T-200022@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 52",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L52.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L52"
+        },
+        "target": "EOM-Q-200019@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 52",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L52.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L52"
+        },
+        "target": "EOM-T-200023@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 52",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L52.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L52"
+        },
+        "target": "EOM-Q-200020@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 52",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L52.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L52"
+        },
+        "target": "EOM-T-200024@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 53",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L53.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L53"
+        },
+        "target": "EOM-Q-200021@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 53",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L53.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L53"
+        },
+        "target": "EOM-T-200025@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 53",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L53.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L53"
+        },
+        "target": "EOM-Q-200022@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 53",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L53.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L53"
+        },
+        "target": "EOM-T-200026@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 41",
+          "method": "adapted",
+          "native_id": "VoltageRegulator.contents.require.L41.concept.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "e6407caa9dbc6818183ac9e045593769e51218710ee4666ff8044ba9f9bc7268",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/VoltageRegulator.py#L41"
+        },
+        "target": "EOM-Q-200023@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 41",
+          "method": "adapted",
+          "native_id": "VoltageRegulator.contents.require.L41.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "e6407caa9dbc6818183ac9e045593769e51218710ee4666ff8044ba9f9bc7268",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/VoltageRegulator.py#L41"
+        },
+        "target": "EOM-T-200027@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 41",
+          "method": "adapted",
+          "native_id": "VoltageRegulator.contents.require.L41.concept.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "e6407caa9dbc6818183ac9e045593769e51218710ee4666ff8044ba9f9bc7268",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/VoltageRegulator.py#L41"
+        },
+        "target": "EOM-Q-200024@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 41",
+          "method": "adapted",
+          "native_id": "VoltageRegulator.contents.require.L41.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "e6407caa9dbc6818183ac9e045593769e51218710ee4666ff8044ba9f9bc7268",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/VoltageRegulator.py#L41"
+        },
+        "target": "EOM-T-200028@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 39",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.P/Pmax.concept.demand",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+        },
+        "target": "EOM-Q-200025@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 39",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.P/Pmax.operand.demand",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+        },
+        "target": "EOM-T-200029@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Proposed typed operand for this selected source semantics.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 39",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.P/Pmax.concept.limit",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+        },
+        "target": "EOM-Q-200026@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Retains the observed operand without enabling alias binding.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 39",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.P/Pmax.operand.limit",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+        },
+        "target": "EOM-T-200030@1"
+      }
+    ]
+  },
+  "library": "vocabulary",
+  "pack": "EOM-P-200002@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1",
+  "terms": [
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200001@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200001@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 66",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L66.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L66"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200002@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200002@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 66",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L66.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L66"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200003@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200003@1; no standalone exact alias has been reviewed.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 69",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L69.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L69"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.current_draw"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200004@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200004@1; no standalone exact alias has been reviewed.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 69",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L69.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L69"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.current_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200005@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200005@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 84",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L84.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L84"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.reverse_voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200006@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200006@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 84",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L84.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L84"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.reverse_voltage_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200007@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200005@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 88",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L88.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L88"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.reverse_voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200008@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200002@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 88",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L88.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L88"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200009@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200001@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 92",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L92.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L92"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200010@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200006@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 92",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L92.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L92"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.reverse_voltage_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200011@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200007@1; no standalone exact alias has been reviewed.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 99",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L99.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L99"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.reverse_current_draw"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200012@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200008@1; no standalone exact alias has been reviewed.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 99",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L99.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L99"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.reverse_current_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200013@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200009@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 32",
+          "method": "adapted",
+          "native_id": "SingleDiodePowerMerge.__init__.require.L32.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L32"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.pwr_in_diode.link().voltage.upper() - self.diode.voltage_drop.lower()"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200014@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200010@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 32",
+          "method": "adapted",
+          "native_id": "SingleDiodePowerMerge.__init__.require.L32.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L32"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.pwr_in.link().voltage.lower()"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200015@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200011@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 113",
+          "method": "adapted",
+          "native_id": "PriorityPowerOr.contents.require.L113.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L113"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.pwr_hi.link().voltage.lower()"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200016@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200012@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 113",
+          "method": "adapted",
+          "native_id": "PriorityPowerOr.contents.require.L113.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L113"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.pwr_lo.link().voltage.upper()"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200017@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200013@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 16",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L16.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L16"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.pwr.voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200018@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200014@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 16",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L16.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L16"
+        }
+      ],
+      "state": "unknown",
+      "token": "voltage + self.gnd.link().voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200019@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200015@1; no standalone exact alias has been reviewed.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 17",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L17.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L17"
+        }
+      ],
+      "state": "unknown",
+      "token": "current"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200020@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200016@1; no standalone exact alias has been reviewed.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 17",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L17.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L17"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.pwr.current_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200021@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200017@1; no standalone exact alias has been reviewed.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 51",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L51.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L51"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.actual_trip_current"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200022@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200018@1; no standalone exact alias has been reviewed.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 51",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L51.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L51"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.trip_current"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200023@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200019@1; no standalone exact alias has been reviewed.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 52",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L52.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L52"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.actual_hold_current"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200024@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200020@1; no standalone exact alias has been reviewed.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 52",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L52.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L52"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.hold_current"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200025@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200021@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 53",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L53.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L53"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200026@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200022@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 53",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L53.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L53"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.actual_voltage_rating"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200027@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200023@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 41",
+          "method": "adapted",
+          "native_id": "VoltageRegulator.contents.require.L41.operand.demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "e6407caa9dbc6818183ac9e045593769e51218710ee4666ff8044ba9f9bc7268",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/VoltageRegulator.py#L41"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.pwr_out.voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200028@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200024@1; no standalone exact alias has been reviewed.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 41",
+          "method": "adapted",
+          "native_id": "VoltageRegulator.contents.require.L41.operand.limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "e6407caa9dbc6818183ac9e045593769e51218710ee4666ff8044ba9f9bc7268",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/VoltageRegulator.py#L41"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.output_voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200029@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200025@1; no standalone exact alias has been reviewed.",
+      "source_unit": "W",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "line 39",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.P/Pmax.operand.demand",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+        }
+      ],
+      "state": "unknown",
+      "token": "p"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-200030@1",
+      "reason": "Contextual source expression for proposed EOM-Q-200026@1; no standalone exact alias has been reviewed.",
+      "source_unit": "W",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "line 39",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.P/Pmax.operand.limit",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L39"
+        }
+      ],
+      "state": "unknown",
+      "token": "pmax"
+    }
+  ]
+}
