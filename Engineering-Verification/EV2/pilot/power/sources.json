@@ -1,0 +1,68 @@
+{
+  "edg": {
+    "files": {
+      "LICENSE": {
+        "sha256": "f623e04f0fcfcdc65fc48874c8c19ecc91db2984ec4f8913386bb219568d0098",
+        "size": 1566
+      },
+      "compiler/src/main/scala/edg/compiler/ExprEvaluate.scala": {
+        "sha256": "aa3540d746e6bfa1422ff55042336719bb3c39fd2b9b24d43f952472db2925f8",
+        "size": 27886
+      },
+      "edg/abstract_parts/Battery.py": {
+        "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+        "size": 713
+      },
+      "edg/abstract_parts/Fuse.py": {
+        "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+        "size": 6036
+      },
+      "edg/abstract_parts/VoltageRegulator.py": {
+        "sha256": "e6407caa9dbc6818183ac9e045593769e51218710ee4666ff8044ba9f9bc7268",
+        "size": 3347
+      },
+      "edg/circuits/PowerConditioning.py": {
+        "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+        "size": 17508
+      },
+      "edg/core/ConstraintExpr.py": {
+        "sha256": "8ee2a48c971cccd2845b0da31b82f6449bb04ddad3a4edfbbda93c6eb05f972e",
+        "size": 27362
+      },
+      "edg/electronics_interfaces/VoltagePorts.py": {
+        "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+        "size": 13325
+      },
+      "reference_library.md": {
+        "sha256": "30cf65acb16abd325f82babe868528a4ee88005c68c228d01e00322aaf2d78f8",
+        "size": 20579
+      }
+    },
+    "license": "BSD-3-Clause",
+    "repository": "https://github.com/BerkeleyHCI/PolymorphicBlocks",
+    "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8"
+  },
+  "fit": {
+    "files": {
+      "LICENSE": {
+        "sha256": "cc88f3423c939e1b83bd836463c3416693015936684e8a03c241ac47ea95f278",
+        "size": 1066
+      },
+      "README.md": {
+        "sha256": "c483062a7ff97dbf6db9b4672eda8db7ab1f81b3c20f7725c61b621b0a2f48a0",
+        "size": 54125
+      },
+      "derating/derating.go": {
+        "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+        "size": 7778
+      },
+      "derating/rules.go": {
+        "sha256": "ec5c8b1d5121a29f283e536e43d4a6c52e60831482b1b5f1e132b4ff5a8ab7d2",
+        "size": 4032
+      }
+    },
+    "license": "MIT",
+    "repository": "https://github.com/rveen/fitcalc",
+    "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28"
+  }
+}
