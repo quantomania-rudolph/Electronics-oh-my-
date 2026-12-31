@@ -41,7 +41,7 @@
       "revision": "DDR-30-SPEC, 2026-03-31",
       "sha256": "7f88cbe504a9688ead8c239941de58c8f1fde0b930c922461748804b9f615d72",
       "page": 2,
-      "locator": "Specifications, OUTPUT typical efficiency, DDR-30G-5 column",
+      "locator": "Specifications, INPUT typical efficiency, DDR-30G-5 column",
       "license": "Manufacturer-owned; original restricted to private source inspection."
     },
     "applicant": "Guaranteed minimum efficiency of DDR-30G-5",
