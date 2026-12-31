@@ -1,0 +1,242 @@
+{
+  "drv8876.vm": {
+    "document": "drv8876",
+    "field": "VM",
+    "lower": "4.5",
+    "upper": "37",
+    "unit": "V",
+    "locator": "\u00a76.3 p4",
+    "conditions": "Published conditions apply; screening only; no full qualification",
+    "rating": "operating"
+  },
+  "drv8876.peak": {
+    "document": "drv8876",
+    "field": "peak output current",
+    "lower": "0",
+    "upper": "3.5",
+    "unit": "A",
+    "locator": "\u00a76.3 p4 note 1",
+    "conditions": "Peak only; power dissipation and thermal limits must be observed",
+    "rating": "peak"
+  },
+  "drv8871.vm": {
+    "document": "drv8871",
+    "field": "VM",
+    "lower": "6.5",
+    "upper": "45",
+    "unit": "V",
+    "locator": "\u00a76.3 p4",
+    "conditions": "Published conditions apply; screening only; no full qualification",
+    "rating": "operating"
+  },
+  "drv8871.peak": {
+    "document": "drv8871",
+    "field": "peak output current",
+    "lower": "0",
+    "upper": "3.6",
+    "unit": "A",
+    "locator": "\u00a76.3 p4 note 2",
+    "conditions": "Peak only; power dissipation and thermal limits must be observed",
+    "rating": "peak"
+  },
+  "buck.vin": {
+    "document": "tps54302",
+    "field": "VIN",
+    "lower": "4.5",
+    "upper": "28",
+    "unit": "V",
+    "locator": "\u00a75.3 p4",
+    "conditions": "Published conditions apply; screening only; no full qualification",
+    "rating": "operating"
+  },
+  "buck.abs": {
+    "document": "tps54302",
+    "field": "VIN absolute max",
+    "lower": "-0.3",
+    "upper": "30",
+    "unit": "V",
+    "locator": "\u00a75.1 p4",
+    "conditions": "Absolute maximum is not functional operating rating",
+    "rating": "absolute_max"
+  },
+  "evm.vin": {
+    "document": "tps54302evm",
+    "field": "board VIN",
+    "lower": "8",
+    "upper": "28",
+    "unit": "V",
+    "locator": "\u00a71.1 Table 1-1 p2",
+    "conditions": "Published conditions apply; screening only; no full qualification",
+    "rating": "operating"
+  },
+  "evm.iout": {
+    "document": "tps54302evm",
+    "field": "board output current",
+    "lower": "0",
+    "upper": "3",
+    "unit": "A",
+    "locator": "\u00a71.2 Table 1-2 p2",
+    "conditions": "VIN 8 to 28 V; documented test conditions incl ambient 25 C",
+    "rating": "operating"
+  },
+  "evmdrv.i": {
+    "document": "drv8876evm",
+    "field": "board continuous output current",
+    "lower": "0",
+    "upper": "1.7",
+    "unit": "A",
+    "locator": "p1 caution",
+    "conditions": "Each channel, extended periods at ambient 25 C",
+    "rating": "operating"
+  },
+  "ldo.vin": {
+    "document": "tps7a20",
+    "field": "VIN",
+    "lower": "1.6",
+    "upper": "6",
+    "unit": "V",
+    "locator": "\u00a75.3 p5",
+    "conditions": "Published conditions apply; screening only; no full qualification",
+    "rating": "operating"
+  },
+  "ldo.iout": {
+    "document": "tps7a20",
+    "field": "IOUT",
+    "lower": "0",
+    "upper": "0.3",
+    "unit": "A",
+    "locator": "\u00a75.3 p5",
+    "conditions": "Additional dropout, power, package, and capacitor conditions apply",
+    "rating": "operating"
+  },
+  "ina.vs": {
+    "document": "ina226",
+    "field": "operating supply range",
+    "lower": "2.7",
+    "upper": "5.5",
+    "unit": "V",
+    "locator": "\u00a75.5 p6 power supply",
+    "conditions": "Published conditions apply; screening only; no full qualification",
+    "rating": "operating"
+  },
+  "ina.bus": {
+    "document": "ina226",
+    "field": "bus voltage input",
+    "lower": "0",
+    "upper": "36",
+    "unit": "V",
+    "locator": "\u00a75.5 p5 electrical characteristics, note 1 p6",
+    "conditions": "Bus input distinct from operating supply; specified electrical conditions apply",
+    "rating": "operating"
+  },
+  "efuse.vin": {
+    "document": "tps25947",
+    "field": "VIN",
+    "lower": "2.7",
+    "upper": "23",
+    "unit": "V",
+    "locator": "\u00a76.3 p8 note 1",
+    "conditions": "Note 1 and operating/junction limits apply; no trip/timing claim",
+    "rating": "operating"
+  },
+  "efuse.i": {
+    "document": "tps25947",
+    "field": "continuous switch current",
+    "lower": "0",
+    "upper": "5.5",
+    "unit": "A",
+    "locator": "\u00a76.3 p8",
+    "conditions": "TJ <= 125 C; current-limit, SOA, and thermal conditions still apply",
+    "rating": "operating"
+  },
+  "iso.v1low": {
+    "document": "iso1042",
+    "field": "VCC1 1.8 V operation",
+    "lower": "1.71",
+    "upper": "1.89",
+    "unit": "V",
+    "locator": "\u00a75.4 p5",
+    "conditions": "Published conditions apply; screening only; no full qualification",
+    "rating": "operating"
+  },
+  "iso.v1high": {
+    "document": "iso1042",
+    "field": "VCC1 2.5,3.3,5.5 V operation",
+    "lower": "2.25",
+    "upper": "5.5",
+    "unit": "V",
+    "locator": "\u00a75.4 p5",
+    "conditions": "Published conditions apply; screening only; no full qualification",
+    "rating": "operating"
+  },
+  "iso.v2": {
+    "document": "iso1042",
+    "field": "VCC2",
+    "lower": "4.5",
+    "upper": "5.5",
+    "unit": "V",
+    "locator": "\u00a75.4 p5",
+    "conditions": "Published conditions apply; screening only; no full qualification",
+    "rating": "operating"
+  },
+  "can.vcc": {
+    "document": "sn65hvd230",
+    "field": "VCC",
+    "lower": "3",
+    "upper": "3.6",
+    "unit": "V",
+    "locator": "\u00a78.3 p6",
+    "conditions": "Published conditions apply; screening only; no full qualification",
+    "rating": "operating"
+  },
+  "adc.vdd": {
+    "document": "ads1115",
+    "field": "VDD",
+    "lower": "2",
+    "upper": "5.5",
+    "unit": "V",
+    "locator": "\u00a75.3 p4",
+    "conditions": "Published conditions apply; screening only; no full qualification",
+    "rating": "operating"
+  },
+  "diode19.vrrm": {
+    "document": "vishay-1n5819",
+    "field": "1N5819 repetitive peak reverse voltage",
+    "lower": "0",
+    "upper": "40",
+    "unit": "V",
+    "locator": "p1 maximum ratings",
+    "conditions": "Repetitive reverse stress limit only; no forward loss/thermal qualification",
+    "rating": "absolute_max"
+  },
+  "diode17.vrrm": {
+    "document": "vishay-1n5819",
+    "field": "1N5817 repetitive peak reverse voltage",
+    "lower": "0",
+    "upper": "20",
+    "unit": "V",
+    "locator": "p1 maximum ratings",
+    "conditions": "Repetitive reverse stress limit only; no forward loss/thermal qualification",
+    "rating": "absolute_max"
+  },
+  "st.vrrm": {
+    "document": "st-stps5l60",
+    "field": "STPS5L60 repetitive peak reverse voltage",
+    "lower": "0",
+    "upper": "60",
+    "unit": "V",
+    "locator": "p1 product summary",
+    "conditions": "Repetitive reverse stress only; no forward loss/thermal qualification",
+    "rating": "absolute_max"
+  },
+  "ideal.anode": {
+    "document": "lm74700-q1",
+    "field": "ANODE to GND",
+    "lower": "-60",
+    "upper": "60",
+    "unit": "V",
+    "locator": "\u00a76.3 p5",
+    "conditions": "Pin voltage constraint only; external MOSFET, startup and operating conditions require separate evidence",
+    "rating": "operating"
+  }
+}

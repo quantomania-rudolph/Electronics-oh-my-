@@ -1,0 +1,682 @@
+[
+  {
+    "id": "M01",
+    "name": "12V motion branch",
+    "sector": "motion",
+    "topology": "battery -> driver -> DC motor; common return",
+    "checks": [
+      {
+        "fact": "drv8876.vm",
+        "low": "11",
+        "high": "13",
+        "expected": "PASS"
+      },
+      {
+        "fact": "drv8876.peak",
+        "low": "0",
+        "high": "2",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M02",
+    "name": "5V embedded conversion board",
+    "sector": "embedded",
+    "topology": "12V source -> TPS54302EVM -> ADC on 5V rail; common return",
+    "checks": [
+      {
+        "fact": "evm.vin",
+        "low": "11",
+        "high": "13",
+        "expected": "PASS"
+      },
+      {
+        "fact": "adc.vdd",
+        "low": "4.9",
+        "high": "5.1",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M03",
+    "name": "eFuse protected motor branch",
+    "sector": "power",
+    "topology": "18V source -> TPS25947 -> DRV8871 -> DC motor; common return",
+    "checks": [
+      {
+        "fact": "efuse.vin",
+        "low": "17",
+        "high": "19",
+        "expected": "PASS"
+      },
+      {
+        "fact": "drv8871.vm",
+        "low": "16",
+        "high": "19",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown. TPS25947 variant and clamp setting unspecified; TPS259472x input constrained by selected clamp voltage.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M04",
+    "name": "DRV8876 EVM long duty",
+    "sector": "motion",
+    "topology": "12V source -> DRV8876EVM -> DC motor at 25C",
+    "checks": [
+      {
+        "fact": "drv8876.vm",
+        "low": "11",
+        "high": "13",
+        "expected": "PASS"
+      },
+      {
+        "fact": "evmdrv.i",
+        "low": "1.8",
+        "high": "2.0",
+        "expected": "FAIL"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown. EVM current condition at 25 C only; thermal and duty-cycle qualification outstanding.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M05",
+    "name": "Embedded CAN and ADC rail",
+    "sector": "embedded",
+    "topology": "5V supplied LDO -> 3.3V CAN and ADC shared rail",
+    "checks": [
+      {
+        "fact": "ldo.vin",
+        "low": "4.8",
+        "high": "5.2",
+        "expected": "PASS"
+      },
+      {
+        "fact": "can.vcc",
+        "low": "3.2",
+        "high": "3.4",
+        "expected": "PASS"
+      },
+      {
+        "fact": "adc.vdd",
+        "low": "3.2",
+        "high": "3.4",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M06",
+    "name": "24V power distribution and monitoring",
+    "sector": "power",
+    "topology": "source -> buck EVM; INA226 shunt branch and 5V monitor supply",
+    "checks": [
+      {
+        "fact": "evm.vin",
+        "low": "23",
+        "high": "25",
+        "expected": "PASS"
+      },
+      {
+        "fact": "ina.bus",
+        "low": "23",
+        "high": "25",
+        "expected": "PASS"
+      },
+      {
+        "fact": "ina.vs",
+        "low": "4.8",
+        "high": "5.2",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M07",
+    "name": "6V board scope poison",
+    "sector": "embedded",
+    "topology": "6V source -> TPS54302EVM -> downstream load",
+    "checks": [
+      {
+        "fact": "buck.vin",
+        "low": "6",
+        "high": "6",
+        "expected": "PASS"
+      },
+      {
+        "fact": "evm.vin",
+        "low": "6",
+        "high": "6",
+        "expected": "FAIL"
+      }
+    ],
+    "limitations": "IC rating is separate informational check, not board acceptance.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M08",
+    "name": "24V protected driver overrange",
+    "sector": "power",
+    "topology": "24V source -> eFuse -> DRV8876 -> DC motor",
+    "checks": [
+      {
+        "fact": "efuse.vin",
+        "low": "24",
+        "high": "24",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "drv8876.vm",
+        "low": "24",
+        "high": "24",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M09",
+    "name": "isolated CAN two supplies",
+    "sector": "embedded",
+    "topology": "1.8V logic supply -> VCC1; separate isolated 5V -> VCC2",
+    "checks": [
+      {
+        "fact": "iso.v1low",
+        "low": "1.78",
+        "high": "1.82",
+        "expected": "PASS"
+      },
+      {
+        "fact": "iso.v2",
+        "low": "4.9",
+        "high": "5.1",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M10",
+    "name": "36V motion with monitor",
+    "sector": "motion",
+    "topology": "36V source -> DRV8871 -> load; INA226 senses supply; separate 3.3V monitor supply",
+    "checks": [
+      {
+        "fact": "drv8871.vm",
+        "low": "35",
+        "high": "37",
+        "expected": "PASS"
+      },
+      {
+        "fact": "ina.bus",
+        "low": "35",
+        "high": "37",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "ina.vs",
+        "low": "3.2",
+        "high": "3.4",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M11",
+    "name": "29V IC recommended versus absolute",
+    "sector": "power",
+    "topology": "29V source -> TPS54302 -> load",
+    "checks": [
+      {
+        "fact": "buck.vin",
+        "low": "29",
+        "high": "29",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "buck.abs",
+        "low": "29",
+        "high": "29",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Absolute limit check is separate; it cannot satisfy recommended-operation check.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M12",
+    "name": "5V motion driver undervoltage",
+    "sector": "motion",
+    "topology": "5V source -> DRV8871 -> DC motor",
+    "checks": [
+      {
+        "fact": "drv8871.vm",
+        "low": "4.9",
+        "high": "5.1",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "drv8871.peak",
+        "low": "0",
+        "high": "1.5",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown. Peak motor current screen is not a continuous thermal rating and does not rescue a supply failure.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M13",
+    "name": "eFuse current limit envelope",
+    "sector": "power",
+    "topology": "12V source -> TPS25947 -> resistive load; supplied TJ <=125C",
+    "checks": [
+      {
+        "fact": "efuse.vin",
+        "low": "11",
+        "high": "13",
+        "expected": "PASS"
+      },
+      {
+        "fact": "efuse.i",
+        "low": "5.6",
+        "high": "6",
+        "expected": "FAIL"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown. TPS25947 variant and clamp setting unspecified; check clip/clamp applicability separately.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M14",
+    "name": "converter overload",
+    "sector": "power",
+    "topology": "12V -> buck EVM -> parallel loads (declared total output current)",
+    "checks": [
+      {
+        "fact": "evm.vin",
+        "low": "11",
+        "high": "13",
+        "expected": "PASS"
+      },
+      {
+        "fact": "evm.iout",
+        "low": "3.1",
+        "high": "3.4",
+        "expected": "FAIL"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M15",
+    "name": "incorrect monitor supply",
+    "sector": "embedded",
+    "topology": "24V bus -> INA226 sense; mistaken 24V local supply",
+    "checks": [
+      {
+        "fact": "ina.bus",
+        "low": "23",
+        "high": "25",
+        "expected": "PASS"
+      },
+      {
+        "fact": "ina.vs",
+        "low": "23",
+        "high": "25",
+        "expected": "FAIL"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M16",
+    "name": "LDO overvoltage",
+    "sector": "embedded",
+    "topology": "regulated 7V source -> TPS7A20 -> ADC",
+    "checks": [
+      {
+        "fact": "ldo.vin",
+        "low": "6.8",
+        "high": "7.2",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "adc.vdd",
+        "low": "3.25",
+        "high": "3.35",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M17",
+    "name": "LDO combined load overload",
+    "sector": "embedded",
+    "topology": "5V -> TPS7A20 -> CAN and ADC plus declared auxiliary load",
+    "checks": [
+      {
+        "fact": "ldo.vin",
+        "low": "4.9",
+        "high": "5.1",
+        "expected": "PASS"
+      },
+      {
+        "fact": "ldo.iout",
+        "low": "0.31",
+        "high": "0.4",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "can.vcc",
+        "low": "3.2",
+        "high": "3.4",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M18",
+    "name": "isolated CAN supply sag",
+    "sector": "embedded",
+    "topology": "3.3V logic -> VCC1; separate isolated source -> VCC2",
+    "checks": [
+      {
+        "fact": "iso.v1high",
+        "low": "3.2",
+        "high": "3.4",
+        "expected": "PASS"
+      },
+      {
+        "fact": "iso.v2",
+        "low": "4.2",
+        "high": "4.4",
+        "expected": "FAIL"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M19",
+    "name": "CAN incorrect rail",
+    "sector": "embedded",
+    "topology": "5V rail -> SN65HVD230 and ADS1115",
+    "checks": [
+      {
+        "fact": "can.vcc",
+        "low": "4.8",
+        "high": "5.2",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "adc.vdd",
+        "low": "4.8",
+        "high": "5.2",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M20",
+    "name": "5V ADC transducer supply spike",
+    "sector": "embedded",
+    "topology": "5V rail -> ADS1115; source tolerance reaches 5.7V",
+    "checks": [
+      {
+        "fact": "adc.vdd",
+        "low": "4.8",
+        "high": "5.7",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "ina.vs",
+        "low": "4.8",
+        "high": "5.7",
+        "expected": "FAIL"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown. INA226 check is not represented in topology description; connection unverified.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M21",
+    "name": "reverse blocking 24V diode variant",
+    "sector": "power",
+    "topology": "24V source -> diode OR branch; declared reverse transient 25V",
+    "checks": [
+      {
+        "fact": "diode17.vrrm",
+        "low": "23",
+        "high": "25",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "diode19.vrrm",
+        "low": "23",
+        "high": "25",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Compare alternate components, not simultaneous branch acceptance.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M22",
+    "name": "48V reverse transient comparison",
+    "sector": "power",
+    "topology": "48V battery reverse-blocking branch; 50V declared repetitive reverse stress",
+    "checks": [
+      {
+        "fact": "diode19.vrrm",
+        "low": "48",
+        "high": "50",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "st.vrrm",
+        "low": "48",
+        "high": "50",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Absolute stress checks only; no thermal or surge qualification.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M23",
+    "name": "ideal diode controller pin overrange",
+    "sector": "power",
+    "topology": "two supply OR branch with controller and external FET; ANODE pin 62V",
+    "checks": [
+      {
+        "fact": "ideal.anode",
+        "low": "61",
+        "high": "63",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "st.vrrm",
+        "low": "55",
+        "high": "59",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Controller pin check only; external FET model and sharing unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M24",
+    "name": "motor short peak model",
+    "sector": "motion",
+    "topology": "12V battery -> DRV8876 -> motor with declared transient peak current",
+    "checks": [
+      {
+        "fact": "drv8876.vm",
+        "low": "11",
+        "high": "13",
+        "expected": "PASS"
+      },
+      {
+        "fact": "drv8876.peak",
+        "low": "3.6",
+        "high": "4",
+        "expected": "FAIL"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M25",
+    "name": "DRV8871 extended input high",
+    "sector": "motion",
+    "topology": "nominal 48V bus -> motor driver -> motor",
+    "checks": [
+      {
+        "fact": "drv8871.vm",
+        "low": "46",
+        "high": "50",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "drv8871.peak",
+        "low": "0",
+        "high": "2",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown. Peak motor current screen is not a continuous thermal rating and does not rescue a supply failure.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M26",
+    "name": "low-voltage eFuse startup",
+    "sector": "power",
+    "topology": "2.5V source -> TPS25947 -> logic load",
+    "checks": [
+      {
+        "fact": "efuse.vin",
+        "low": "2.3",
+        "high": "2.6",
+        "expected": "FAIL"
+      },
+      {
+        "fact": "adc.vdd",
+        "low": "2.3",
+        "high": "2.6",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown. ADC load/configuration not specified.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M27",
+    "name": "split logic rail alternative modes",
+    "sector": "embedded",
+    "topology": "1.8V logic mode and 3.3V logic mode -> ISO1042 side 1",
+    "checks": [
+      {
+        "fact": "iso.v1low",
+        "low": "1.8",
+        "high": "1.85",
+        "expected": "PASS"
+      },
+      {
+        "fact": "iso.v1high",
+        "low": "3.2",
+        "high": "3.4",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Distinct scenario checks; do not intersect mutually exclusive conditions.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  },
+  {
+    "id": "M28",
+    "name": "converter rail distribution margin",
+    "sector": "power",
+    "topology": "24V source -> EVM, 5V rail -> TPS7A20 and monitoring",
+    "checks": [
+      {
+        "fact": "evm.vin",
+        "low": "23",
+        "high": "25",
+        "expected": "PASS"
+      },
+      {
+        "fact": "evm.iout",
+        "low": "1.4",
+        "high": "1.8",
+        "expected": "PASS"
+      },
+      {
+        "fact": "ldo.vin",
+        "low": "4.9",
+        "high": "5.1",
+        "expected": "PASS"
+      },
+      {
+        "fact": "ina.vs",
+        "low": "4.9",
+        "high": "5.1",
+        "expected": "PASS"
+      }
+    ],
+    "limitations": "Scope limited to listed rating checks; all other system qualification remains unknown. EVM ambient temperature not specified.",
+    "scope": "rating_window_only",
+    "qualification": "UNQUALIFIED"
+  }
+]
