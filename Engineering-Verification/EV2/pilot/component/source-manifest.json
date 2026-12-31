@@ -1,0 +1,419 @@
+{
+  "upstream": "https://github.com/BerkeleyHCI/PolymorphicBlocks",
+  "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+  "license": "BSD-3-Clause",
+  "files": [
+    {
+      "path": "edg/electronics_interfaces/AnalogPort.py",
+      "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+      "requirements": [
+        {
+          "owner": "AnalogLink.contents",
+          "line": 55,
+          "reject": "Approximate 10:1 signal-integrity heuristic needs explicit policy selection and reviewed impedance aggregation."
+        },
+        {
+          "owner": "AnalogLink.contents",
+          "line": 61,
+          "id": 1,
+          "class": "analog_link",
+          "scope": "net",
+          "dimension": "voltage",
+          "unit": "V",
+          "kind": "absolute",
+          "demand_role": "analog_drive_voltage",
+          "limit_role": "analog_receiver_voltage_window",
+          "rationale": "Source voltage must fit the intersection of modelled sink voltage windows."
+        },
+        {
+          "owner": "AnalogLink.contents",
+          "line": 63,
+          "id": 2,
+          "class": "analog_link",
+          "scope": "net",
+          "dimension": "voltage",
+          "unit": "V",
+          "kind": "absolute",
+          "demand_role": "analog_drive_signal",
+          "limit_role": "analog_drive_voltage",
+          "rationale": "Source signal swing must lie within the same source model voltage envelope."
+        },
+        {
+          "owner": "AnalogLink.contents",
+          "line": 64,
+          "id": 3,
+          "class": "analog_link",
+          "scope": "net",
+          "dimension": "voltage",
+          "unit": "V",
+          "kind": "absolute",
+          "demand_role": "analog_drive_signal",
+          "limit_role": "analog_receiver_signal_window",
+          "rationale": "Source signal swing must fit the intersection of modelled sink signal windows."
+        },
+        {
+          "owner": "AnalogLink.contents",
+          "line": 66,
+          "id": 4,
+          "class": "analog_link",
+          "scope": "net",
+          "dimension": "current",
+          "unit": "A",
+          "kind": "signed",
+          "demand_role": "analog_aggregate_draw",
+          "limit_role": "analog_driver_current_window",
+          "rationale": "The sum of sink current draws must fit the source current window. Preserve the source sign convention."
+        }
+      ]
+    },
+    {
+      "path": "edg/electronics_interfaces/DigitalPorts.py",
+      "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+      "requirements": [
+        {
+          "owner": "DigitalLink.contents",
+          "line": 94,
+          "id": 5,
+          "class": "digital_link",
+          "scope": "net",
+          "dimension": "voltage",
+          "unit": "V",
+          "kind": "absolute",
+          "demand_role": "digital_drive_voltage",
+          "limit_role": "digital_receiver_voltage_window",
+          "rationale": "Drive voltage hull over sources and bidirectional endpoints must fit all receiving endpoint voltage windows."
+        },
+        {
+          "owner": "DigitalLink.contents",
+          "line": 105,
+          "id": 6,
+          "class": "digital_link",
+          "scope": "net",
+          "dimension": "current",
+          "unit": "A",
+          "kind": "signed",
+          "demand_role": "digital_aggregate_draw",
+          "limit_role": "digital_driver_current_window",
+          "rationale": "Sum of sink and bidirectional current draws must fit the intersection of source and bidirectional current windows."
+        },
+        {
+          "owner": "DigitalLink.contents",
+          "line": 117,
+          "id": 7,
+          "class": "digital_link",
+          "scope": "net",
+          "dimension": "voltage",
+          "unit": "V",
+          "kind": "absolute",
+          "demand_role": "digital_receiver_threshold_hull",
+          "limit_role": "digital_driver_threshold_intersection",
+          "rationale": "The receiver threshold hull must lie inside the driver threshold intersection. Endpoints are source-model threshold intervals, not logic swing or typical threshold substitutes."
+        },
+        {
+          "owner": "DigitalLink.contents",
+          "line": 119,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "DigitalLink.contents",
+          "line": 147,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "DigitalLink.contents",
+          "line": 152,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "DigitalLink.contents",
+          "line": 159,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        }
+      ]
+    },
+    {
+      "path": "edg/electronics_interfaces/CrystalPort.py",
+      "sha256": "f4e369301bab0cdd73624b32465c632cf90ac41ed85cb2c4391f61da7ef57309",
+      "requirements": [
+        {
+          "owner": "CrystalLink.contents",
+          "line": 19,
+          "id": 8,
+          "class": "crystal_link",
+          "scope": "net",
+          "dimension": "frequency",
+          "unit": "Hz",
+          "kind": "absolute",
+          "demand_role": "crystal_frequency",
+          "limit_role": "crystal_driver_frequency_window",
+          "rationale": "Crystal frequency must fit its oscillator driver window. Explicit finite windows are required before use."
+        }
+      ]
+    },
+    {
+      "path": "edg/electronics_interfaces/GroundPort.py",
+      "sha256": "7fc1e8c8398cb998f11016fd7a1e5dd51fcde1c21e371e7a7adcb911e15b9ca2",
+      "requirements": [
+        {
+          "owner": "GroundLink.contents",
+          "line": 49,
+          "id": 9,
+          "class": "ground_link",
+          "scope": "net",
+          "dimension": "voltage",
+          "unit": "V",
+          "kind": "absolute",
+          "demand_role": "ground_reference_voltage",
+          "limit_role": "ground_receiver_voltage_window",
+          "rationale": "Declared ground reference must fit the intersection of endpoint ground voltage windows. The EDG fallback to zero is outside the candidate."
+        }
+      ]
+    },
+    {
+      "path": "edg/electronics_interfaces/CanPort.py",
+      "sha256": "7f4d87e8c653104b1f57654c7ea637c32f48813e916a791dfd6980f1755fde98",
+      "requirements": [
+        {
+          "owner": "CanLogicLink.contents",
+          "line": 34,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "CanDiffLink.contents",
+          "line": 89,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        }
+      ]
+    },
+    {
+      "path": "edg/electronics_interfaces/I2cPort.py",
+      "sha256": "97bcf845f8190207c6ba5fa74858bdc65957067dfa95389293d7c705be9c2b5f",
+      "requirements": [
+        {
+          "owner": "I2cLink.contents",
+          "line": 35,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "I2cLink.contents",
+          "line": 36,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "I2cLink.contents",
+          "line": 37,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "I2cLink.contents",
+          "line": 39,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "I2cLink.contents",
+          "line": 44,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        }
+      ]
+    },
+    {
+      "path": "edg/electronics_interfaces/I2sPort.py",
+      "sha256": "3b5ae66278258e6c84a9874dea3c5355ee40ade83c739cef3e19618d44e7da88",
+      "requirements": [
+        {
+          "owner": "I2sLink.contents",
+          "line": 29,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "I2sLink.contents",
+          "line": 31,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        }
+      ]
+    },
+    {
+      "path": "edg/electronics_interfaces/SpiPort.py",
+      "sha256": "6e0c1c817510510f187ca20605d55f982290e8ca7178c2e7e052e06012205836",
+      "requirements": [
+        {
+          "owner": "SpiLink.contents",
+          "line": 42,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        }
+      ]
+    },
+    {
+      "path": "edg/electronics_interfaces/UartPort.py",
+      "sha256": "422e731ad332864e7771c96e32712eeb71901785745923a14a5460d199f465d2",
+      "requirements": [
+        {
+          "owner": "UartLink.contents",
+          "line": 24,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        }
+      ]
+    },
+    {
+      "path": "edg/electronics_interfaces/UsbPort.py",
+      "sha256": "32727957eaa8038f291f2272b6b962ca01de46a6cc4f5bbd8c731d37a5da43c8",
+      "requirements": [
+        {
+          "owner": "UsbLink.contents",
+          "line": 36,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "UsbLink.contents",
+          "line": 43,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        }
+      ]
+    },
+    {
+      "path": "edg/abstract_parts/Resistor.py",
+      "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+      "requirements": [
+        {
+          "owner": "SeriesPowerResistor.__init__",
+          "line": 316,
+          "id": 10,
+          "class": "series_power_resistor",
+          "scope": "component",
+          "dimension": "power",
+          "unit": "W",
+          "kind": "absolute",
+          "demand_role": "series_resistor_dissipation",
+          "limit_role": "series_resistor_power_window",
+          "rationale": "Dissipation from the current enclosure and actual resistance must fit the selected resistor power window under matching conditions."
+        },
+        {
+          "owner": "CurrentSenseResistor.__init__",
+          "line": 346,
+          "reject": "Connectivity implication requires the physical graph rather than a scalar comparison."
+        }
+      ]
+    },
+    {
+      "path": "edg/abstract_parts/Led.py",
+      "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+      "requirements": [
+        {
+          "owner": "IndicatorLed.__init__",
+          "line": 101,
+          "reject": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter."
+        },
+        {
+          "owner": "IndicatorSinkLedResistor.__init__",
+          "line": 165,
+          "reject": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter."
+        },
+        {
+          "owner": "VoltageIndicatorLed.__init__",
+          "line": 222,
+          "id": 11,
+          "class": "voltage_indicator_led",
+          "scope": "component",
+          "dimension": "current",
+          "unit": "A",
+          "kind": "signed",
+          "demand_role": "indicator_led_current_draw",
+          "limit_role": "indicator_led_current_target",
+          "rationale": "Indicator branch current must fit the explicit requested current interval. This is a functional design target, distinct from a manufacturer limit."
+        },
+        {
+          "owner": "IndicatorSinkRgbLed.__init__",
+          "line": 258,
+          "reject": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter."
+        },
+        {
+          "owner": "IndicatorSinkRgbLed.__init__",
+          "line": 259,
+          "reject": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter."
+        },
+        {
+          "owner": "IndicatorSinkRgbLed.__init__",
+          "line": 260,
+          "reject": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter."
+        },
+        {
+          "owner": "IndicatorSinkRgbLed.__init__",
+          "line": 261,
+          "reject": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter."
+        },
+        {
+          "owner": "IndicatorSinkPackedRgbLed.__init__",
+          "line": 328,
+          "reject": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter."
+        },
+        {
+          "owner": "IndicatorSinkPackedRgbLed.__init__",
+          "line": 329,
+          "reject": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter."
+        },
+        {
+          "owner": "IndicatorSinkPackedRgbLed.__init__",
+          "line": 330,
+          "reject": "Composite endpoint, sign or multiplicity calculation (or string equality) needs an explicit reviewed derivation outside this adapter."
+        }
+      ]
+    },
+    {
+      "path": "edg/parts/Jacdac.py",
+      "sha256": "d3bae81e9f4b64965a6fee9852061292090891b12b75e1d0188036ab4b25aad9",
+      "requirements": [
+        {
+          "owner": "JacdacDataLink.contents",
+          "line": 24,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "JacdacEdgeConnectorBare.contents",
+          "line": 100,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "JacdacEdgeConnectorBare.contents",
+          "line": 101,
+          "reject": "Protocol compatibility, connectivity, cardinality or driver logic requires a predicate outside the frozen interval contract."
+        },
+        {
+          "owner": "Rclamp0521p.contents",
+          "line": 130,
+          "reject": "Deprecated model: exact suffix and applicable operating conditions need independent manufacturer evidence."
+        },
+        {
+          "owner": "Rclamp0521p.contents",
+          "line": 131,
+          "reject": "Typical-only model capacitance cannot serve as a guaranteed upper bound."
+        },
+        {
+          "owner": "JacdacRclamp0521p.contents",
+          "line": 159,
+          "reject": "Upstream explicitly widens this variant working-voltage window to suppress an ERC error."
+        },
+        {
+          "owner": "JacdacRclamp0521p.contents",
+          "line": 160,
+          "reject": "Typical-only model capacitance cannot serve as a guaranteed upper bound."
+        }
+      ]
+    },
+    {
+      "path": "edg/core/ConstraintExpr.py",
+      "sha256": "8ee2a48c971cccd2845b0da31b82f6449bb04ddad3a4edfbbda93c6eb05f972e"
+    },
+    {
+      "path": "compiler/src/main/scala/edg/compiler/ExprEvaluate.scala",
+      "sha256": "aa3540d746e6bfa1422ff55042336719bb3c39fd2b9b24d43f952472db2925f8"
+    },
+    {
+      "path": "reference_library.md",
+      "sha256": "30cf65acb16abd325f82babe868528a4ee88005c68c228d01e00322aaf2d78f8"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "f623e04f0fcfcdc65fc48874c8c19ecc91db2984ec4f8913386bb219568d0098"
+    }
+  ]
+}
