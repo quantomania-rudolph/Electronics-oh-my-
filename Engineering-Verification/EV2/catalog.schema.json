@@ -1,0 +1,1361 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EV2 catalog pack v1",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "pack",
+        "purpose",
+        "import",
+        "library",
+        "concepts",
+        "terms"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "ev2.catalog@1"
+        },
+        "pack": {
+          "$ref": "#/$defs/pin"
+        },
+        "purpose": {
+          "enum": [
+            "catalog",
+            "synthetic"
+          ]
+        },
+        "import": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "adapter",
+            "revision",
+            "trace"
+          ],
+          "properties": {
+            "adapter": {
+              "$ref": "#/$defs/pin"
+            },
+            "revision": {
+              "$ref": "#/$defs/text"
+            },
+            "trace": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/trace"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            }
+          }
+        },
+        "library": {
+          "const": "vocabulary"
+        },
+        "concepts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/concept"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "terms": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/term"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "pack",
+        "purpose",
+        "import",
+        "library",
+        "rules",
+        "policies"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "ev2.catalog@1"
+        },
+        "pack": {
+          "$ref": "#/$defs/pin"
+        },
+        "purpose": {
+          "enum": [
+            "catalog",
+            "synthetic"
+          ]
+        },
+        "import": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "adapter",
+            "revision",
+            "trace"
+          ],
+          "properties": {
+            "adapter": {
+              "$ref": "#/$defs/pin"
+            },
+            "revision": {
+              "$ref": "#/$defs/text"
+            },
+            "trace": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/trace"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            }
+          }
+        },
+        "library": {
+          "const": "component"
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rule"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "policies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/policy"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "pack",
+        "purpose",
+        "import",
+        "library",
+        "dependencies"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "ev2.catalog@1"
+        },
+        "pack": {
+          "$ref": "#/$defs/pin"
+        },
+        "purpose": {
+          "enum": [
+            "catalog",
+            "synthetic"
+          ]
+        },
+        "import": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "adapter",
+            "revision",
+            "trace"
+          ],
+          "properties": {
+            "adapter": {
+              "$ref": "#/$defs/pin"
+            },
+            "revision": {
+              "$ref": "#/$defs/text"
+            },
+            "trace": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/trace"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            }
+          }
+        },
+        "library": {
+          "const": "dependency"
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/dependency"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "pack",
+        "purpose",
+        "import",
+        "library",
+        "variants"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "ev2.catalog@1"
+        },
+        "pack": {
+          "$ref": "#/$defs/pin"
+        },
+        "purpose": {
+          "enum": [
+            "catalog",
+            "synthetic"
+          ]
+        },
+        "import": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "adapter",
+            "revision",
+            "trace"
+          ],
+          "properties": {
+            "adapter": {
+              "$ref": "#/$defs/pin"
+            },
+            "revision": {
+              "$ref": "#/$defs/text"
+            },
+            "trace": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/trace"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            }
+          }
+        },
+        "library": {
+          "const": "variant"
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variant"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.:-]{0,127}(?![\\s\\S])"
+    },
+    "pin": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.:-]{0,127}@[1-9][0-9]{0,8}(?![\\s\\S])"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4096,
+      "pattern": "\\S"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}(?![\\s\\S])"
+    },
+    "exact": {
+      "type": "string",
+      "maxLength": 128,
+      "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+|/[1-9][0-9]*)?(?![\\s\\S])"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "uri",
+        "revision",
+        "sha256",
+        "locator",
+        "native_id",
+        "license",
+        "method"
+      ],
+      "properties": {
+        "uri": {
+          "$ref": "#/$defs/text"
+        },
+        "revision": {
+          "$ref": "#/$defs/text"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "locator": {
+          "$ref": "#/$defs/text"
+        },
+        "native_id": {
+          "$ref": "#/$defs/text"
+        },
+        "license": {
+          "$ref": "#/$defs/text"
+        },
+        "method": {
+          "enum": [
+            "direct",
+            "adapted",
+            "manual",
+            "synthetic"
+          ]
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "rating",
+        "time_basis"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "absolute",
+            "delta",
+            "signed"
+          ]
+        },
+        "rating": {
+          "enum": [
+            "guaranteed",
+            "recommended",
+            "absolute_maximum",
+            "typical",
+            "observed",
+            "model_derived",
+            "synthetic"
+          ]
+        },
+        "time_basis": {
+          "enum": [
+            "continuous",
+            "peak",
+            "transient",
+            "steady_state",
+            "not_applicable"
+          ]
+        },
+        "variant": {
+          "$ref": "#/$defs/pin"
+        },
+        "conditions": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/id"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/text"
+          },
+          "minProperties": 1
+        }
+      }
+    },
+    "concept": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pin",
+        "sources",
+        "label",
+        "dimension",
+        "unit",
+        "semantic_role",
+        "context",
+        "aliases"
+      ],
+      "properties": {
+        "pin": {
+          "$ref": "#/$defs/pin"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "label": {
+          "$ref": "#/$defs/text"
+        },
+        "dimension": {
+          "$ref": "#/$defs/id"
+        },
+        "unit": {
+          "$ref": "#/$defs/text"
+        },
+        "semantic_role": {
+          "$ref": "#/$defs/id"
+        },
+        "context": {
+          "$ref": "#/$defs/context"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "token",
+              "language",
+              "sources"
+            ],
+            "properties": {
+              "token": {
+                "$ref": "#/$defs/text"
+              },
+              "language": {
+                "$ref": "#/$defs/text"
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/source"
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "allOf": [
+        {
+          "oneOf": [
+            {
+              "properties": {
+                "unit": {
+                  "const": "1"
+                },
+                "dimension": {
+                  "const": "dimensionless"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "V"
+                },
+                "dimension": {
+                  "const": "voltage"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "A"
+                },
+                "dimension": {
+                  "const": "current"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "W"
+                },
+                "dimension": {
+                  "const": "power"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "Ohm"
+                },
+                "dimension": {
+                  "const": "resistance"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "F"
+                },
+                "dimension": {
+                  "const": "capacitance"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "H"
+                },
+                "dimension": {
+                  "const": "inductance"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "J"
+                },
+                "dimension": {
+                  "const": "energy"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "K"
+                },
+                "dimension": {
+                  "const": "temperature"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "s"
+                },
+                "dimension": {
+                  "const": "time"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "Hz"
+                },
+                "dimension": {
+                  "const": "frequency"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "m"
+                },
+                "dimension": {
+                  "const": "length"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "kg"
+                },
+                "dimension": {
+                  "const": "mass"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "N"
+                },
+                "dimension": {
+                  "const": "force"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "N*m"
+                },
+                "dimension": {
+                  "const": "torque"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "Pa"
+                },
+                "dimension": {
+                  "const": "pressure"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "rad"
+                },
+                "dimension": {
+                  "const": "angle"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "rad/s"
+                },
+                "dimension": {
+                  "const": "angular_velocity"
+                }
+              }
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "m/s"
+                },
+                "dimension": {
+                  "const": "velocity"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "term": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pin",
+        "sources",
+        "token",
+        "language",
+        "source_unit",
+        "state",
+        "candidates",
+        "reason"
+      ],
+      "properties": {
+        "pin": {
+          "$ref": "#/$defs/pin"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "token": {
+          "$ref": "#/$defs/text"
+        },
+        "language": {
+          "$ref": "#/$defs/text"
+        },
+        "source_unit": {
+          "$ref": "#/$defs/text"
+        },
+        "state": {
+          "enum": [
+            "mapped",
+            "ambiguous",
+            "unknown",
+            "out_of_scope"
+          ]
+        },
+        "candidates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pin"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        },
+        "context": {
+          "$ref": "#/$defs/context"
+        },
+        "reviewer": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pin",
+        "sources",
+        "name",
+        "rationale"
+      ],
+      "properties": {
+        "pin": {
+          "$ref": "#/$defs/pin"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pin",
+        "sources",
+        "title",
+        "rationale",
+        "selector",
+        "bindings",
+        "review",
+        "activation",
+        "severity",
+        "quantifier",
+        "missing",
+        "expression",
+        "cases"
+      ],
+      "properties": {
+        "pin": {
+          "$ref": "#/$defs/pin"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        },
+        "selector": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "scope"
+          ],
+          "properties": {
+            "scope": {
+              "enum": [
+                "design",
+                "component",
+                "port",
+                "net",
+                "relation"
+              ]
+            },
+            "classes": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "roles": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/pin"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "scenario_modes": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          }
+        },
+        "bindings": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/id"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "concept",
+              "scope",
+              "subject_role",
+              "origin"
+            ],
+            "properties": {
+              "concept": {
+                "$ref": "#/$defs/pin"
+              },
+              "scope": {
+                "enum": [
+                  "design",
+                  "component",
+                  "port",
+                  "net",
+                  "relation"
+                ]
+              },
+              "subject_role": {
+                "$ref": "#/$defs/id"
+              },
+              "origin": {
+                "enum": [
+                  "source_fact",
+                  "reviewed_derived"
+                ]
+              },
+              "variant": {
+                "$ref": "#/$defs/pin"
+              },
+              "conditions": {
+                "type": "object",
+                "propertyNames": {
+                  "$ref": "#/$defs/id"
+                },
+                "additionalProperties": {
+                  "$ref": "#/$defs/text"
+                },
+                "minProperties": 1
+              }
+            }
+          },
+          "minProperties": 1
+        },
+        "review": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "reason"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "candidate",
+                "reviewed",
+                "quarantined",
+                "retired"
+              ]
+            },
+            "reason": {
+              "$ref": "#/$defs/text"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/text"
+            },
+            "receipt_sha256": {
+              "$ref": "#/$defs/sha256"
+            }
+          }
+        },
+        "activation": {
+          "enum": [
+            "universal",
+            "automatic",
+            "policy"
+          ]
+        },
+        "severity": {
+          "enum": [
+            "blocking",
+            "advisory"
+          ]
+        },
+        "quantifier": {
+          "enum": [
+            "each_matching_subject_scenario"
+          ]
+        },
+        "missing": {
+          "enum": [
+            "unknown"
+          ]
+        },
+        "expression": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "demand",
+            "limit",
+            "equality",
+            "overlap"
+          ],
+          "properties": {
+            "op": {
+              "enum": [
+                "within",
+                "at_most",
+                "at_least"
+              ]
+            },
+            "demand": {
+              "$ref": "#/$defs/id"
+            },
+            "limit": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "binding"
+                  ],
+                  "properties": {
+                    "binding": {
+                      "$ref": "#/$defs/id"
+                    }
+                  }
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "lo",
+                    "hi",
+                    "concept"
+                  ],
+                  "properties": {
+                    "lo": {
+                      "$ref": "#/$defs/exact"
+                    },
+                    "hi": {
+                      "$ref": "#/$defs/exact"
+                    },
+                    "concept": {
+                      "$ref": "#/$defs/pin"
+                    }
+                  }
+                }
+              ]
+            },
+            "equality": {
+              "enum": [
+                "inclusive",
+                "strict"
+              ]
+            },
+            "overlap": {
+              "enum": [
+                "unknown",
+                "conservative_fail"
+              ]
+            }
+          }
+        },
+        "cases": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "gold",
+            "poison",
+            "boundary",
+            "missing"
+          ],
+          "properties": {
+            "gold": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "poison": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "boundary": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            "missing": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          }
+        },
+        "policy": {
+          "$ref": "#/$defs/pin"
+        }
+      }
+    },
+    "dependency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pin",
+        "sources",
+        "title",
+        "rationale",
+        "selector",
+        "bindings",
+        "review",
+        "definition",
+        "operator",
+        "outputs"
+      ],
+      "properties": {
+        "pin": {
+          "$ref": "#/$defs/pin"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        },
+        "selector": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "scope"
+          ],
+          "properties": {
+            "scope": {
+              "enum": [
+                "design",
+                "component",
+                "port",
+                "net",
+                "relation"
+              ]
+            },
+            "classes": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "roles": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/pin"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "scenario_modes": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          }
+        },
+        "bindings": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/id"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "concept",
+              "scope",
+              "subject_role",
+              "origin"
+            ],
+            "properties": {
+              "concept": {
+                "$ref": "#/$defs/pin"
+              },
+              "scope": {
+                "enum": [
+                  "design",
+                  "component",
+                  "port",
+                  "net",
+                  "relation"
+                ]
+              },
+              "subject_role": {
+                "$ref": "#/$defs/id"
+              },
+              "origin": {
+                "enum": [
+                  "source_fact",
+                  "reviewed_derived"
+                ]
+              },
+              "variant": {
+                "$ref": "#/$defs/pin"
+              },
+              "conditions": {
+                "type": "object",
+                "propertyNames": {
+                  "$ref": "#/$defs/id"
+                },
+                "additionalProperties": {
+                  "$ref": "#/$defs/text"
+                },
+                "minProperties": 1
+              }
+            }
+          },
+          "minProperties": 1
+        },
+        "review": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "reason"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "candidate",
+                "reviewed",
+                "quarantined",
+                "retired"
+              ]
+            },
+            "reason": {
+              "$ref": "#/$defs/text"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/text"
+            },
+            "receipt_sha256": {
+              "$ref": "#/$defs/sha256"
+            }
+          }
+        },
+        "definition": {
+          "$ref": "#/$defs/pin"
+        },
+        "operator": {
+          "enum": [
+            "identity",
+            "intersection",
+            "difference",
+            "current_sum",
+            "power_vi",
+            "reverse_pv",
+            "converter",
+            "thermal_add",
+            "fulcrum"
+          ]
+        },
+        "outputs": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/id"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "concept",
+              "scope",
+              "subject_role",
+              "origin"
+            ],
+            "properties": {
+              "concept": {
+                "$ref": "#/$defs/pin"
+              },
+              "scope": {
+                "enum": [
+                  "design",
+                  "component",
+                  "port",
+                  "net",
+                  "relation"
+                ]
+              },
+              "subject_role": {
+                "$ref": "#/$defs/id"
+              },
+              "origin": {
+                "enum": [
+                  "source_fact",
+                  "reviewed_derived"
+                ]
+              },
+              "variant": {
+                "$ref": "#/$defs/pin"
+              },
+              "conditions": {
+                "type": "object",
+                "propertyNames": {
+                  "$ref": "#/$defs/id"
+                },
+                "additionalProperties": {
+                  "$ref": "#/$defs/text"
+                },
+                "minProperties": 1
+              }
+            }
+          },
+          "minProperties": 1
+        }
+      }
+    },
+    "variant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pin",
+        "sources",
+        "part",
+        "manufacturer",
+        "variant"
+      ],
+      "properties": {
+        "pin": {
+          "$ref": "#/$defs/pin"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "part": {
+          "$ref": "#/$defs/text"
+        },
+        "manufacturer": {
+          "$ref": "#/$defs/text"
+        },
+        "variant": {
+          "$ref": "#/$defs/text"
+        },
+        "conditions": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/id"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/text"
+          },
+          "minProperties": 1
+        }
+      }
+    },
+    "trace": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "decision",
+        "reason"
+      ],
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "decision": {
+          "enum": [
+            "accepted",
+            "rejected",
+            "duplicate",
+            "quarantined"
+          ]
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        },
+        "target": {
+          "$ref": "#/$defs/pin"
+        }
+      }
+    }
+  }
+}

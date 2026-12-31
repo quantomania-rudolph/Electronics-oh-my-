@@ -1,0 +1,45 @@
+{
+  "schema_version": "ev2.catalog@1",
+  "pack": "EX-P-variant@1",
+  "library": "variant",
+  "purpose": "synthetic",
+  "import": {
+    "adapter": "EX-ADAPTER@1",
+    "revision": "example-v1",
+    "trace": [
+      {
+        "source": {
+          "uri": "urn:eom:synthetic:variant-a",
+          "revision": "example-v1",
+          "sha256": "4550828f683425bbdacd3615f2be2b6997d030b98dd3f2a116f347764a6c6723",
+          "locator": "line 1",
+          "native_id": "variant-a",
+          "license": "MIT",
+          "method": "synthetic"
+        },
+        "target": "EX-V-000001@1",
+        "decision": "accepted",
+        "reason": "Included in synthetic import fixture"
+      }
+    ]
+  },
+  "variants": [
+    {
+      "pin": "EX-V-000001@1",
+      "sources": [
+        {
+          "uri": "urn:eom:synthetic:variant-a",
+          "revision": "example-v1",
+          "sha256": "4550828f683425bbdacd3615f2be2b6997d030b98dd3f2a116f347764a6c6723",
+          "locator": "line 1",
+          "native_id": "variant-a",
+          "license": "MIT",
+          "method": "synthetic"
+        }
+      ],
+      "manufacturer": "Example",
+      "part": "Synthetic module",
+      "variant": "A"
+    }
+  ]
+}

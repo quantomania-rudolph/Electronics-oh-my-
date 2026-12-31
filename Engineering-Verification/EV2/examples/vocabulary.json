@@ -1,0 +1,152 @@
+{
+  "schema_version": "ev2.catalog@1",
+  "pack": "EX-P-vocabulary@1",
+  "library": "vocabulary",
+  "purpose": "synthetic",
+  "import": {
+    "adapter": "EX-ADAPTER@1",
+    "revision": "example-v1",
+    "trace": [
+      {
+        "source": {
+          "uri": "urn:eom:synthetic:rating",
+          "revision": "example-v1",
+          "sha256": "0c6e0ffcb5249b443388d4d9fa700b1612775278a857e08265323b82527aa91d",
+          "locator": "line 1",
+          "native_id": "rating",
+          "license": "MIT",
+          "method": "synthetic"
+        },
+        "target": "EX-Q-000001@1",
+        "decision": "accepted",
+        "reason": "Included in synthetic import fixture"
+      },
+      {
+        "source": {
+          "uri": "urn:eom:synthetic:demand",
+          "revision": "example-v1",
+          "sha256": "0ba770a99ecf162d395242be91de03e0b8ebc30f065331757a1245b111edaa8b",
+          "locator": "line 1",
+          "native_id": "demand",
+          "license": "MIT",
+          "method": "synthetic"
+        },
+        "target": "EX-Q-000002@1",
+        "decision": "accepted",
+        "reason": "Included in synthetic import fixture"
+      },
+      {
+        "source": {
+          "uri": "urn:eom:synthetic:term",
+          "revision": "example-v1",
+          "sha256": "c82bf6f62fd92e18d6a6da8f5995fab8545f8d8aa839f0e486b3867b2e96ce53",
+          "locator": "line 1",
+          "native_id": "term",
+          "license": "MIT",
+          "method": "synthetic"
+        },
+        "target": "EX-T-000001@1",
+        "decision": "accepted",
+        "reason": "Included in synthetic import fixture"
+      }
+    ]
+  },
+  "concepts": [
+    {
+      "pin": "EX-Q-000001@1",
+      "sources": [
+        {
+          "uri": "urn:eom:synthetic:rating",
+          "revision": "example-v1",
+          "sha256": "0c6e0ffcb5249b443388d4d9fa700b1612775278a857e08265323b82527aa91d",
+          "locator": "line 1",
+          "native_id": "rating",
+          "license": "MIT",
+          "method": "synthetic"
+        }
+      ],
+      "label": "Operating input voltage",
+      "dimension": "voltage",
+      "unit": "V",
+      "semantic_role": "supply_voltage_limit",
+      "context": {
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "continuous",
+        "variant": "EX-V-000001@1"
+      },
+      "aliases": [
+        {
+          "token": "Tension d’alimentation",
+          "language": "fr",
+          "sources": [
+            {
+              "uri": "urn:eom:synthetic:fr-alias",
+              "revision": "example-v1",
+              "sha256": "3930ed0bc6da9836ad1de1209c8f67563f8e54a18b5399ba75f4243501d74c2e",
+              "locator": "line 1",
+              "native_id": "fr-alias",
+              "license": "MIT",
+              "method": "synthetic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pin": "EX-Q-000002@1",
+      "sources": [
+        {
+          "uri": "urn:eom:synthetic:demand",
+          "revision": "example-v1",
+          "sha256": "0ba770a99ecf162d395242be91de03e0b8ebc30f065331757a1245b111edaa8b",
+          "locator": "line 1",
+          "native_id": "demand",
+          "license": "MIT",
+          "method": "synthetic"
+        }
+      ],
+      "label": "Input voltage enclosure",
+      "dimension": "voltage",
+      "unit": "V",
+      "semantic_role": "supply_voltage_demand",
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "continuous"
+      },
+      "aliases": []
+    }
+  ],
+  "terms": [
+    {
+      "pin": "EX-T-000001@1",
+      "sources": [
+        {
+          "uri": "urn:eom:synthetic:term",
+          "revision": "example-v1",
+          "sha256": "c82bf6f62fd92e18d6a6da8f5995fab8545f8d8aa839f0e486b3867b2e96ce53",
+          "locator": "line 1",
+          "native_id": "term",
+          "license": "MIT",
+          "method": "synthetic"
+        }
+      ],
+      "token": "Tension d’alimentation",
+      "language": "fr",
+      "source_unit": "mV",
+      "state": "mapped",
+      "candidates": [
+        "EX-Q-000001@1"
+      ],
+      "reason": "Synthetic reviewed exact-context alias",
+      "context": {
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "continuous",
+        "variant": "EX-V-000001@1"
+      },
+      "reviewer": "synthetic-review-fixture"
+    }
+  ]
+}
