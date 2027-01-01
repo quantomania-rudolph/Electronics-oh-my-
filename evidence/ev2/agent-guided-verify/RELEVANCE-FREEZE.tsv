@@ -1,0 +1,13 @@
+pin	designs	families	qualification
+EOM-R-400001@1	stepper_stage	motor	STSPIN820 VS steady 7–45 V, local reference, no absolute maximum or motor load claim
+EOM-R-400002@1	motor_aux	motor	MC33926 VPWR steady 5–28 V, chip and reference conditions, 40 V transient excluded
+EOM-R-400003@1	can_node,protected_can	communications	Exact TCAN1051HGV bus VCC 4.5–5.5 V, separate from logic
+EOM-R-400004@1	can_node,protected_can	communications	Exact TCAN1051HGV VIO 2.8–5.5 V, requires separate endpoint and actual rail
+EOM-R-400005@1	actuator,protected_can	protection	TPS26600 overload characterization 0.95–1.05 A at 12 kΩ and matched test conditions; installed ILIM and coordination remain open
+EOM-R-400006@1	redundant_supply	redundancy	Exact DR-RDN20 30 V maximum reverse stress under independently verified path and applicability conditions
+EOM-R-400007@1	actuator,stepper_stage,motor_aux,can_node,protected_can,battery_logger	bms	Conditional acquisition option for documented installed or independently selected BQ76952 enabled COV plus tolerance versus authored exact-cell protection window
+EOM-R-400008@1	actuator,stepper_stage,motor_aux,can_node,protected_can,battery_logger	bms	Conditional acquisition option for documented installed or independently selected BQ76952 enabled CUV plus tolerance versus authored exact-cell protection window
+EOM-R-400009@1	battery_logger	charge	Conditional exact charger REG01 worst-case balanced per-cell projection vs confirmed P42A V3 CC-CV 4.2 V target ceiling
+EOM-R-400010@1	battery_logger	chemistry,charge,thermal	Conditional selected V3 charge temperature 0–60 °C, 1.7 is 0–45 °C, unidentified revision abstains; this is a single chemistry-specific charging slice
+EOM-R-400011@1	battery_logger	wiring	Conditional connector interface only, Table 5 nominal configuration needs installed evidence and lower applicable limits; conductor/harness ampacity remains open
+EOM-R-400012@1	motor_aux,protected_can,battery_logger	conversion	Exact R-78E5.0-0.5 input 7–28 V from Selection Guide; fixture supply only
