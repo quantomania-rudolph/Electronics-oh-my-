@@ -465,13 +465,13 @@ def run_checks(graph, scenario, adapters, pack, *, uncertainty="interval", solve
     return report
 
 
-def run_with_trace(graph, scenario, adapters, pack, *, uncertainty="interval", solver_groups=()):
+def run_with_trace(graph, scenario, adapters, pack, *, uncertainty="interval", solver_groups=(), cache=None):
     """Return the issued report and its exact B4 evaluation from one execution."""
     _need(type(graph) is DependencyGraph, "DEPENDENCY_GRAPH", "B5")
     _ref(scenario, graph.registry.data["scenarios"], "scenario")
     data = _detached(pack, [200_000])
     _validate(graph, data)
-    propagation = propagate(graph, scenario, adapters, uncertainty=uncertainty, solver_groups=solver_groups)
+    propagation = propagate(graph, scenario, adapters, uncertainty=uncertainty, solver_groups=solver_groups, cache=cache)
     context = {key: propagation[key] for key in ("registry_digest", "component_graph_digest",
                                                   "dependency_graph_digest", "enclosure_method", "scenario")}
     evaluated = {}

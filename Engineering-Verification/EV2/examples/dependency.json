@@ -1,0 +1,72 @@
+{
+  "schema_version": "ev2.catalog@1",
+  "pack": "EX-P-dependency@1",
+  "library": "dependency",
+  "purpose": "synthetic",
+  "import": {
+    "adapter": "EX-ADAPTER@1",
+    "revision": "example-v1",
+    "trace": [
+      {
+        "source": {
+          "uri": "urn:eom:synthetic:relation",
+          "revision": "example-v1",
+          "sha256": "349578770b67971a649ac212950f53a69f17b5222fc51dcd39459c0d28d104fe",
+          "locator": "line 1",
+          "native_id": "relation",
+          "license": "MIT",
+          "method": "synthetic"
+        },
+        "target": "EX-D-000001@1",
+        "decision": "accepted",
+        "reason": "Included in synthetic import fixture"
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "pin": "EX-D-000001@1",
+      "sources": [
+        {
+          "uri": "urn:eom:synthetic:relation",
+          "revision": "example-v1",
+          "sha256": "349578770b67971a649ac212950f53a69f17b5222fc51dcd39459c0d28d104fe",
+          "locator": "line 1",
+          "native_id": "relation",
+          "license": "MIT",
+          "method": "synthetic"
+        }
+      ],
+      "title": "Example declared identity",
+      "rationale": "Exercise dependency import",
+      "selector": {
+        "scope": "relation",
+        "classes": [
+          "synthetic_identity"
+        ]
+      },
+      "definition": "example.identity@1",
+      "operator": "identity",
+      "bindings": {
+        "in": {
+          "concept": "EX-Q-000001@1",
+          "scope": "port",
+          "subject_role": "supply_input",
+          "origin": "source_fact"
+        }
+      },
+      "outputs": {
+        "out": {
+          "concept": "EX-Q-000002@1",
+          "scope": "port",
+          "subject_role": "supply_input",
+          "origin": "reviewed_derived"
+        }
+      },
+      "review": {
+        "state": "candidate",
+        "reason": "Synthetic contract fixture"
+      }
+    }
+  ]
+}
