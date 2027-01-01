@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 from source_replay import (CASES, DEMAND, DEVICES, EV1, EV2, LIMIT, ROWS, PropagationCache,
                            build, lineage_pin, observation, observation_pin, overlay_receipt, run, run_ev1,
                            Catalog, derived, pack, record_receipt, relation, source)
-from guided import plan
+from guided import export, plan
 
 
 def fixture(name, rails):
@@ -153,15 +153,46 @@ def main():
                 assert not stale_result["guided"]["approval_verified"]
                 assert stale_result["evaluations"][0]["outcome"] == "UNKNOWN"
                 if name == "actuator":
+                    original = export(catalog, design, request, artifacts=artifacts,
+                                      overlay=overlay, trusted_receipts=trusted)
+                    assert original["design"] == design
+                    damaged = dict(artifacts)
+                    source = next(iter(damaged))
+                    for changed in (damaged | {source: damaged[source] + b"corrupted"},
+                                    {key: blob for key, blob in damaged.items() if key != source}):
+                        try:
+                            export(catalog, design, request, artifacts=changed, overlay=overlay,
+                                   trusted_receipts=trusted)
+                        except ValueError as error:
+                            assert "source bytes verified" in str(error)
+                        else:
+                            raise AssertionError("invalid sources authorized reviewed export")
+                    selected = request["applications"][0]
+                    with_inventory = deepcopy(request)
+                    with_inventory["coverage"] = [
+                        dict(family="input_voltage", scope=selected["scope"], subject=selected["subject"],
+                             scenario=selected["scenario"], critical=True, state="selected", reason="Reviewed fixture control",
+                             pins=[selected["pin"]]),
+                        dict(family="battery_bms", scope=selected["scope"], subject=selected["subject"],
+                             scenario=selected["scenario"], critical=True, state="unresolved", reason="No installed BMS shown",
+                             pins=[]),
+                    ]
+                    altered = run(catalog, design, **(options | {"application": with_inventory}))
+                    assert not altered["guided"]["approval_verified"]
+                    prepared = plan(catalog, design, with_inventory, artifacts=artifacts, overlay=overlay)
+                    disclosed = run(catalog, design, **(options | {"application": with_inventory,
+                                    "trusted_receipts": trusted | {prepared["approval_subject"]}}))
+                    assert disclosed["evaluations"][0]["outcome"] == "PASS" and disclosed["status"] == "blocked"
+                    assert [row["family"] for row in disclosed["guided"]["open_critical_families"]] == ["battery_bms"]
                     with TemporaryDirectory() as directory:
                         demo = args.demo if args.demo is not None else Path(directory)
                         cli, inputs, sources = prepare_demo(demo, data)
                         execution = subprocess.run([*cli, "guided-run", *inputs], capture_output=True)
                         assert execution.returncode == 1, execution.stderr
                         assert json.loads(execution.stdout)["evaluations"][0]["outcome"] == "PASS"
-                        export = subprocess.check_output([*cli, "guided-export", *inputs, "--design-only"])
+                        exported = subprocess.check_output([*cli, "guided-export", *inputs, "--design-only"])
                         export_path = demo / "exported.design.json"
-                        export_path.write_bytes(export)
+                        export_path.write_bytes(exported)
                         native = subprocess.run([sys.executable, "-B", str(EV1 / "B6/cli.py"), "run",
                                                  str(export_path), *sources], capture_output=True)
                         assert native.returncode == 1, native.stderr

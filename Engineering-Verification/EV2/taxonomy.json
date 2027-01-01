@@ -115,7 +115,9 @@
       "parents": [],
       "aliases": [
         "overcurrent",
-        "protection devices"
+        "protection devices",
+        "eFuse",
+        "TPS26600"
       ],
       "coverage": "candidate"
     },
@@ -188,7 +190,9 @@
       ],
       "aliases": [
         "power OR",
-        "power merge"
+        "power merge",
+        "redundant source",
+        "DR-RDN20"
       ],
       "coverage": "candidate"
     },
@@ -293,7 +297,9 @@
         "SPI",
         "UART",
         "I2C",
-        "bus interface"
+        "bus interface",
+        "CAN transceiver",
+        "VIO"
       ],
       "coverage": "missing"
     },
@@ -467,6 +473,46 @@
     ],
     "EOM-R-300011@1": [
       "passives.led"
+    ],
+    "EOM-R-400001@1": [
+      "motor"
+    ],
+    "EOM-R-400002@1": [
+      "motor"
+    ],
+    "EOM-R-400003@1": [
+      "communications"
+    ],
+    "EOM-R-400004@1": [
+      "communications"
+    ],
+    "EOM-R-400005@1": [
+      "protection"
+    ],
+    "EOM-R-400006@1": [
+      "power.merge",
+      "power.reverse"
+    ],
+    "EOM-R-400007@1": [
+      "battery.bms"
+    ],
+    "EOM-R-400008@1": [
+      "battery.bms"
+    ],
+    "EOM-R-400009@1": [
+      "battery.charge"
+    ],
+    "EOM-R-400010@1": [
+      "battery.chemistry",
+      "battery.thermal",
+      "battery.charge"
+    ],
+    "EOM-R-400011@1": [
+      "battery.wiring",
+      "wiring"
+    ],
+    "EOM-R-400012@1": [
+      "conversion.regulator"
     ]
   },
   "related_rules": [
@@ -505,6 +551,26 @@
     [
       "EOM-R-300004@1",
       "EOM-R-300006@1"
+    ],
+    [
+      "EOM-R-400001@1",
+      "EOM-R-400002@1"
+    ],
+    [
+      "EOM-R-400003@1",
+      "EOM-R-400004@1"
+    ],
+    [
+      "EOM-R-400007@1",
+      "EOM-R-400008@1"
+    ],
+    [
+      "EOM-R-400009@1",
+      "EOM-R-400010@1"
+    ],
+    [
+      "EOM-R-400006@1",
+      "EOM-R-200007@1"
     ]
   ],
   "category_hints": {

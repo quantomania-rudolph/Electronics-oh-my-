@@ -15,7 +15,7 @@ from library import Library, build, taxonomy
 
 class LibraryTest(TestCase):
     def test_exact_broad_views_and_gaps(self):
-        paths = sorted(EV2.glob("pilot/*/packs/*.json"))
+        paths = sorted(path for family in ("component", "power") for path in (EV2 / "pilot" / family / "packs").glob("*.json"))
         catalog = Catalog(path.read_bytes() for path in paths)
         with TemporaryDirectory() as directory:
             first, second = (Path(directory) / name for name in ("first.sqlite", "second.sqlite"))
@@ -53,6 +53,28 @@ class LibraryTest(TestCase):
             cli = [sys.executable, "-B", str(EV2 / "library.py")]
             command = subprocess.check_output([*cli, "find", str(first), "--category", "battery", "--limit", "2"])
             self.assertEqual(len(json.loads(command)["items"]), 2)
+
+    def test_compound_scaffold_keeps_values_and_review_unfilled(self):
+        paths = sorted(EV2.glob("pilot/*/packs/*.json"))
+        catalog = Catalog(path.read_bytes() for path in paths)
+        with TemporaryDirectory() as temp:
+            database = Path(temp) / "index.sqlite"
+            build(database, catalog)
+            with closing(Library(database)) as library:
+                report = library.discover("battery motor protection", families=["battery.storage"],
+                                          selected=["EOM-R-400001@1"], limit=8)
+                self.assertLessEqual(len(report["cards"]), 8)
+                self.assertEqual(len({item["pin"] for item in report["cards"]}), len(report["cards"]))
+                self.assertEqual(report["admission"], "advisory_discovery")
+                storage, = [family for family in report["families"] if family["id"] == "battery.storage"]
+                self.assertTrue(storage["missing_candidate"])
+                scaffold, = report["scaffolds"]
+                self.assertEqual(scaffold["slots"]["demand"]["unit"], "V")
+                self.assertIsNone(scaffold["application"]["bindings"]["demand"])
+                self.assertIsNone(scaffold["application"]["subject"])
+                self.assertTrue(all(value is None for value in scaffold["receipts"].values()))
+                self.assertIn("endpoint", scaffold["slots"]["demand"]["conditions"])
+                self.assertIn("uri", report["cards"][0]["source"][0])
 
     def test_invalid_taxonomy_cycle(self):
         data, _ = taxonomy()

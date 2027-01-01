@@ -1,0 +1,431 @@
+{
+  "documents": {
+    "st": {
+      "file": "datasheets/STSPIN820.pdf",
+      "cache": "ev1",
+      "uri": "https://www.st.com/resource/en/datasheet/stspin820.pdf",
+      "revision": "DocID031065 Rev 2, December 2017",
+      "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455",
+      "bytes": 593558
+    },
+    "nxp": {
+      "file": "datasheets/MC33926.pdf",
+      "cache": "ev1",
+      "uri": "https://www.nxp.com/docs/en/data-sheet/MC33926.pdf",
+      "revision": "Rev 16, 19 February 2020",
+      "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e",
+      "bytes": 745223
+    },
+    "can": {
+      "file": "datasheets/tcan1051hgv.pdf",
+      "cache": "ev1",
+      "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf",
+      "revision": "SLLSES8E; Rev E, April 2021",
+      "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+      "bytes": 1161663
+    },
+    "fuse": {
+      "file": "datasheets/tps2660.pdf",
+      "cache": "ev1",
+      "uri": "https://www.ti.com/lit/ds/symlink/tps2660.pdf",
+      "revision": "SLVSDG2G; Rev G, December 2019",
+      "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de",
+      "bytes": 4118722
+    },
+    "rdn": {
+      "file": "datasheets/DR-RDN20-SPEC.PDF",
+      "cache": "ev1",
+      "uri": "https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF",
+      "revision": "DR-RDN20-SPEC, 2022-02-28",
+      "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439",
+      "bytes": 584289
+    },
+    "recom": {
+      "file": "datasheets/R-78E-0.5.pdf",
+      "cache": "ev1",
+      "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf",
+      "revision": "Rev 9/2025",
+      "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
+      "bytes": 643924
+    },
+    "bms": {
+      "file": "BQ76952.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf",
+      "revision": "SLUUBY2B Rev B, May 2022",
+      "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+      "bytes": 3087124
+    },
+    "charger": {
+      "file": "BQ25798.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.ti.com/lit/ds/symlink/bq25798.pdf",
+      "revision": "SLUSDV2C Rev C, June 2026",
+      "sha256": "163e45683f62f208545920e1470054b352b4a4b0cdc201e1f19fcb1007f1e222",
+      "bytes": 3331938
+    },
+    "cell": {
+      "file": "P42A-V3.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf",
+      "revision": "INR21700P42A-V3-80092",
+      "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+      "bytes": 145163
+    },
+    "cell-old": {
+      "file": "P42A-1.7.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.molicel.com/cn/wp-content/uploads/INR21700P42A_1.7_Product-Data-Sheet-of-INR-21700-P42A-80092.pdf",
+      "revision": "INR21700P42A 1.7, 80092",
+      "sha256": "dca433d5bba5c3b10d157fc3ab22ddaaa1b9d4162de70c7d76a347d925fe4db5",
+      "bytes": 178625
+    },
+    "connector": {
+      "file": "Molex-5556.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/555/5556/PS-5556-002-001.pdf",
+      "revision": "PS-5556-002 H4, 2026-03-24",
+      "sha256": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
+      "bytes": 935220
+    }
+  },
+  "rules": [
+    {
+      "number": 400001,
+      "title": "STSPIN820 motor driver VS operating window",
+      "part": "STSPIN820",
+      "subject": "STSPIN820",
+      "manufacturer": "STMicroelectronics",
+      "source": "st",
+      "page": 6,
+      "locator": "Table 2, VS recommended supply",
+      "anchor": "VS\\s+Supply voltage\\s+7\\s+-\\s+45\\s+V",
+      "unit": "V",
+      "role": "vs_operating_supply",
+      "conditions": {
+        "endpoint": "VS to local ground",
+        "basis": "steady state recommended operation"
+      },
+      "categories": [
+        "motor"
+      ],
+      "bounds": [
+        "7",
+        "45"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": []
+    },
+    {
+      "number": 400002,
+      "title": "MC33926 motor driver steady-state VPWR",
+      "part": "MC33926",
+      "subject": "MC33926",
+      "manufacturer": "NXP",
+      "source": "nxp",
+      "page": 6,
+      "locator": "§8.3 Table 5, VPWR(SS)",
+      "anchor": "VPWR\\(SS\\).*Steady-state\\s+5\\.0\\s+—\\s+28",
+      "unit": "V",
+      "role": "vpwr_steady_supply",
+      "conditions": {
+        "endpoint": "VPWR relative to local GND",
+        "ambient": "-40 to 125 degC",
+        "basis": "steady state only"
+      },
+      "categories": [
+        "motor"
+      ],
+      "bounds": [
+        "5",
+        "28"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": []
+    },
+    {
+      "number": 400003,
+      "title": "TCAN1051HGV VCC supply window",
+      "part": "TCAN1051",
+      "subject": "TCAN1051HGV",
+      "manufacturer": "Texas Instruments",
+      "source": "can",
+      "page": 8,
+      "locator": "§6.4, VCC recommended supply",
+      "anchor": "VCC\\s+.*?4.5\\s+5\\.5",
+      "unit": "V",
+      "role": "can_bus_supply",
+      "conditions": {
+        "endpoint": "VCC to device GND",
+        "basis": "recommended steady state for HGV"
+      },
+      "categories": [
+        "communications"
+      ],
+      "bounds": [
+        "4.5",
+        "5.5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": []
+    },
+    {
+      "number": 400004,
+      "title": "TCAN1051HGV VIO supply window",
+      "part": "TCAN1051",
+      "subject": "TCAN1051HGV",
+      "manufacturer": "Texas Instruments",
+      "source": "can",
+      "page": 8,
+      "locator": "§6.4, VIO recommended supply",
+      "anchor": "VIO\\s+.*?2.8\\s+5\\.5",
+      "unit": "V",
+      "role": "can_io_supply",
+      "conditions": {
+        "endpoint": "VIO to device GND",
+        "basis": "recommended steady state for HGV"
+      },
+      "categories": [
+        "communications"
+      ],
+      "bounds": [
+        "2.8",
+        "5.5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": []
+    },
+    {
+      "number": 400005,
+      "title": "TPS26600 eFuse current limit at the 12 kΩ test point",
+      "part": "TPS2660",
+      "subject": "TPS26600",
+      "manufacturer": "Texas Instruments",
+      "source": "fuse",
+      "page": 7,
+      "locator": "§7.5 I(OL), 12 kΩ column and table test conditions",
+      "anchor": "R\\(ILIM\\) = 12 kΩ.*?0\\.95\\s+1\\s+1\\.05",
+      "unit": "A",
+      "role": "efuse_overload_limit",
+      "conditions": {
+        "rilim": "12 kΩ",
+        "test_vin": "24 V",
+        "test_drop": "VIN - VOUT = 1 V",
+        "test_mode": "verified §7.5 test conditions and matching TPS26600 program mode"
+      },
+      "categories": [
+        "protection"
+      ],
+      "bounds": [
+        "0.95",
+        "1.05"
+      ],
+      "op": "within",
+      "rating": "guaranteed",
+      "support": []
+    },
+    {
+      "number": 400006,
+      "title": "DR-RDN20 actual redundancy module reverse-voltage ceiling",
+      "part": "DR-RDN20",
+      "subject": "DR-RDN20",
+      "manufacturer": "Mean Well",
+      "source": "rdn",
+      "page": 1,
+      "locator": "Specifications, OUTPUT reverse voltage (maximum), note 1",
+      "anchor": "REVERSE VOLTAGE \\(max\\.\\)\\s+30V",
+      "unit": "V",
+      "role": "module_reverse_voltage",
+      "conditions": {
+        "endpoint": "reviewed non-driving input path reverse stress",
+        "architecture": "exact dual-input DR-RDN20 module",
+        "rating_basis": "exact page 1 reverse specification and applicable thermal/derating conditions"
+      },
+      "categories": [
+        "power.merge",
+        "power.reverse"
+      ],
+      "bounds": [
+        "30",
+        "30"
+      ],
+      "op": "at_most",
+      "rating": "absolute_maximum",
+      "support": []
+    },
+    {
+      "number": 400007,
+      "title": "BQ76952 BMS configured COV threshold vs selected cell allowance",
+      "part": "BQ76952",
+      "subject": "BQ76952",
+      "manufacturer": "Texas Instruments",
+      "source": "bms",
+      "page": 35,
+      "locator": "§5.3.1, Protections:COV:Threshold activation",
+      "anchor": "Protections:COV:Threshold configuration register",
+      "unit": "V",
+      "role": "bms_cov_configured_threshold",
+      "conditions": {
+        "configuration": "installed enabled COV register and threshold tolerance",
+        "cell_basis": "independently reviewed exact installed cell limit and protection context",
+        "scope_basis": "per cell, matching mode and polarity"
+      },
+      "categories": [
+        "battery.bms"
+      ],
+      "bounds": null,
+      "op": "within",
+      "rating": "recommended",
+      "support": []
+    },
+    {
+      "number": 400008,
+      "title": "BQ76952 BMS configured CUV threshold vs selected cell allowance",
+      "part": "BQ76952",
+      "subject": "BQ76952",
+      "manufacturer": "Texas Instruments",
+      "source": "bms",
+      "page": 37,
+      "locator": "§5.3.2, Protections:CUV:Threshold activation",
+      "anchor": "Protections:CUV:Threshold configuration register",
+      "unit": "V",
+      "role": "bms_cuv_configured_threshold",
+      "conditions": {
+        "configuration": "installed enabled CUV register and threshold tolerance",
+        "cell_basis": "independently reviewed exact installed cell limit and protection context",
+        "scope_basis": "per cell, matching mode and polarity"
+      },
+      "categories": [
+        "battery.bms"
+      ],
+      "bounds": null,
+      "op": "within",
+      "rating": "recommended",
+      "support": []
+    },
+    {
+      "number": 400009,
+      "title": "BQ25798 configured charge target vs P42A V3 per-cell profile",
+      "part": "BQ25798",
+      "subject": "BQ25798",
+      "manufacturer": "Texas Instruments",
+      "source": "charger",
+      "page": 60,
+      "locator": "§7.5.1.2 REG01 charge voltage limit",
+      "anchor": "Charge Voltage Limit",
+      "unit": "V",
+      "role": "charger_per_cell_cv",
+      "conditions": {
+        "cell_profile": "independently confirmed exact P42A V3, CC-CV target",
+        "configuration": "actual VREG plus tolerance, cell count and balance",
+        "basis": "reviewed worst-case per-cell charge target, not battery overvoltage protection"
+      },
+      "categories": [
+        "battery.charge"
+      ],
+      "bounds": [
+        "4.2",
+        "4.2"
+      ],
+      "op": "at_most",
+      "rating": "recommended",
+      "support": [
+        {
+          "source": "cell",
+          "page": 1,
+          "locator": "Cell characteristics, charge cell voltage",
+          "anchor": "Charge\\s+4\\.2 V"
+        }
+      ]
+    },
+    {
+      "number": 400010,
+      "title": "P42A V3 lithium-ion cell charge temperature",
+      "part": "INR-21700-P42A",
+      "subject": "INR-21700-P42A-V3",
+      "manufacturer": "Molicel",
+      "source": "cell",
+      "page": 1,
+      "locator": "Cell characteristics, Temperature / Charge",
+      "anchor": "Charge\\s+0°C to 60°C",
+      "unit": "K",
+      "role": "cell_charge_temperature",
+      "conditions": {
+        "profile": "confirmed V3 exact cell and charge profile",
+        "measurement": "reviewed actual cell temperature during charge"
+      },
+      "categories": [
+        "battery.chemistry",
+        "battery.thermal",
+        "battery.charge"
+      ],
+      "bounds": [
+        "273.15",
+        "333.15"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": []
+    },
+    {
+      "number": 400011,
+      "title": "Molex Mini-Fit Jr BMI connector current ceiling under table conditions",
+      "part": "Mini-Fit-Jr-BMI",
+      "subject": "PS-5556-002-H4-Table5-18AWG-brass-2-3",
+      "manufacturer": "Molex",
+      "source": "connector",
+      "page": 8,
+      "locator": "Table 5, brass AWG 18, 2–3 loaded circuits",
+      "anchor": "AWG #18\\s+9\\s+8\\s+7\\s+6",
+      "unit": "A",
+      "role": "connector_continuous_per_circuit_draw",
+      "conditions": {
+        "configuration": "Table 5 wire-to-board brass AWG18, 2–3 loaded circuits, approved exact mate",
+        "thermal": "verified room ambient and 30 degC rise test basis, with independent evidence that no lower limit applies",
+        "service": "steady per circuit, no hot mate or current sharing"
+      },
+      "categories": [
+        "battery.wiring",
+        "wiring"
+      ],
+      "bounds": [
+        "9",
+        "9"
+      ],
+      "op": "at_most",
+      "rating": "recommended",
+      "support": []
+    },
+    {
+      "number": 400012,
+      "title": "R-78E5.0-0.5 exact 5 V regulator input window",
+      "part": "R-78E",
+      "subject": "R-78E5.0-0.5",
+      "manufacturer": "RECOM",
+      "source": "recom",
+      "page": 1,
+      "locator": "Selection Guide, exact R-78E5.0-0.5 row",
+      "anchor": "R-78E5\\.0-0\\.5\\s+7-28",
+      "unit": "V",
+      "role": "recom_exact_input_voltage",
+      "conditions": {
+        "endpoint": "input relative to device ground",
+        "basis": "exact selection row and applicable voltage/temperature conditions"
+      },
+      "categories": [
+        "conversion.regulator"
+      ],
+      "bounds": [
+        "7",
+        "28"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": []
+    }
+  ]
+}

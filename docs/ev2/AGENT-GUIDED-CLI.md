@@ -1,5 +1,7 @@
 # Discovery and explicit application
 
+The [review repair](AGENT-GUIDED-REPAIR.md) adds compact discovery, a 12-rule manufacturer candidate batch and the reviewed coverage inventory. The pilot counts and baseline benchmark on this page describe the original guided handoff.
+
 The [approved revision](AGENT-GUIDED-V1.md) governs this interface. The catalog
 preserves all 26 source-backed candidates and both source cross-reviews.
 The two battery candidates cover pack voltage and discharge. Chemistry,

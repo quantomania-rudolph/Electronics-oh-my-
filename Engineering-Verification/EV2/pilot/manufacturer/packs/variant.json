@@ -1,0 +1,333 @@
+{
+  "import": {
+    "adapter": "EOM-A-400001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, Table 2, VS recommended supply",
+          "method": "manual",
+          "native_id": "vs_operating_supply:EOM-V-400001@1",
+          "revision": "DocID031065 Rev 2, December 2017",
+          "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455",
+          "uri": "https://www.st.com/resource/en/datasheet/stspin820.pdf"
+        },
+        "target": "EOM-V-400001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, §8.3 Table 5, VPWR(SS)",
+          "method": "manual",
+          "native_id": "vpwr_steady_supply:EOM-V-400002@1",
+          "revision": "Rev 16, 19 February 2020",
+          "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e",
+          "uri": "https://www.nxp.com/docs/en/data-sheet/MC33926.pdf"
+        },
+        "target": "EOM-V-400002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VCC recommended supply",
+          "method": "manual",
+          "native_id": "can_bus_supply:EOM-V-400003@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        },
+        "target": "EOM-V-400003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p7, §7.5 I(OL), 12 kΩ column and table test conditions",
+          "method": "manual",
+          "native_id": "efuse_overload_limit:EOM-V-400005@1",
+          "revision": "SLVSDG2G; Rev G, December 2019",
+          "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de",
+          "uri": "https://www.ti.com/lit/ds/symlink/tps2660.pdf"
+        },
+        "target": "EOM-V-400005@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Specifications, OUTPUT reverse voltage (maximum), note 1",
+          "method": "manual",
+          "native_id": "module_reverse_voltage:EOM-V-400006@1",
+          "revision": "DR-RDN20-SPEC, 2022-02-28",
+          "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439",
+          "uri": "https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF"
+        },
+        "target": "EOM-V-400006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p35, §5.3.1, Protections:COV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cov_configured_threshold:EOM-V-400007@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        },
+        "target": "EOM-V-400007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p60, §7.5.1.2 REG01 charge voltage limit",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:EOM-V-400009@1",
+          "revision": "SLUSDV2C Rev C, June 2026",
+          "sha256": "163e45683f62f208545920e1470054b352b4a4b0cdc201e1f19fcb1007f1e222",
+          "uri": "https://www.ti.com/lit/ds/symlink/bq25798.pdf"
+        },
+        "target": "EOM-V-400009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, Temperature / Charge",
+          "method": "manual",
+          "native_id": "cell_charge_temperature:EOM-V-400010@1",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        },
+        "target": "EOM-V-400010@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, Table 5, brass AWG 18, 2–3 loaded circuits",
+          "method": "manual",
+          "native_id": "connector_continuous_per_circuit_draw:EOM-V-400011@1",
+          "revision": "PS-5556-002 H4, 2026-03-24",
+          "sha256": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
+          "uri": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/555/5556/PS-5556-002-001.pdf"
+        },
+        "target": "EOM-V-400011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Selection Guide, exact R-78E5.0-0.5 row",
+          "method": "manual",
+          "native_id": "recom_exact_input_voltage:EOM-V-400012@1",
+          "revision": "Rev 9/2025",
+          "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
+          "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf"
+        },
+        "target": "EOM-V-400012@1"
+      }
+    ]
+  },
+  "library": "variant",
+  "pack": "EOM-P-400002@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1",
+  "variants": [
+    {
+      "manufacturer": "STMicroelectronics",
+      "part": "STSPIN820",
+      "pin": "EOM-V-400001@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, Table 2, VS recommended supply",
+          "method": "manual",
+          "native_id": "vs_operating_supply:EOM-V-400001@1",
+          "revision": "DocID031065 Rev 2, December 2017",
+          "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455",
+          "uri": "https://www.st.com/resource/en/datasheet/stspin820.pdf"
+        }
+      ],
+      "variant": "STSPIN820"
+    },
+    {
+      "manufacturer": "NXP",
+      "part": "MC33926",
+      "pin": "EOM-V-400002@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, §8.3 Table 5, VPWR(SS)",
+          "method": "manual",
+          "native_id": "vpwr_steady_supply:EOM-V-400002@1",
+          "revision": "Rev 16, 19 February 2020",
+          "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e",
+          "uri": "https://www.nxp.com/docs/en/data-sheet/MC33926.pdf"
+        }
+      ],
+      "variant": "MC33926"
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "part": "TCAN1051",
+      "pin": "EOM-V-400003@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VCC recommended supply",
+          "method": "manual",
+          "native_id": "can_bus_supply:EOM-V-400003@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        }
+      ],
+      "variant": "TCAN1051HGV"
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "part": "TPS2660",
+      "pin": "EOM-V-400005@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p7, §7.5 I(OL), 12 kΩ column and table test conditions",
+          "method": "manual",
+          "native_id": "efuse_overload_limit:EOM-V-400005@1",
+          "revision": "SLVSDG2G; Rev G, December 2019",
+          "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de",
+          "uri": "https://www.ti.com/lit/ds/symlink/tps2660.pdf"
+        }
+      ],
+      "variant": "TPS26600"
+    },
+    {
+      "manufacturer": "Mean Well",
+      "part": "DR-RDN20",
+      "pin": "EOM-V-400006@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Specifications, OUTPUT reverse voltage (maximum), note 1",
+          "method": "manual",
+          "native_id": "module_reverse_voltage:EOM-V-400006@1",
+          "revision": "DR-RDN20-SPEC, 2022-02-28",
+          "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439",
+          "uri": "https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF"
+        }
+      ],
+      "variant": "DR-RDN20"
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "part": "BQ76952",
+      "pin": "EOM-V-400007@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p35, §5.3.1, Protections:COV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cov_configured_threshold:EOM-V-400007@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        }
+      ],
+      "variant": "BQ76952"
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "part": "BQ25798",
+      "pin": "EOM-V-400009@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p60, §7.5.1.2 REG01 charge voltage limit",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:EOM-V-400009@1",
+          "revision": "SLUSDV2C Rev C, June 2026",
+          "sha256": "163e45683f62f208545920e1470054b352b4a4b0cdc201e1f19fcb1007f1e222",
+          "uri": "https://www.ti.com/lit/ds/symlink/bq25798.pdf"
+        },
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, charge cell voltage",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:support",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        }
+      ],
+      "variant": "BQ25798"
+    },
+    {
+      "manufacturer": "Molicel",
+      "part": "INR-21700-P42A",
+      "pin": "EOM-V-400010@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, Temperature / Charge",
+          "method": "manual",
+          "native_id": "cell_charge_temperature:EOM-V-400010@1",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        }
+      ],
+      "variant": "INR-21700-P42A-V3"
+    },
+    {
+      "manufacturer": "Molex",
+      "part": "Mini-Fit-Jr-BMI",
+      "pin": "EOM-V-400011@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, Table 5, brass AWG 18, 2–3 loaded circuits",
+          "method": "manual",
+          "native_id": "connector_continuous_per_circuit_draw:EOM-V-400011@1",
+          "revision": "PS-5556-002 H4, 2026-03-24",
+          "sha256": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
+          "uri": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/555/5556/PS-5556-002-001.pdf"
+        }
+      ],
+      "variant": "PS-5556-002-H4-Table5-18AWG-brass-2-3"
+    },
+    {
+      "manufacturer": "RECOM",
+      "part": "R-78E",
+      "pin": "EOM-V-400012@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Selection Guide, exact R-78E5.0-0.5 row",
+          "method": "manual",
+          "native_id": "recom_exact_input_voltage:EOM-V-400012@1",
+          "revision": "Rev 9/2025",
+          "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
+          "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf"
+        }
+      ],
+      "variant": "R-78E5.0-0.5"
+    }
+  ]
+}

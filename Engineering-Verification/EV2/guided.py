@@ -14,7 +14,8 @@ def _shape(value, keys):
 
 
 def selections(catalog, design, request):
-    _shape(request, ("version", "applications", "open_requirements"))
+    _shape(request, ("version", "applications", "open_requirements",
+                     *(("coverage",) if type(request) is dict and "coverage" in request else ())))
     if request["version"] != "ev2.guided@1":
         raise ValueError("unsupported guided request version")
     items, gaps = request["applications"], request["open_requirements"]
@@ -50,7 +51,39 @@ def selections(catalog, design, request):
         if key in selected:
             raise ValueError(f"repeated application of {pin} to {subject}")
         selected[key] = binding
+    inventory(design, request, selected)
     return selected
+
+
+def inventory(design, request, selected, subjects=None):
+    """Validate the agent's exact disclosed census, including exclusions and gaps."""
+    rows = request.get("coverage", [])
+    if type(rows) is not list or len(rows) > _MAX:
+        raise ValueError("coverage inventory accepts up to 200 family/subject rows")
+    seen, covered = set(), set()
+    for row in rows:
+        _shape(row, ("family", "scope", "subject", "scenario", "critical", "state", "reason", "pins"))
+        family, scope, subject = (row[k] for k in ("family", "scope", "subject"))
+        if (any(type(label) is not str or not _ID.fullmatch(label) for label in (family, scope, subject))
+                or scope not in {"design", "component", "port", "net", "relation"}
+                or row["scenario"] != design["scenario"] or type(row["critical"]) is not bool
+                or (subjects is not None and (scope, subject) not in subjects)):
+            raise ValueError("coverage requires a family and exact active graph subject")
+        if (type(row["reason"]) is not str or not row["reason"].strip() or len(row["reason"]) > 400
+                or row["state"] not in ("selected", "excluded", "unresolved")):
+            raise ValueError("coverage requires a disposition and reason")
+        keys = row["pins"]
+        if (type(keys) is not list or any(type(pin) is not str for pin in keys)
+                or len(set(keys)) != len(keys) or bool(keys) != (row["state"] == "selected")):
+            raise ValueError("selected coverage alone references selected exact pins")
+        links = {(pin, scope, subject) for pin in keys}
+        if links - selected.keys() or (family, scope, subject) in seen:
+            raise ValueError("duplicate coverage row or coverage references an unselected application")
+        seen.add((family, scope, subject))
+        covered.update(links)
+    if "coverage" in request and covered != selected.keys():
+        raise ValueError("coverage inventory must account for all selected applications")
+    return sorted((row | {"pins": sorted(row["pins"])} for row in rows), key=digest)
 
 
 def approval_subject(catalog, ev1_lock, request, overlay):
@@ -59,6 +92,8 @@ def approval_subject(catalog, ev1_lock, request, overlay):
     normalized = {"version": request["version"],
                   "applications": sorted(request["applications"], key=digest),
                   "open_requirements": sorted(set(request["open_requirements"]))}
+    if "coverage" in request:
+        normalized["coverage"] = sorted((row | {"pins": sorted(row["pins"])} for row in request["coverage"]), key=digest)
     packs = {pin: entry["sha256"] for pin, entry in catalog.summary["packs"].items()}
     return digest(["ev2-guided-review@1", engine_pin(), ev1_lock, packs, normalized,
                    overlay_receipt(catalog, ev1_lock, overlay)])
@@ -77,8 +112,10 @@ def plan(catalog, design, request, *, artifacts=None, overlay=None):
     for _, scope, key in decisions:
         if (scope, key) not in subjects:
             raise ValueError(f"selection requires an active graph subject: {scope}/{key}")
+    coverage = inventory(design, request, decisions, subjects)
     records = catalog.records["rules"] | catalog.records["dependencies"]
-    return {"approval_subject": approval_subject(catalog, manifest["lock_sha256"], request, overlay),
+    return {"coverage_inventory": coverage, "coverage_status": "provided" if coverage else "unassessed",
+            "approval_subject": approval_subject(catalog, manifest["lock_sha256"], request, overlay),
             "overlay_review_subject": overlay_receipt(catalog, manifest["lock_sha256"], overlay),
             "catalog_packs": {pin: entry["sha256"] for pin, entry in catalog.summary["packs"].items()},
             "review_subjects": {
@@ -93,6 +130,8 @@ def plan(catalog, design, request, *, artifacts=None, overlay=None):
 def export(catalog, design, request, *, artifacts=None, overlay=None, trusted_receipts=()):
     """Release the exact B6 design under an independently approved application pin."""
     checked = plan(catalog, design, request, artifacts=artifacts, overlay=overlay)
+    if checked["status"] != "valid" or any(item["state"] != "verified" for item in checked["source_artifacts"].values()):
+        raise ValueError("reviewed export requires all declared B6 source bytes verified")
     if checked["approval_subject"] not in trusted_receipts:
         raise ValueError("guided application approval missing or stale")
     return {"plan": checked, "design": design, "application": request, "overlay": overlay or {}}

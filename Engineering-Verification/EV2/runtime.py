@@ -448,7 +448,7 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
             "ev1_lock_sha256": upstream["lock_sha256"], "catalog_semantic_sha256": catalog.summary["semantic_sha256"],
             "pack_sha256": {pin: item["sha256"] for pin, item in catalog.summary["packs"].items()}}
     if application is not None:
-        from guided import approval_subject, selections
+        from guided import approval_subject, inventory, selections
 
         explicit = selections(catalog, design, application)
         selection_pin = approval_subject(catalog, upstream["lock_sha256"], application, overlay or {})
@@ -478,6 +478,8 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
         for _, scope, key in explicit:
             if (scope, key) not in subjects:
                 raise ValueError(f"selection requires an active graph subject: {scope}/{key}")
+    coverage_inventory = inventory(design, application, explicit, subjects) if explicit is not None else []
+    open_critical = [row for row in coverage_inventory if row["critical"] and row["state"] == "unresolved"]
     translations = {}
     translated = []
     for assertion in sorted(facts.get("bindings", ()), key=digest):
@@ -583,9 +585,16 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
         if design["scenario"] in requirement["scenario_ids"]
         and coverage.get("requirements", {}).get(key, {}).get("status") != "CONSUMED_BY_CHECK"
     )
+    selected_results = {(item["pin"], item["scope"], item["subject"]): item["outcome"] for item in evaluations}
+    for row in coverage_inventory:
+        if row["critical"] and row["state"] == "selected" and any(
+            selected_results.get((pin, row["scope"], row["subject"])) != "PASS" for pin in row["pins"]
+        ):
+            open_critical.append(row)
     open_requirements = sorted(set(application["open_requirements"])) if application is not None else []
     if (upstream["status"] == "blocked" or not review_ok or not selection_verified
-            or open_requirements or requests or unconsumed or any(
+            or (application is not None and not coverage_inventory)
+            or open_requirements or open_critical or requests or unconsumed or any(
         item["required"] and item["outcome"] == "FAIL" for item in evaluations
     )):
         status = "blocked"
@@ -603,6 +612,11 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
               },
               "term_dispositions": {pin: records["terms"][pin]["state"] for pin in sorted(records["terms"])}}
     if explicit is not None:
+        disclosed = [{**row, "outcomes": {pin: selected_results.get((pin, row["scope"], row["subject"]), "UNKNOWN")
+                                         for pin in row["pins"]}} for row in coverage_inventory]
         result["guided"] = {"approval_subject": selection_pin, "approval_verified": selection_verified,
-                            "open_requirements": open_requirements}
+                            "open_requirements": open_requirements, "coverage_inventory": disclosed,
+                            "open_critical_families": open_critical,
+                            "coverage_status": ("unassessed" if not coverage_inventory else "review_pending"
+                                                if not selection_verified else "disclosed_scope_only")}
     return dict(result, report_sha256=digest(result))

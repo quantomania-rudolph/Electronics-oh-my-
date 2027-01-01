@@ -1,0 +1,1081 @@
+{
+  "concepts": [
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "steady state recommended operation",
+          "endpoint": "VS to local ground"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400001@1"
+      },
+      "dimension": "voltage",
+      "label": "STSPIN820 motor driver VS operating window demand",
+      "pin": "EOM-Q-800002@1",
+      "semantic_role": "vs_operating_supply.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, Table 2, VS recommended supply",
+          "method": "manual",
+          "native_id": "vs_operating_supply:EOM-Q-800002@1",
+          "revision": "DocID031065 Rev 2, December 2017",
+          "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455",
+          "uri": "https://www.st.com/resource/en/datasheet/stspin820.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "steady state recommended operation",
+          "endpoint": "VS to local ground"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400001@1"
+      },
+      "dimension": "voltage",
+      "label": "STSPIN820 motor driver VS operating window limit",
+      "pin": "EOM-Q-800003@1",
+      "semantic_role": "vs_operating_supply.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, Table 2, VS recommended supply",
+          "method": "manual",
+          "native_id": "vs_operating_supply:EOM-Q-800003@1",
+          "revision": "DocID031065 Rev 2, December 2017",
+          "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455",
+          "uri": "https://www.st.com/resource/en/datasheet/stspin820.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "ambient": "-40 to 125 degC",
+          "basis": "steady state only",
+          "endpoint": "VPWR relative to local GND"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400002@1"
+      },
+      "dimension": "voltage",
+      "label": "MC33926 motor driver steady-state VPWR demand",
+      "pin": "EOM-Q-800004@1",
+      "semantic_role": "vpwr_steady_supply.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, §8.3 Table 5, VPWR(SS)",
+          "method": "manual",
+          "native_id": "vpwr_steady_supply:EOM-Q-800004@1",
+          "revision": "Rev 16, 19 February 2020",
+          "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e",
+          "uri": "https://www.nxp.com/docs/en/data-sheet/MC33926.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "ambient": "-40 to 125 degC",
+          "basis": "steady state only",
+          "endpoint": "VPWR relative to local GND"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400002@1"
+      },
+      "dimension": "voltage",
+      "label": "MC33926 motor driver steady-state VPWR limit",
+      "pin": "EOM-Q-800005@1",
+      "semantic_role": "vpwr_steady_supply.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, §8.3 Table 5, VPWR(SS)",
+          "method": "manual",
+          "native_id": "vpwr_steady_supply:EOM-Q-800005@1",
+          "revision": "Rev 16, 19 February 2020",
+          "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e",
+          "uri": "https://www.nxp.com/docs/en/data-sheet/MC33926.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "recommended steady state for HGV",
+          "endpoint": "VCC to device GND"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400003@1"
+      },
+      "dimension": "voltage",
+      "label": "TCAN1051HGV VCC supply window demand",
+      "pin": "EOM-Q-800006@1",
+      "semantic_role": "can_bus_supply.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VCC recommended supply",
+          "method": "manual",
+          "native_id": "can_bus_supply:EOM-Q-800006@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "recommended steady state for HGV",
+          "endpoint": "VCC to device GND"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400003@1"
+      },
+      "dimension": "voltage",
+      "label": "TCAN1051HGV VCC supply window limit",
+      "pin": "EOM-Q-800007@1",
+      "semantic_role": "can_bus_supply.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VCC recommended supply",
+          "method": "manual",
+          "native_id": "can_bus_supply:EOM-Q-800007@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "recommended steady state for HGV",
+          "endpoint": "VIO to device GND"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400003@1"
+      },
+      "dimension": "voltage",
+      "label": "TCAN1051HGV VIO supply window demand",
+      "pin": "EOM-Q-800008@1",
+      "semantic_role": "can_io_supply.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VIO recommended supply",
+          "method": "manual",
+          "native_id": "can_io_supply:EOM-Q-800008@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "recommended steady state for HGV",
+          "endpoint": "VIO to device GND"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400003@1"
+      },
+      "dimension": "voltage",
+      "label": "TCAN1051HGV VIO supply window limit",
+      "pin": "EOM-Q-800009@1",
+      "semantic_role": "can_io_supply.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VIO recommended supply",
+          "method": "manual",
+          "native_id": "can_io_supply:EOM-Q-800009@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "rilim": "12 kΩ",
+          "test_drop": "VIN - VOUT = 1 V",
+          "test_mode": "verified §7.5 test conditions and matching TPS26600 program mode",
+          "test_vin": "24 V"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400005@1"
+      },
+      "dimension": "current",
+      "label": "TPS26600 eFuse current limit at the 12 kΩ test point demand",
+      "pin": "EOM-Q-800010@1",
+      "semantic_role": "efuse_overload_limit.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p7, §7.5 I(OL), 12 kΩ column and table test conditions",
+          "method": "manual",
+          "native_id": "efuse_overload_limit:EOM-Q-800010@1",
+          "revision": "SLVSDG2G; Rev G, December 2019",
+          "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de",
+          "uri": "https://www.ti.com/lit/ds/symlink/tps2660.pdf"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "rilim": "12 kΩ",
+          "test_drop": "VIN - VOUT = 1 V",
+          "test_mode": "verified §7.5 test conditions and matching TPS26600 program mode",
+          "test_vin": "24 V"
+        },
+        "kind": "absolute",
+        "rating": "guaranteed",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400005@1"
+      },
+      "dimension": "current",
+      "label": "TPS26600 eFuse current limit at the 12 kΩ test point limit",
+      "pin": "EOM-Q-800011@1",
+      "semantic_role": "efuse_overload_limit.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p7, §7.5 I(OL), 12 kΩ column and table test conditions",
+          "method": "manual",
+          "native_id": "efuse_overload_limit:EOM-Q-800011@1",
+          "revision": "SLVSDG2G; Rev G, December 2019",
+          "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de",
+          "uri": "https://www.ti.com/lit/ds/symlink/tps2660.pdf"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "architecture": "exact dual-input DR-RDN20 module",
+          "endpoint": "reviewed non-driving input path reverse stress",
+          "rating_basis": "exact page 1 reverse specification and applicable thermal/derating conditions"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400006@1"
+      },
+      "dimension": "voltage",
+      "label": "DR-RDN20 actual redundancy module reverse-voltage ceiling demand",
+      "pin": "EOM-Q-800012@1",
+      "semantic_role": "module_reverse_voltage.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Specifications, OUTPUT reverse voltage (maximum), note 1",
+          "method": "manual",
+          "native_id": "module_reverse_voltage:EOM-Q-800012@1",
+          "revision": "DR-RDN20-SPEC, 2022-02-28",
+          "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439",
+          "uri": "https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "architecture": "exact dual-input DR-RDN20 module",
+          "endpoint": "reviewed non-driving input path reverse stress",
+          "rating_basis": "exact page 1 reverse specification and applicable thermal/derating conditions"
+        },
+        "kind": "absolute",
+        "rating": "absolute_maximum",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400006@1"
+      },
+      "dimension": "voltage",
+      "label": "DR-RDN20 actual redundancy module reverse-voltage ceiling limit",
+      "pin": "EOM-Q-800013@1",
+      "semantic_role": "module_reverse_voltage.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Specifications, OUTPUT reverse voltage (maximum), note 1",
+          "method": "manual",
+          "native_id": "module_reverse_voltage:EOM-Q-800013@1",
+          "revision": "DR-RDN20-SPEC, 2022-02-28",
+          "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439",
+          "uri": "https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "cell_basis": "independently reviewed exact installed cell limit and protection context",
+          "configuration": "installed enabled COV register and threshold tolerance",
+          "scope_basis": "per cell, matching mode and polarity"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400007@1"
+      },
+      "dimension": "voltage",
+      "label": "BQ76952 BMS configured COV threshold vs selected cell allowance demand",
+      "pin": "EOM-Q-800014@1",
+      "semantic_role": "bms_cov_configured_threshold.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p35, §5.3.1, Protections:COV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cov_configured_threshold:EOM-Q-800014@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "cell_basis": "independently reviewed exact installed cell limit and protection context",
+          "configuration": "installed enabled COV register and threshold tolerance",
+          "scope_basis": "per cell, matching mode and polarity"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400007@1"
+      },
+      "dimension": "voltage",
+      "label": "BQ76952 BMS configured COV threshold vs selected cell allowance limit",
+      "pin": "EOM-Q-800015@1",
+      "semantic_role": "bms_cov_configured_threshold.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p35, §5.3.1, Protections:COV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cov_configured_threshold:EOM-Q-800015@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "cell_basis": "independently reviewed exact installed cell limit and protection context",
+          "configuration": "installed enabled CUV register and threshold tolerance",
+          "scope_basis": "per cell, matching mode and polarity"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400007@1"
+      },
+      "dimension": "voltage",
+      "label": "BQ76952 BMS configured CUV threshold vs selected cell allowance demand",
+      "pin": "EOM-Q-800016@1",
+      "semantic_role": "bms_cuv_configured_threshold.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p37, §5.3.2, Protections:CUV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cuv_configured_threshold:EOM-Q-800016@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "cell_basis": "independently reviewed exact installed cell limit and protection context",
+          "configuration": "installed enabled CUV register and threshold tolerance",
+          "scope_basis": "per cell, matching mode and polarity"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400007@1"
+      },
+      "dimension": "voltage",
+      "label": "BQ76952 BMS configured CUV threshold vs selected cell allowance limit",
+      "pin": "EOM-Q-800017@1",
+      "semantic_role": "bms_cuv_configured_threshold.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p37, §5.3.2, Protections:CUV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cuv_configured_threshold:EOM-Q-800017@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "reviewed worst-case per-cell charge target, not battery overvoltage protection",
+          "cell_profile": "independently confirmed exact P42A V3, CC-CV target",
+          "configuration": "actual VREG plus tolerance, cell count and balance"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400009@1"
+      },
+      "dimension": "voltage",
+      "label": "BQ25798 configured charge target vs P42A V3 per-cell profile demand",
+      "pin": "EOM-Q-800018@1",
+      "semantic_role": "charger_per_cell_cv.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p60, §7.5.1.2 REG01 charge voltage limit",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:EOM-Q-800018@1",
+          "revision": "SLUSDV2C Rev C, June 2026",
+          "sha256": "163e45683f62f208545920e1470054b352b4a4b0cdc201e1f19fcb1007f1e222",
+          "uri": "https://www.ti.com/lit/ds/symlink/bq25798.pdf"
+        },
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, charge cell voltage",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:support",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "reviewed worst-case per-cell charge target, not battery overvoltage protection",
+          "cell_profile": "independently confirmed exact P42A V3, CC-CV target",
+          "configuration": "actual VREG plus tolerance, cell count and balance"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400009@1"
+      },
+      "dimension": "voltage",
+      "label": "BQ25798 configured charge target vs P42A V3 per-cell profile limit",
+      "pin": "EOM-Q-800019@1",
+      "semantic_role": "charger_per_cell_cv.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p60, §7.5.1.2 REG01 charge voltage limit",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:EOM-Q-800019@1",
+          "revision": "SLUSDV2C Rev C, June 2026",
+          "sha256": "163e45683f62f208545920e1470054b352b4a4b0cdc201e1f19fcb1007f1e222",
+          "uri": "https://www.ti.com/lit/ds/symlink/bq25798.pdf"
+        },
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, charge cell voltage",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:support",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "measurement": "reviewed actual cell temperature during charge",
+          "profile": "confirmed V3 exact cell and charge profile"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400010@1"
+      },
+      "dimension": "temperature",
+      "label": "P42A V3 lithium-ion cell charge temperature demand",
+      "pin": "EOM-Q-800020@1",
+      "semantic_role": "cell_charge_temperature.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, Temperature / Charge",
+          "method": "manual",
+          "native_id": "cell_charge_temperature:EOM-Q-800020@1",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        }
+      ],
+      "unit": "K"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "measurement": "reviewed actual cell temperature during charge",
+          "profile": "confirmed V3 exact cell and charge profile"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400010@1"
+      },
+      "dimension": "temperature",
+      "label": "P42A V3 lithium-ion cell charge temperature limit",
+      "pin": "EOM-Q-800021@1",
+      "semantic_role": "cell_charge_temperature.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, Temperature / Charge",
+          "method": "manual",
+          "native_id": "cell_charge_temperature:EOM-Q-800021@1",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        }
+      ],
+      "unit": "K"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "configuration": "Table 5 wire-to-board brass AWG18, 2–3 loaded circuits, approved exact mate",
+          "service": "steady per circuit, no hot mate or current sharing",
+          "thermal": "verified room ambient and 30 degC rise test basis, with independent evidence that no lower limit applies"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400011@1"
+      },
+      "dimension": "current",
+      "label": "Molex Mini-Fit Jr BMI connector current ceiling under table conditions demand",
+      "pin": "EOM-Q-800022@1",
+      "semantic_role": "connector_continuous_per_circuit_draw.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, Table 5, brass AWG 18, 2–3 loaded circuits",
+          "method": "manual",
+          "native_id": "connector_continuous_per_circuit_draw:EOM-Q-800022@1",
+          "revision": "PS-5556-002 H4, 2026-03-24",
+          "sha256": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
+          "uri": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/555/5556/PS-5556-002-001.pdf"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "configuration": "Table 5 wire-to-board brass AWG18, 2–3 loaded circuits, approved exact mate",
+          "service": "steady per circuit, no hot mate or current sharing",
+          "thermal": "verified room ambient and 30 degC rise test basis, with independent evidence that no lower limit applies"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400011@1"
+      },
+      "dimension": "current",
+      "label": "Molex Mini-Fit Jr BMI connector current ceiling under table conditions limit",
+      "pin": "EOM-Q-800023@1",
+      "semantic_role": "connector_continuous_per_circuit_draw.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, Table 5, brass AWG 18, 2–3 loaded circuits",
+          "method": "manual",
+          "native_id": "connector_continuous_per_circuit_draw:EOM-Q-800023@1",
+          "revision": "PS-5556-002 H4, 2026-03-24",
+          "sha256": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
+          "uri": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/555/5556/PS-5556-002-001.pdf"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "exact selection row and applicable voltage/temperature conditions",
+          "endpoint": "input relative to device ground"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400012@1"
+      },
+      "dimension": "voltage",
+      "label": "R-78E5.0-0.5 exact 5 V regulator input window demand",
+      "pin": "EOM-Q-800024@1",
+      "semantic_role": "recom_exact_input_voltage.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Selection Guide, exact R-78E5.0-0.5 row",
+          "method": "manual",
+          "native_id": "recom_exact_input_voltage:EOM-Q-800024@1",
+          "revision": "Rev 9/2025",
+          "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
+          "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "exact selection row and applicable voltage/temperature conditions",
+          "endpoint": "input relative to device ground"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400012@1"
+      },
+      "dimension": "voltage",
+      "label": "R-78E5.0-0.5 exact 5 V regulator input window limit",
+      "pin": "EOM-Q-800025@1",
+      "semantic_role": "recom_exact_input_voltage.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Selection Guide, exact R-78E5.0-0.5 row",
+          "method": "manual",
+          "native_id": "recom_exact_input_voltage:EOM-Q-800025@1",
+          "revision": "Rev 9/2025",
+          "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
+          "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf"
+        }
+      ],
+      "unit": "V"
+    }
+  ],
+  "import": {
+    "adapter": "EOM-A-400001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, Table 2, VS recommended supply",
+          "method": "manual",
+          "native_id": "vs_operating_supply:EOM-Q-800002@1",
+          "revision": "DocID031065 Rev 2, December 2017",
+          "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455",
+          "uri": "https://www.st.com/resource/en/datasheet/stspin820.pdf"
+        },
+        "target": "EOM-Q-800002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, Table 2, VS recommended supply",
+          "method": "manual",
+          "native_id": "vs_operating_supply:EOM-Q-800003@1",
+          "revision": "DocID031065 Rev 2, December 2017",
+          "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455",
+          "uri": "https://www.st.com/resource/en/datasheet/stspin820.pdf"
+        },
+        "target": "EOM-Q-800003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, §8.3 Table 5, VPWR(SS)",
+          "method": "manual",
+          "native_id": "vpwr_steady_supply:EOM-Q-800004@1",
+          "revision": "Rev 16, 19 February 2020",
+          "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e",
+          "uri": "https://www.nxp.com/docs/en/data-sheet/MC33926.pdf"
+        },
+        "target": "EOM-Q-800004@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, §8.3 Table 5, VPWR(SS)",
+          "method": "manual",
+          "native_id": "vpwr_steady_supply:EOM-Q-800005@1",
+          "revision": "Rev 16, 19 February 2020",
+          "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e",
+          "uri": "https://www.nxp.com/docs/en/data-sheet/MC33926.pdf"
+        },
+        "target": "EOM-Q-800005@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VCC recommended supply",
+          "method": "manual",
+          "native_id": "can_bus_supply:EOM-Q-800006@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        },
+        "target": "EOM-Q-800006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VCC recommended supply",
+          "method": "manual",
+          "native_id": "can_bus_supply:EOM-Q-800007@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        },
+        "target": "EOM-Q-800007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VIO recommended supply",
+          "method": "manual",
+          "native_id": "can_io_supply:EOM-Q-800008@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        },
+        "target": "EOM-Q-800008@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VIO recommended supply",
+          "method": "manual",
+          "native_id": "can_io_supply:EOM-Q-800009@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        },
+        "target": "EOM-Q-800009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p7, §7.5 I(OL), 12 kΩ column and table test conditions",
+          "method": "manual",
+          "native_id": "efuse_overload_limit:EOM-Q-800010@1",
+          "revision": "SLVSDG2G; Rev G, December 2019",
+          "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de",
+          "uri": "https://www.ti.com/lit/ds/symlink/tps2660.pdf"
+        },
+        "target": "EOM-Q-800010@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p7, §7.5 I(OL), 12 kΩ column and table test conditions",
+          "method": "manual",
+          "native_id": "efuse_overload_limit:EOM-Q-800011@1",
+          "revision": "SLVSDG2G; Rev G, December 2019",
+          "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de",
+          "uri": "https://www.ti.com/lit/ds/symlink/tps2660.pdf"
+        },
+        "target": "EOM-Q-800011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Specifications, OUTPUT reverse voltage (maximum), note 1",
+          "method": "manual",
+          "native_id": "module_reverse_voltage:EOM-Q-800012@1",
+          "revision": "DR-RDN20-SPEC, 2022-02-28",
+          "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439",
+          "uri": "https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF"
+        },
+        "target": "EOM-Q-800012@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Specifications, OUTPUT reverse voltage (maximum), note 1",
+          "method": "manual",
+          "native_id": "module_reverse_voltage:EOM-Q-800013@1",
+          "revision": "DR-RDN20-SPEC, 2022-02-28",
+          "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439",
+          "uri": "https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF"
+        },
+        "target": "EOM-Q-800013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p35, §5.3.1, Protections:COV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cov_configured_threshold:EOM-Q-800014@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        },
+        "target": "EOM-Q-800014@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p35, §5.3.1, Protections:COV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cov_configured_threshold:EOM-Q-800015@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        },
+        "target": "EOM-Q-800015@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p37, §5.3.2, Protections:CUV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cuv_configured_threshold:EOM-Q-800016@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        },
+        "target": "EOM-Q-800016@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p37, §5.3.2, Protections:CUV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cuv_configured_threshold:EOM-Q-800017@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        },
+        "target": "EOM-Q-800017@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p60, §7.5.1.2 REG01 charge voltage limit",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:EOM-Q-800018@1",
+          "revision": "SLUSDV2C Rev C, June 2026",
+          "sha256": "163e45683f62f208545920e1470054b352b4a4b0cdc201e1f19fcb1007f1e222",
+          "uri": "https://www.ti.com/lit/ds/symlink/bq25798.pdf"
+        },
+        "target": "EOM-Q-800018@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p60, §7.5.1.2 REG01 charge voltage limit",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:EOM-Q-800019@1",
+          "revision": "SLUSDV2C Rev C, June 2026",
+          "sha256": "163e45683f62f208545920e1470054b352b4a4b0cdc201e1f19fcb1007f1e222",
+          "uri": "https://www.ti.com/lit/ds/symlink/bq25798.pdf"
+        },
+        "target": "EOM-Q-800019@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, Temperature / Charge",
+          "method": "manual",
+          "native_id": "cell_charge_temperature:EOM-Q-800020@1",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        },
+        "target": "EOM-Q-800020@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, Temperature / Charge",
+          "method": "manual",
+          "native_id": "cell_charge_temperature:EOM-Q-800021@1",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        },
+        "target": "EOM-Q-800021@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, Table 5, brass AWG 18, 2–3 loaded circuits",
+          "method": "manual",
+          "native_id": "connector_continuous_per_circuit_draw:EOM-Q-800022@1",
+          "revision": "PS-5556-002 H4, 2026-03-24",
+          "sha256": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
+          "uri": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/555/5556/PS-5556-002-001.pdf"
+        },
+        "target": "EOM-Q-800022@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, Table 5, brass AWG 18, 2–3 loaded circuits",
+          "method": "manual",
+          "native_id": "connector_continuous_per_circuit_draw:EOM-Q-800023@1",
+          "revision": "PS-5556-002 H4, 2026-03-24",
+          "sha256": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
+          "uri": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/555/5556/PS-5556-002-001.pdf"
+        },
+        "target": "EOM-Q-800023@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Selection Guide, exact R-78E5.0-0.5 row",
+          "method": "manual",
+          "native_id": "recom_exact_input_voltage:EOM-Q-800024@1",
+          "revision": "Rev 9/2025",
+          "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
+          "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf"
+        },
+        "target": "EOM-Q-800024@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Selection Guide, exact R-78E5.0-0.5 row",
+          "method": "manual",
+          "native_id": "recom_exact_input_voltage:EOM-Q-800025@1",
+          "revision": "Rev 9/2025",
+          "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
+          "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf"
+        },
+        "target": "EOM-Q-800025@1"
+      }
+    ]
+  },
+  "library": "vocabulary",
+  "pack": "EOM-P-400003@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1",
+  "terms": []
+}

@@ -15,7 +15,7 @@ from test_power import ORACLES, source_predicate
 
 
 def main():
-    paths = sorted(PILOT.glob("*/packs/*.json"))
+    paths = sorted(path for family in ("power", "component") for path in (PILOT / family / "packs").glob("*.json"))
     catalog = Catalog(path.read_bytes() for path in paths)
     component = json.loads((PILOT / "component/predicate-cases.json").read_bytes())["cases"]
     report = {}

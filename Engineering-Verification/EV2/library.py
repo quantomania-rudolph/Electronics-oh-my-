@@ -67,7 +67,7 @@ def _card(kind, record, category_ids):
             "maturity": record.get("review", {}).get("state", record.get("state", "reference")),
             "scope": selector.get("scope"), "context": selector, "condition_keys": conditions,
             "categories": sorted(category_ids), "source": [
-                {key: source[key] for key in ("revision", "sha256", "locator")} for source in record["sources"][:2]
+                {key: source[key] for key in ("uri", "revision", "sha256", "locator")} for source in record["sources"][:2]
             ]}
 
 
@@ -114,7 +114,12 @@ def write_index(path, cards, data, closure, *, dataset, pin):
 
 def build(path, catalog, taxonomy_path=TAXONOMY):
     data, closure = taxonomy(taxonomy_path)
-    snapshot = digest([catalog.summary, data])
+    snapshot = digest(["ev2.library@2", catalog.summary, data])
+    rules = catalog.records["rules"]
+    if any(pin in catalog.owners and pin not in rules for pin in data["classification"]):
+        raise ValueError("taxonomy classifications must point to exact invariant pins")
+    if any("@" not in pin for pin in data["classification"]):
+        raise ValueError("taxonomy classifications require versioned rule pins")
 
     def rows():
         for kind, records in sorted(catalog.records.items()):
@@ -213,6 +218,10 @@ class Library:
                                            "candidate_only" if counts.get("candidate") else "missing")
         return self.metadata | {"categories": categories}
 
+    def discover(self, intent, *, families=(), selected=(), subject=None, scenario=None, limit=12):
+        from discovery import discover
+        return discover(self, intent, families=families, selected=selected, subject=subject, scenario=scenario, limit=limit)
+
     def batch(self, queries):
         if type(queries) is not list or not 1 <= len(queries) <= 25:
             raise ValueError("batch accepts 1–25 queries")
@@ -238,6 +247,14 @@ def main(argv=None):
         entry = sub.add_parser(command)
         entry.add_argument("database")
         entry.add_argument(field, nargs="?" if command == "browse" else None)
+    discover = sub.add_parser("discover")
+    discover.add_argument("database")
+    discover.add_argument("intent")
+    discover.add_argument("--family", action="append", default=[], dest="families")
+    discover.add_argument("--select", action="append", default=[], dest="selected")
+    discover.add_argument("--subject")
+    discover.add_argument("--scenario")
+    discover.add_argument("--limit", type=int, default=12)
     args = vars(parser.parse_args(argv))
     operation, database = args.pop("command"), args.pop("database")
     try:
