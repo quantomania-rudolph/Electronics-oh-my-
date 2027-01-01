@@ -1,0 +1,212 @@
+{
+  "modern": {
+    "path": "packages/Python/modern_robotics/core.py",
+    "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+    "license_sha256": "fceef33c97fed32a270a56069bb45c108e473dfd1642c2648fa84779a9455d88",
+    "references": [
+      {
+        "function": "JacobianBody",
+        "title": "Body-frame Jacobian and joint velocities",
+        "gap": "Frame-specific vector mapping; requires axes, pose and rate convention."
+      },
+      {
+        "function": "EndEffectorForces",
+        "title": "Endpoint wrench mapped to joint loads",
+        "gap": "Exact frame-consistent wrench and geometry. Multi-axis J-transpose relation is source-only."
+      },
+      {
+        "function": "GravityForces",
+        "title": "Off-the-shelf robot assembly gravity torques",
+        "gap": "Requires exact masses, centers of mass, orientation and known configuration."
+      },
+      {
+        "function": "MassMatrix",
+        "title": "Inertia coupling of an assembled robot",
+        "gap": "Requires physical inertias and center-of-mass transforms; no scalar independent-limit substitute."
+      },
+      {
+        "function": "VelQuadraticForces",
+        "title": "Velocity-dependent joint loads",
+        "gap": "Requires full model, velocities and inertias; excludes identification and safety margins."
+      },
+      {
+        "function": "InverseDynamics",
+        "title": "Combined joint torque demand",
+        "gap": "Rigid-body model with accelerations, gravity and known loads. Gear efficiency and actuator limits are separate."
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "title": "Simultaneous positive rail-load sum",
+      "operator": "current_sum",
+      "path": "edg/electronics_interfaces/VoltagePorts.py",
+      "line": 68,
+      "anchor": "self.sinks.sum(lambda x: x.current_draw)",
+      "basis": "Illustrative two explicit forward-drawing endpoints in one scenario; reviewed net membership, no missing or double counted load.",
+      "roles": [
+        [
+          "a",
+          "forward_load_a_current",
+          "A",
+          "absolute",
+          "bindings"
+        ],
+        [
+          "b",
+          "forward_load_b_current",
+          "A",
+          "absolute",
+          "bindings"
+        ],
+        [
+          "total",
+          "simultaneous_rail_draw",
+          "A",
+          "absolute",
+          "outputs"
+        ]
+      ],
+      "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba"
+    },
+    {
+      "title": "Two receiving module voltage envelopes intersection",
+      "operator": "intersection",
+      "path": "edg/electronics_interfaces/VoltagePorts.py",
+      "line": 65,
+      "anchor": "self.sinks.intersection(lambda x: x.voltage_limits)",
+      "basis": "Illustrative two reviewed sink windows on one reference, scenario and declared supply net. Disjoint windows have no viable solution.",
+      "roles": [
+        [
+          "a",
+          "load_a_operating_window",
+          "V",
+          "absolute",
+          "bindings"
+        ],
+        [
+          "b",
+          "load_b_operating_window",
+          "V",
+          "absolute",
+          "bindings"
+        ],
+        [
+          "out",
+          "common_load_operating_window",
+          "V",
+          "absolute",
+          "outputs"
+        ]
+      ],
+      "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba"
+    },
+    {
+      "title": "Declared diode path voltage drop",
+      "operator": "difference",
+      "path": "edg/circuits/PowerConditioning.py",
+      "line": 60,
+      "anchor": "self.pwr_out.voltage, input_hull - self.voltage_drop",
+      "basis": "Reviewed explicit conducting diode path, input hull and applicable forward-drop enclosure. Excludes reverse isolation qualification.",
+      "roles": [
+        [
+          "a",
+          "diode_path_input_voltage",
+          "V",
+          "absolute",
+          "bindings"
+        ],
+        [
+          "b",
+          "selected_diode_forward_drop",
+          "V",
+          "absolute",
+          "bindings"
+        ],
+        [
+          "out",
+          "diode_path_output_voltage",
+          "V",
+          "signed",
+          "outputs"
+        ]
+      ],
+      "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684"
+    },
+    {
+      "title": "Selected priority path full load carry-through",
+      "operator": "identity",
+      "path": "edg/circuits/PowerConditioning.py",
+      "line": 36,
+      "anchor": "self.pwr_in.current_draw, self.pwr_out.link().current_draw",
+      "basis": "One declared active direct path should carry the full reviewed load. No equal sharing or topology inference.",
+      "roles": [
+        [
+          "i",
+          "reviewed_total_direct_path_load",
+          "A",
+          "absolute",
+          "bindings"
+        ],
+        [
+          "o",
+          "selected_path_current",
+          "A",
+          "absolute",
+          "outputs"
+        ]
+      ],
+      "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684"
+    }
+  ],
+  "documents": [
+    {
+      "source": "hd",
+      "page": 19,
+      "title": "Linear actuator loaded and unloaded speed",
+      "locator": "Technical Specifications, Speed at no load/max load",
+      "anchor": "Speed @ no load/max. load",
+      "gap": "Separate documented endpoints; do not interpolate without the applicable curve and operating conditions."
+    },
+    {
+      "source": "hd",
+      "page": 19,
+      "title": "Actuator mass by stroke and force variant",
+      "locator": "Technical Specifications, Actuator Weight table",
+      "anchor": "Actuator Weight",
+      "gap": "Mass depends on exact ordered stroke and configuration. The table does not qualify mounting fastener strength."
+    },
+    {
+      "source": "hd",
+      "page": 20,
+      "title": "Linear actuator mounting and stroke ordering options",
+      "locator": "How to Order, Ordering Key and mounting footnotes",
+      "anchor": "Ordering Key",
+      "gap": "Interface dimensions and exact selected options require physical review; no generic fastener or joint limit."
+    },
+    {
+      "source": "xm430",
+      "page": 1,
+      "title": "Smart servo stall torque and unloaded speed",
+      "locator": "Specifications, Stall Torque and No Load Speed",
+      "anchor": "Stall Torque",
+      "gap": "Endpoint characteristics only. Loaded torque-speed, duty, control configuration and sustained heat require separate evidence."
+    },
+    {
+      "source": "NPB-120",
+      "page": 2,
+      "title": "NPB-120 charger typical output current",
+      "locator": "SPECIFICATION, Output current (typical)",
+      "anchor": "OUTPUT CURRENT\\(Typ\\.\\)",
+      "gap": "Typical current is not a guaranteed capability and does not authorize an installed pack or charge profile."
+    },
+    {
+      "source": "DDR-60",
+      "page": 2,
+      "title": "Module typical converter input inrush",
+      "locator": "SPECIFICATION, Inrush current (typical)",
+      "anchor": "INRUSH CURRENT \\(Typ\\.\\)",
+      "gap": "Typical single-condition impulse is insufficient for firm source, fuse, or concurrent-start sizing."
+    }
+  ]
+}

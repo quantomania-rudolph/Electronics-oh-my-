@@ -1,0 +1,1542 @@
+{
+  "concepts": [
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "voltage",
+      "label": "analog drive voltage",
+      "pin": "EOM-Q-300001@1",
+      "semantic_role": "analog_drive_voltage",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L61",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:61:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L63",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:63:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "voltage",
+      "label": "analog receiver voltage window",
+      "pin": "EOM-Q-300002@1",
+      "semantic_role": "analog_receiver_voltage_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L61",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:61:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "voltage",
+      "label": "analog drive signal",
+      "pin": "EOM-Q-300003@1",
+      "semantic_role": "analog_drive_signal",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L63",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:63:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L64",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:64:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "voltage",
+      "label": "analog receiver signal window",
+      "pin": "EOM-Q-300006@1",
+      "semantic_role": "analog_receiver_signal_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L64",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:64:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "current",
+      "label": "analog aggregate draw",
+      "pin": "EOM-Q-300007@1",
+      "semantic_role": "analog_aggregate_draw",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L66",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:66:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "current",
+      "label": "analog driver current window",
+      "pin": "EOM-Q-300008@1",
+      "semantic_role": "analog_driver_current_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L66",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:66:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "voltage",
+      "label": "digital drive voltage",
+      "pin": "EOM-Q-300009@1",
+      "semantic_role": "digital_drive_voltage",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L94",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:94:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "voltage",
+      "label": "digital receiver voltage window",
+      "pin": "EOM-Q-300010@1",
+      "semantic_role": "digital_receiver_voltage_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L94",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:94:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "current",
+      "label": "digital aggregate draw",
+      "pin": "EOM-Q-300011@1",
+      "semantic_role": "digital_aggregate_draw",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L105",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:105:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "current",
+      "label": "digital driver current window",
+      "pin": "EOM-Q-300012@1",
+      "semantic_role": "digital_driver_current_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L105",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:105:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "voltage",
+      "label": "digital receiver threshold hull",
+      "pin": "EOM-Q-300013@1",
+      "semantic_role": "digital_receiver_threshold_hull",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L117",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:117:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "voltage",
+      "label": "digital driver threshold intersection",
+      "pin": "EOM-Q-300014@1",
+      "semantic_role": "digital_driver_threshold_intersection",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L117",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:117:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "frequency",
+      "label": "crystal frequency",
+      "pin": "EOM-Q-300015@1",
+      "semantic_role": "crystal_frequency",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CrystalPort.py:L19",
+          "method": "adapted",
+          "native_id": "CrystalLink.contents:19:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "f4e369301bab0cdd73624b32465c632cf90ac41ed85cb2c4391f61da7ef57309",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CrystalPort.py"
+        }
+      ],
+      "unit": "Hz"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "frequency",
+      "label": "crystal driver frequency window",
+      "pin": "EOM-Q-300016@1",
+      "semantic_role": "crystal_driver_frequency_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CrystalPort.py:L19",
+          "method": "adapted",
+          "native_id": "CrystalLink.contents:19:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "f4e369301bab0cdd73624b32465c632cf90ac41ed85cb2c4391f61da7ef57309",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CrystalPort.py"
+        }
+      ],
+      "unit": "Hz"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "voltage",
+      "label": "ground reference voltage",
+      "pin": "EOM-Q-300017@1",
+      "semantic_role": "ground_reference_voltage",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/GroundPort.py:L49",
+          "method": "adapted",
+          "native_id": "GroundLink.contents:49:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7fc1e8c8398cb998f11016fd7a1e5dd51fcde1c21e371e7a7adcb911e15b9ca2",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/GroundPort.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "voltage",
+      "label": "ground receiver voltage window",
+      "pin": "EOM-Q-300018@1",
+      "semantic_role": "ground_receiver_voltage_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/GroundPort.py:L49",
+          "method": "adapted",
+          "native_id": "GroundLink.contents:49:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7fc1e8c8398cb998f11016fd7a1e5dd51fcde1c21e371e7a7adcb911e15b9ca2",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/GroundPort.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "power",
+      "label": "series resistor dissipation",
+      "pin": "EOM-Q-300019@1",
+      "semantic_role": "series_resistor_dissipation",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Resistor.py:L316",
+          "method": "adapted",
+          "native_id": "SeriesPowerResistor.__init__:316:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Resistor.py"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "power",
+      "label": "series resistor power window",
+      "pin": "EOM-Q-300020@1",
+      "semantic_role": "series_resistor_power_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Resistor.py:L316",
+          "method": "adapted",
+          "native_id": "SeriesPowerResistor.__init__:316:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Resistor.py"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "current",
+      "label": "indicator led current draw",
+      "pin": "EOM-Q-300021@1",
+      "semantic_role": "indicator_led_current_draw",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L222",
+          "method": "adapted",
+          "native_id": "VoltageIndicatorLed.__init__:222:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "not_applicable"
+      },
+      "dimension": "current",
+      "label": "indicator led current target",
+      "pin": "EOM-Q-300022@1",
+      "semantic_role": "indicator_led_current_target",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L222",
+          "method": "adapted",
+          "native_id": "VoltageIndicatorLed.__init__:222:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      ],
+      "unit": "A"
+    }
+  ],
+  "import": {
+    "adapter": "EOM-ADAPTER-300001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L61",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:61:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-Q-300001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L61",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:61:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-T-300001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L61",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:61:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-Q-300002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L61",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:61:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-T-300002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L63",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:63:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-Q-300003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L63",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:63:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-T-300003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L63",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:63:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-T-300004@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L64",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:64:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-T-300005@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L64",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:64:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-Q-300006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L64",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:64:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-T-300006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L66",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:66:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-Q-300007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L66",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:66:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-T-300007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L66",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:66:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-Q-300008@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L66",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:66:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        },
+        "target": "EOM-T-300008@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L94",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:94:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-Q-300009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L94",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:94:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-T-300009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L94",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:94:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-Q-300010@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L94",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:94:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-T-300010@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L105",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:105:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-Q-300011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L105",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:105:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-T-300011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L105",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:105:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-Q-300012@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L105",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:105:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-T-300012@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L117",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:117:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-Q-300013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L117",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:117:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-T-300013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L117",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:117:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-Q-300014@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L117",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:117:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        },
+        "target": "EOM-T-300014@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CrystalPort.py:L19",
+          "method": "adapted",
+          "native_id": "CrystalLink.contents:19:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "f4e369301bab0cdd73624b32465c632cf90ac41ed85cb2c4391f61da7ef57309",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CrystalPort.py"
+        },
+        "target": "EOM-Q-300015@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CrystalPort.py:L19",
+          "method": "adapted",
+          "native_id": "CrystalLink.contents:19:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "f4e369301bab0cdd73624b32465c632cf90ac41ed85cb2c4391f61da7ef57309",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CrystalPort.py"
+        },
+        "target": "EOM-T-300015@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CrystalPort.py:L19",
+          "method": "adapted",
+          "native_id": "CrystalLink.contents:19:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "f4e369301bab0cdd73624b32465c632cf90ac41ed85cb2c4391f61da7ef57309",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CrystalPort.py"
+        },
+        "target": "EOM-Q-300016@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CrystalPort.py:L19",
+          "method": "adapted",
+          "native_id": "CrystalLink.contents:19:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "f4e369301bab0cdd73624b32465c632cf90ac41ed85cb2c4391f61da7ef57309",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CrystalPort.py"
+        },
+        "target": "EOM-T-300016@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/GroundPort.py:L49",
+          "method": "adapted",
+          "native_id": "GroundLink.contents:49:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7fc1e8c8398cb998f11016fd7a1e5dd51fcde1c21e371e7a7adcb911e15b9ca2",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/GroundPort.py"
+        },
+        "target": "EOM-Q-300017@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/GroundPort.py:L49",
+          "method": "adapted",
+          "native_id": "GroundLink.contents:49:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7fc1e8c8398cb998f11016fd7a1e5dd51fcde1c21e371e7a7adcb911e15b9ca2",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/GroundPort.py"
+        },
+        "target": "EOM-T-300017@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/GroundPort.py:L49",
+          "method": "adapted",
+          "native_id": "GroundLink.contents:49:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7fc1e8c8398cb998f11016fd7a1e5dd51fcde1c21e371e7a7adcb911e15b9ca2",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/GroundPort.py"
+        },
+        "target": "EOM-Q-300018@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/GroundPort.py:L49",
+          "method": "adapted",
+          "native_id": "GroundLink.contents:49:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7fc1e8c8398cb998f11016fd7a1e5dd51fcde1c21e371e7a7adcb911e15b9ca2",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/GroundPort.py"
+        },
+        "target": "EOM-T-300018@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Resistor.py:L316",
+          "method": "adapted",
+          "native_id": "SeriesPowerResistor.__init__:316:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Resistor.py"
+        },
+        "target": "EOM-Q-300019@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Resistor.py:L316",
+          "method": "adapted",
+          "native_id": "SeriesPowerResistor.__init__:316:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Resistor.py"
+        },
+        "target": "EOM-T-300019@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Resistor.py:L316",
+          "method": "adapted",
+          "native_id": "SeriesPowerResistor.__init__:316:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Resistor.py"
+        },
+        "target": "EOM-Q-300020@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Resistor.py:L316",
+          "method": "adapted",
+          "native_id": "SeriesPowerResistor.__init__:316:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Resistor.py"
+        },
+        "target": "EOM-T-300020@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L222",
+          "method": "adapted",
+          "native_id": "VoltageIndicatorLed.__init__:222:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        },
+        "target": "EOM-Q-300021@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L222",
+          "method": "adapted",
+          "native_id": "VoltageIndicatorLed.__init__:222:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        },
+        "target": "EOM-T-300021@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Scoped operand in audited EDG model predicate",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L222",
+          "method": "adapted",
+          "native_id": "VoltageIndicatorLed.__init__:222:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        },
+        "target": "EOM-Q-300022@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Preserved exact source operand identifier",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L222",
+          "method": "adapted",
+          "native_id": "VoltageIndicatorLed.__init__:222:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        },
+        "target": "EOM-T-300022@1"
+      }
+    ]
+  },
+  "library": "vocabulary",
+  "pack": "EOM-P-300002@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1",
+  "terms": [
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300001@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L61",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:61:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300002@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L61",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:61:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300003@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L63",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:63:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.signal"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300004@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L63",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:63:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300005@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L64",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:64:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.signal"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300006@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L64",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:64:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.signal_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300007@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L66",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:66:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.current_draw"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300008@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/AnalogPort.py:L66",
+          "method": "adapted",
+          "native_id": "AnalogLink.contents:66:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "5cea405aca15bff086c01c20f71c1a65c5c1bf21a16e0af653469e7bfdcad38c",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/AnalogPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.current_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300009@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L94",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:94:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300010@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L94",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:94:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300011@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L105",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:105:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.current_draw"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300012@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L105",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:105:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.current_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300013@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L117",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:117:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.input_thresholds"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300014@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/DigitalPorts.py:L117",
+          "method": "adapted",
+          "native_id": "DigitalLink.contents:117:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "789393900b296ba5a3ab29585ee72cec2004c2b70f92836e0c080ba43619a7fb",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/DigitalPorts.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.output_thresholds"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300015@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "Hz",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CrystalPort.py:L19",
+          "method": "adapted",
+          "native_id": "CrystalLink.contents:19:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "f4e369301bab0cdd73624b32465c632cf90ac41ed85cb2c4391f61da7ef57309",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CrystalPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.frequency"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300016@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "Hz",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/CrystalPort.py:L19",
+          "method": "adapted",
+          "native_id": "CrystalLink.contents:19:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "f4e369301bab0cdd73624b32465c632cf90ac41ed85cb2c4391f61da7ef57309",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/CrystalPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.driver.frequency_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300017@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/GroundPort.py:L49",
+          "method": "adapted",
+          "native_id": "GroundLink.contents:49:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7fc1e8c8398cb998f11016fd7a1e5dd51fcde1c21e371e7a7adcb911e15b9ca2",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/GroundPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300018@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "V",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/electronics_interfaces/GroundPort.py:L49",
+          "method": "adapted",
+          "native_id": "GroundLink.contents:49:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "7fc1e8c8398cb998f11016fd7a1e5dd51fcde1c21e371e7a7adcb911e15b9ca2",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/GroundPort.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.voltage_limits"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300019@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "W",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Resistor.py:L316",
+          "method": "adapted",
+          "native_id": "SeriesPowerResistor.__init__:316:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Resistor.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.actual_power"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300020@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "W",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Resistor.py:L316",
+          "method": "adapted",
+          "native_id": "SeriesPowerResistor.__init__:316:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "21a067a6d7145168dc228bee839ceb63f82a0609b8009c69e9427b827f553b23",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Resistor.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.res.actual_power_rating"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300021@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L222",
+          "method": "adapted",
+          "native_id": "VoltageIndicatorLed.__init__:222:term:demand",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "self.signal.current_draw"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-300022@1",
+      "reason": "Scoped upstream identifier retained pending independent vocabulary review.",
+      "source_unit": "A",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "edg/abstract_parts/Led.py:L222",
+          "method": "adapted",
+          "native_id": "VoltageIndicatorLed.__init__:222:term:limit",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4f8f4a93f3250b7cf08fa8503ccaa2a6737f103d52d9eb82f7fdea72e4fe30d9",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Led.py"
+        }
+      ],
+      "state": "unknown",
+      "token": "current_draw"
+    }
+  ]
+}

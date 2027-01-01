@@ -1,0 +1,108 @@
+{
+  "schema_version": "ev2.catalog@1",
+  "pack": "EX-P-component@1",
+  "library": "component",
+  "purpose": "synthetic",
+  "import": {
+    "adapter": "EX-ADAPTER@1",
+    "revision": "example-v1",
+    "trace": [
+      {
+        "source": {
+          "uri": "urn:eom:synthetic:rule",
+          "revision": "example-v1",
+          "sha256": "40ca70158e9d679eacccf4d5288b209546f785b9bc52d9bcf500e54f7bbe2c28",
+          "locator": "line 1",
+          "native_id": "rule",
+          "license": "MIT",
+          "method": "synthetic"
+        },
+        "target": "EX-R-000001@1",
+        "decision": "accepted",
+        "reason": "Included in synthetic import fixture"
+      },
+      {
+        "source": {
+          "uri": "urn:eom:synthetic:rejected",
+          "revision": "example-v1",
+          "sha256": "5e32703c45c462310b7c92bc13ca39eaa5070c85ab3bda4ec27d2de9ec4267ff",
+          "locator": "line 1",
+          "native_id": "rejected",
+          "license": "MIT",
+          "method": "synthetic"
+        },
+        "decision": "rejected",
+        "reason": "Unsupported example expression"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "pin": "EX-R-000001@1",
+      "sources": [
+        {
+          "uri": "urn:eom:synthetic:rule",
+          "revision": "example-v1",
+          "sha256": "40ca70158e9d679eacccf4d5288b209546f785b9bc52d9bcf500e54f7bbe2c28",
+          "locator": "line 1",
+          "native_id": "rule",
+          "license": "MIT",
+          "method": "synthetic"
+        }
+      ],
+      "title": "Example input envelope",
+      "rationale": "Exercise pack import",
+      "selector": {
+        "scope": "port",
+        "roles": [
+          "supply_input"
+        ],
+        "variants": [
+          "EX-V-000001@1"
+        ]
+      },
+      "bindings": {
+        "measured": {
+          "concept": "EX-Q-000002@1",
+          "scope": "port",
+          "subject_role": "supply_input",
+          "origin": "reviewed_derived"
+        }
+      },
+      "review": {
+        "state": "candidate",
+        "reason": "Synthetic contract fixture"
+      },
+      "activation": "automatic",
+      "severity": "blocking",
+      "quantifier": "each_matching_subject_scenario",
+      "missing": "unknown",
+      "expression": {
+        "op": "within",
+        "demand": "measured",
+        "limit": {
+          "lo": "24/5",
+          "hi": "5.25",
+          "concept": "EX-Q-000001@1"
+        },
+        "equality": "inclusive",
+        "overlap": "unknown"
+      },
+      "cases": {
+        "gold": [
+          "example:gold"
+        ],
+        "poison": [
+          "example:poison"
+        ],
+        "boundary": [
+          "example:boundary"
+        ],
+        "missing": [
+          "example:missing"
+        ]
+      }
+    }
+  ],
+  "policies": []
+}

@@ -1,0 +1,1537 @@
+{
+  "import": {
+    "adapter": "EOM-ADAPTER-200001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 66",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L66",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L66"
+        },
+        "target": "EOM-R-200001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 69",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L69",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L69"
+        },
+        "target": "EOM-R-200002@1"
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: Reverse absorption capability is a port capability predicate; absence cannot be interpreted as rated support.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 75",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L75",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L75"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: Reverse source cardinality is a declared topology check; no exact numeric quantity can stand in for the incidence count.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 79",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L79",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L79"
+        }
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 84",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L84",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L84"
+        },
+        "target": "EOM-R-200003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 88",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L88",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L88"
+        },
+        "target": "EOM-R-200004@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 92",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L92",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L92"
+        },
+        "target": "EOM-R-200005@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 99",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L99",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L99"
+        },
+        "target": "EOM-R-200006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 32",
+          "method": "adapted",
+          "native_id": "SingleDiodePowerMerge.__init__.require.L32",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L32"
+        },
+        "target": "EOM-R-200007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 113",
+          "method": "adapted",
+          "native_id": "PriorityPowerOr.contents.require.L113",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L113"
+        },
+        "target": "EOM-R-200008@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 16",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L16",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L16"
+        },
+        "target": "EOM-R-200009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 17",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L17",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L17"
+        },
+        "target": "EOM-R-200010@1"
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: Upper capacity endpoint alone cannot establish a minimum deliverable capacity for an uncertain battery. Discharge profile and cutoff are also required.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 18",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L18",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L18"
+        }
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 51",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L51",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L51"
+        },
+        "target": "EOM-R-200011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 52",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L52",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L52"
+        },
+        "target": "EOM-R-200012@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 53",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L53",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L53"
+        },
+        "target": "EOM-R-200013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 41",
+          "method": "adapted",
+          "native_id": "VoltageRegulator.contents.require.L41",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "e6407caa9dbc6818183ac9e045593769e51218710ee4666ff8044ba9f9bc7268",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/VoltageRegulator.py#L41"
+        },
+        "target": "EOM-R-200014@1"
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: Upstream changes the stress key by class and collapses signed voltage to a magnitude. Rating role and polarity need qualified mappings.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 118",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.V/Vmax",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L118"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: Pulse rating has no verified duration or repetition matching in this row.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 119",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.V/Vpmax",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L119"
+        }
+      },
+      {
+        "decision": "accepted",
+        "reason": "Imported source comparison over compatible, explicitly qualified operands.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 120",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.P/Pmax",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
+        },
+        "target": "EOM-R-200015@1"
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: The current basis varies between operating point and transient RMS; the generic rating does not establish that basis.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 121",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.I/Imax",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L121"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: Taking an absolute value is unsafe for asymmetric positive and negative gate limits; component semantics require separate review.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 122",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.Vgs/Vgsmax",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L122"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: Device pin bias and voltage rating conditions are outside this adapter.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 123",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.Vcb/Vcbmax",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L123"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: Device pin bias and voltage rating conditions are outside this adapter.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 124",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.Veb/Vebmax",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L124"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: 80% is a configurable tool warning default; no selected engineering policy establishes it.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 14",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.default-warning",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L14"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: The generic linear curve and fallback rated temperatures do not establish vendor-specific derating.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 219",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.linear-power-derating",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L219"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: A class-level ambient/junction treatment cannot replace an exact part temperature rating and kind.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 193",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.thermal-cutoff",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L193"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: The local rise needs qualified meaning and lineage; no such profile is imported.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 196",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.thermal-rise-cutoff",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L196"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Quarantine from executable pilot: Polarity-specific candidate is referred to the component worker; tag membership and reverse tolerance need review.",
+        "source": {
+          "license": "MIT",
+          "locator": "line 237",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.capacitor-polarity",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L237"
+        }
+      }
+    ]
+  },
+  "library": "component",
+  "pack": "EOM-P-200001@1",
+  "policies": [],
+  "purpose": "catalog",
+  "rules": [
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200001@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "rail_forward_source_voltage"
+        },
+        "limit": {
+          "concept": "EOM-Q-200002@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "rail_sink_operating_voltage_envelope"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000001:boundary"
+        ],
+        "gold": [
+          "power:000001:gold"
+        ],
+        "missing": [
+          "power:000001:missing"
+        ],
+        "poison": [
+          "power:000001:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200001@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "One declared source and all incident sinks share a reference. Use the reviewed intersection of every sink operating envelope.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "VoltageLink"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 66",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L66",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L66"
+        }
+      ],
+      "title": "Forward rail voltage fits the sink intersection"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200003@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "rail_forward_aggregate_load_current"
+        },
+        "limit": {
+          "concept": "EOM-Q-200004@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "source_fact",
+          "scope": "net",
+          "subject_role": "rail_forward_source_current_envelope"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000002:boundary"
+        ],
+        "gold": [
+          "power:000002:gold"
+        ],
+        "missing": [
+          "power:000002:missing"
+        ],
+        "poison": [
+          "power:000002:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200002@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Compare the sum across all simultaneous sink draws with the source envelope for the same thermal and operating conditions.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "VoltageLink"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 69",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L69",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L69"
+        }
+      ],
+      "title": "Forward rail current fits the source envelope"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200005@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "reverse_link": "one_declared_reverse_source_and_qualified_absorber"
+          },
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "rail_reverse_source_voltage"
+        },
+        "limit": {
+          "concept": "EOM-Q-200006@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "reverse_link": "one_declared_reverse_source_and_qualified_absorber"
+          },
+          "origin": "source_fact",
+          "scope": "net",
+          "subject_role": "rail_reverse_sink_voltage_envelope"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000003:boundary"
+        ],
+        "gold": [
+          "power:000003:gold"
+        ],
+        "missing": [
+          "power:000003:missing"
+        ],
+        "poison": [
+          "power:000003:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200003@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "A declared reverse source drives the upstream forward-source port in its absorbing role. Use that port's reverse voltage tolerance.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "VoltageLink"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 84",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L84",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L84"
+        }
+      ],
+      "title": "Backfeed voltage fits the upstream absorption envelope"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200005@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "reverse_link": "one_declared_reverse_source_and_qualified_absorber"
+          },
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "rail_reverse_source_voltage"
+        },
+        "limit": {
+          "concept": "EOM-Q-200002@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "reverse_link": "one_declared_reverse_source_and_qualified_absorber"
+          },
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "rail_sink_operating_voltage_envelope"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000004:boundary"
+        ],
+        "gold": [
+          "power:000004:gold"
+        ],
+        "missing": [
+          "power:000004:missing"
+        ],
+        "poison": [
+          "power:000004:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200004@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Backfeed energizes the same rail. Every incident sink operating limit must be used in the intersection, including the reverse-driving sink where modeled.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "VoltageLink"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 88",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L88",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L88"
+        }
+      ],
+      "title": "Backfeed voltage fits the downstream operating envelope"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200001@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "reverse_link": "one_declared_reverse_source_and_qualified_absorber"
+          },
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "rail_forward_source_voltage"
+        },
+        "limit": {
+          "concept": "EOM-Q-200006@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "reverse_link": "one_declared_reverse_source_and_qualified_absorber"
+          },
+          "origin": "source_fact",
+          "scope": "net",
+          "subject_role": "rail_reverse_sink_voltage_envelope"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000005:boundary"
+        ],
+        "gold": [
+          "power:000005:gold"
+        ],
+        "missing": [
+          "power:000005:missing"
+        ],
+        "poison": [
+          "power:000005:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200005@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "For the reverse-capable link, check its forward source voltage against the upstream port's reverse absorption window too.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "VoltageLink"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 92",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L92",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L92"
+        }
+      ],
+      "title": "Forward rail voltage fits the upstream reverse-mode envelope"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200007@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "reverse_link": "one_declared_reverse_source_and_qualified_absorber"
+          },
+          "origin": "reviewed_derived",
+          "scope": "net",
+          "subject_role": "rail_reverse_sink_current_draw"
+        },
+        "limit": {
+          "concept": "EOM-Q-200008@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "reverse_link": "one_declared_reverse_source_and_qualified_absorber"
+          },
+          "origin": "source_fact",
+          "scope": "net",
+          "subject_role": "rail_reverse_source_current_envelope"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000006:boundary"
+        ],
+        "gold": [
+          "power:000006:gold"
+        ],
+        "missing": [
+          "power:000006:missing"
+        ],
+        "poison": [
+          "power:000006:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200006@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "The original source now draws current. The sole declared reverse-driving sink supplies it. Do not substitute forward current or merge multiple source ratings.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "VoltageLink"
+        ],
+        "scope": "net"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 99",
+          "method": "adapted",
+          "native_id": "VoltageLink.contents.require.L99",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py#L99"
+        }
+      ],
+      "title": "Backfeed current draw fits the reverse source envelope"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200009@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "projection_basis": "reviewed_point_endpoints_of_matching_scenario"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "diode_path_voltage_ceiling_after_drop"
+        },
+        "limit": {
+          "concept": "EOM-Q-200010@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "projection_basis": "reviewed_point_endpoints_of_matching_scenario"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "preferred_direct_path_voltage_floor"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000007:boundary"
+        ],
+        "gold": [
+          "power:000007:gold"
+        ],
+        "missing": [
+          "power:000007:missing"
+        ],
+        "poison": [
+          "power:000007:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "at_most",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200007@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Use upper diode-input voltage minus minimum qualified forward drop, compared with minimum direct-input voltage. Both sources and the source topology are declared.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "SingleDiodePowerMerge"
+        ],
+        "scope": "component"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 32",
+          "method": "adapted",
+          "native_id": "SingleDiodePowerMerge.__init__.require.L32",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L32"
+        }
+      ],
+      "title": "Diode-side effective ceiling fits below direct-path floor"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200011@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "projection_basis": "reviewed_point_endpoints_of_matching_scenario"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "priority_high_path_voltage_floor"
+        },
+        "limit": {
+          "concept": "EOM-Q-200012@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "projection_basis": "reviewed_point_endpoints_of_matching_scenario"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "priority_low_path_voltage_ceiling"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000008:boundary"
+        ],
+        "gold": [
+          "power:000008:gold"
+        ],
+        "missing": [
+          "power:000008:missing"
+        ],
+        "poison": [
+          "power:000008:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "strict",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "at_least",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200008@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "The specific EDG diode-and-FET priority topology requires non-touching high and low input voltage envelopes. This check only proves their ordering.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "PriorityPowerOr"
+        ],
+        "scope": "component"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 113",
+          "method": "adapted",
+          "native_id": "PriorityPowerOr.contents.require.L113",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py#L113"
+        }
+      ],
+      "title": "High-priority rail floor exceeds low-priority rail ceiling"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200013@1",
+          "conditions": {
+            "battery_basis": "matching_pack_state_temperature_and_reference",
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "battery_output_voltage"
+        },
+        "limit": {
+          "concept": "EOM-Q-200014@1",
+          "conditions": {
+            "battery_basis": "matching_pack_state_temperature_and_reference",
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "battery_ground_adjusted_voltage_requirement"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000009:boundary"
+        ],
+        "gold": [
+          "power:000009:gold"
+        ],
+        "missing": [
+          "power:000009:missing"
+        ],
+        "poison": [
+          "power:000009:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200009@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Compare the output with the design's requested battery window translated to the same ground reference. Use reviewed lineage for the ground adjustment.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "Battery"
+        ],
+        "scope": "component"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 16",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L16",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L16"
+        }
+      ],
+      "title": "Battery output fits the requested ground-adjusted window"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200015@1",
+          "conditions": {
+            "battery_basis": "matching_pack_state_temperature_and_reference",
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "battery_requested_discharge_current"
+        },
+        "limit": {
+          "concept": "EOM-Q-200016@1",
+          "conditions": {
+            "battery_basis": "matching_pack_state_temperature_and_reference",
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "source_fact",
+          "scope": "component",
+          "subject_role": "battery_discharge_current_envelope"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000010:boundary"
+        ],
+        "gold": [
+          "power:000010:gold"
+        ],
+        "missing": [
+          "power:000010:missing"
+        ],
+        "poison": [
+          "power:000010:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200010@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Use the selected pack's discharge envelope for the same state of charge and temperature. The requested discharge range has the role of demand.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "Battery"
+        ],
+        "scope": "component"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 17",
+          "method": "adapted",
+          "native_id": "Battery.__init__.require.L17",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0dd94160518e64b36b55e815c4d79bd74b1bcbf1979c6cdbfebea076aa825a6e",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Battery.py#L17"
+        }
+      ],
+      "title": "Battery discharge envelope contains the requested current"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200017@1",
+          "conditions": {
+            "fuse_basis": "matching_variant_temperature_and_duration",
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "source_fact",
+          "scope": "component",
+          "subject_role": "fuse_trip_current_rating"
+        },
+        "limit": {
+          "concept": "EOM-Q-200018@1",
+          "conditions": {
+            "fuse_basis": "matching_variant_temperature_and_duration",
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "fuse_trip_current_selection_window"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000011:boundary"
+        ],
+        "gold": [
+          "power:000011:gold"
+        ],
+        "missing": [
+          "power:000011:missing"
+        ],
+        "poison": [
+          "power:000011:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200011@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Check the part's trip-current rating range against an independently specified selection window at matched conditions. Trip time and interrupt capacity are separate.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "Fuse"
+        ],
+        "scope": "component"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 51",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L51",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L51"
+        }
+      ],
+      "title": "Fuse trip rating fits the design selection window"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200019@1",
+          "conditions": {
+            "fuse_basis": "matching_variant_temperature_and_duration",
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "source_fact",
+          "scope": "component",
+          "subject_role": "fuse_hold_current_rating"
+        },
+        "limit": {
+          "concept": "EOM-Q-200020@1",
+          "conditions": {
+            "fuse_basis": "matching_variant_temperature_and_duration",
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "fuse_hold_current_selection_window"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000012:boundary"
+        ],
+        "gold": [
+          "power:000012:gold"
+        ],
+        "missing": [
+          "power:000012:missing"
+        ],
+        "poison": [
+          "power:000012:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200012@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Check the part's guaranteed no-trip rating range against its selection window at matched temperature and duration. The trip rating may not fill this slot.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "Fuse"
+        ],
+        "scope": "component"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 52",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L52",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L52"
+        }
+      ],
+      "title": "Fuse hold rating fits the design selection window"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200021@1",
+          "conditions": {
+            "fuse_basis": "matching_variant_temperature_and_duration",
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "fuse_applied_open_circuit_voltage"
+        },
+        "limit": {
+          "concept": "EOM-Q-200022@1",
+          "conditions": {
+            "fuse_basis": "matching_variant_temperature_and_duration",
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "source_fact",
+          "scope": "component",
+          "subject_role": "fuse_maximum_operating_voltage_envelope"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000013:boundary"
+        ],
+        "gold": [
+          "power:000013:gold"
+        ],
+        "missing": [
+          "power:000013:missing"
+        ],
+        "poison": [
+          "power:000013:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200013@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Use the protected circuit voltage the exact fuse can see after opening and the compatible DC rating. This check does not establish breaking capacity.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "Fuse"
+        ],
+        "scope": "component"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 53",
+          "method": "adapted",
+          "native_id": "Fuse.contents.require.L53",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "4df0fc60563cfa8164e1a3f0ee54eaf593a4406d440309aba49df9ad79f1472d",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/Fuse.py#L53"
+        }
+      ],
+      "title": "Fuse sees voltage within its operating rating"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200023@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "regulator_output_voltage"
+        },
+        "limit": {
+          "concept": "EOM-Q-200024@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "regulator_requested_output_voltage_window"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000014:boundary"
+        ],
+        "gold": [
+          "power:000014:gold"
+        ],
+        "missing": [
+          "power:000014:missing"
+        ],
+        "poison": [
+          "power:000014:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200014@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Check the enclosure at the output for the same input, load and temperature scenario against the design's output requirement.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "VoltageRegulator"
+        ],
+        "scope": "component"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 41",
+          "method": "adapted",
+          "native_id": "VoltageRegulator.contents.require.L41",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "e6407caa9dbc6818183ac9e045593769e51218710ee4666ff8044ba9f9bc7268",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/abstract_parts/VoltageRegulator.py#L41"
+        }
+      ],
+      "title": "Regulator output fits its requested voltage window"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-200025@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "rating_basis": "positive_and_applicable_at_local_thermal_and_mounting_conditions",
+            "stress_basis": "nonnegative_dc_dissipation_magnitude"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "component_dc_dissipated_power_magnitude"
+        },
+        "limit": {
+          "concept": "EOM-Q-200026@1",
+          "conditions": {
+            "power_basis": "qualified_steady_state_dc",
+            "rating_basis": "positive_and_applicable_at_local_thermal_and_mounting_conditions",
+            "stress_basis": "nonnegative_dc_dissipation_magnitude"
+          },
+          "origin": "source_fact",
+          "scope": "component",
+          "subject_role": "component_dc_dissipation_rating_at_local_conditions"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "power:000015:boundary"
+        ],
+        "gold": [
+          "power:000015:gold"
+        ],
+        "missing": [
+          "power:000015:missing"
+        ],
+        "poison": [
+          "power:000015:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "at_most",
+        "overlap": "conservative_fail"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-200015@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "For positive applicable ratings, |P|/Pmax > 1 is exactly |P| > Pmax. Require the manufacturer-qualified rating at the actual local thermal and mounting conditions. Applies only when both quantities are available for the same operating point.",
+      "review": {
+        "reason": "Awaiting independent adapter and applicability review and EV2 integration.",
+        "state": "candidate"
+      },
+      "selector": {
+        "classes": [
+          "fitcalc_dc_power_stress_subject"
+        ],
+        "scope": "component"
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "line 120",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.P/Pmax",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L120"
+        },
+        {
+          "license": "MIT",
+          "locator": "lines 225–230",
+          "method": "adapted",
+          "native_id": "Rules.CheckAt.hard-overstress-predicate",
+          "revision": "1a4067de2536a12ed19ab4ef78a4c1991364ca28",
+          "sha256": "2ee617c1df98141299b0f0735602fccfcc512654a23f14f9458276a721d79a78",
+          "uri": "https://github.com/rveen/fitcalc/blob/1a4067de2536a12ed19ab4ef78a4c1991364ca28/derating/derating.go#L225"
+        }
+      ],
+      "title": "DC dissipated power magnitude fits rating at local conditions"
+    }
+  ],
+  "schema_version": "ev2.catalog@1"
+}

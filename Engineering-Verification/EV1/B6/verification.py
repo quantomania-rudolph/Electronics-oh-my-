@@ -152,8 +152,8 @@ def plan(design, *, artifacts=None, custom=None):
 
 
 def run(design, *, artifacts=None, custom=None, submissions=None,
-        workflow=_OMITTED, expected_lock=_OMITTED):
-    """Execute a cold B1–B5 pipeline and attach external and operational evidence."""
+        workflow=_OMITTED, expected_lock=_OMITTED, cache=None):
+    """Execute B1–B5 and attach external and operational evidence."""
     data, graph, adapters, manifest = _prepare(design, {} if artifacts is None else artifacts,
                                                {} if custom is None else custom)
     if expected_lock is not _OMITTED:
@@ -186,7 +186,7 @@ def run(design, *, artifacts=None, custom=None, submissions=None,
         output["blockers"] = ["SOURCE_EVIDENCE_UNVERIFIED"]
     else:
         report, trace = checks.run_with_trace(graph, data["scenario"], adapters, data["check_pack"],
-                                               uncertainty=data.get("uncertainty", "interval"))
+                                               uncertainty=data.get("uncertainty", "interval"), cache=cache)
         blocked = list(report.semantic["blockers"])
         if trace["incomplete"]:
             blocked.append("PROPAGATION_INCOMPLETE")

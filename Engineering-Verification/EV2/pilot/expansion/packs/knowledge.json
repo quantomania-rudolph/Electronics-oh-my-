@@ -1,0 +1,965 @@
+{
+  "concepts": [
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "Illustrative two explicit forward-drawing endpoints in one scenario; reviewed net membership, no missing or double counted load."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "forward load a current",
+      "pin": "EOM-Q-510011@1",
+      "semantic_role": "forward_load_a_current",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 68, Simultaneous positive rail-load sum",
+          "method": "adapted",
+          "native_id": "current_sum:a",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "Illustrative two explicit forward-drawing endpoints in one scenario; reviewed net membership, no missing or double counted load."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "forward load b current",
+      "pin": "EOM-Q-510012@1",
+      "semantic_role": "forward_load_b_current",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 68, Simultaneous positive rail-load sum",
+          "method": "adapted",
+          "native_id": "current_sum:b",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "Illustrative two explicit forward-drawing endpoints in one scenario; reviewed net membership, no missing or double counted load."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "simultaneous rail draw",
+      "pin": "EOM-Q-510013@1",
+      "semantic_role": "simultaneous_rail_draw",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 68, Simultaneous positive rail-load sum",
+          "method": "adapted",
+          "native_id": "current_sum:total",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "Illustrative two reviewed sink windows on one reference, scenario and declared supply net. Disjoint windows have no viable solution."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "load a operating window",
+      "pin": "EOM-Q-510021@1",
+      "semantic_role": "load_a_operating_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 65, Two receiving module voltage envelopes intersection",
+          "method": "adapted",
+          "native_id": "intersection:a",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "Illustrative two reviewed sink windows on one reference, scenario and declared supply net. Disjoint windows have no viable solution."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "load b operating window",
+      "pin": "EOM-Q-510022@1",
+      "semantic_role": "load_b_operating_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 65, Two receiving module voltage envelopes intersection",
+          "method": "adapted",
+          "native_id": "intersection:b",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "Illustrative two reviewed sink windows on one reference, scenario and declared supply net. Disjoint windows have no viable solution."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "common load operating window",
+      "pin": "EOM-Q-510023@1",
+      "semantic_role": "common_load_operating_window",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 65, Two receiving module voltage envelopes intersection",
+          "method": "adapted",
+          "native_id": "intersection:out",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "Reviewed explicit conducting diode path, input hull and applicable forward-drop enclosure. Excludes reverse isolation qualification."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "diode path input voltage",
+      "pin": "EOM-Q-510031@1",
+      "semantic_role": "diode_path_input_voltage",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 60, Declared diode path voltage drop",
+          "method": "adapted",
+          "native_id": "difference:a",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "Reviewed explicit conducting diode path, input hull and applicable forward-drop enclosure. Excludes reverse isolation qualification."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "selected diode forward drop",
+      "pin": "EOM-Q-510032@1",
+      "semantic_role": "selected_diode_forward_drop",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 60, Declared diode path voltage drop",
+          "method": "adapted",
+          "native_id": "difference:b",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "Reviewed explicit conducting diode path, input hull and applicable forward-drop enclosure. Excludes reverse isolation qualification."
+        },
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "diode path output voltage",
+      "pin": "EOM-Q-510033@1",
+      "semantic_role": "diode_path_output_voltage",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 60, Declared diode path voltage drop",
+          "method": "adapted",
+          "native_id": "difference:out",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "One declared active direct path should carry the full reviewed load. No equal sharing or topology inference."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "reviewed total direct path load",
+      "pin": "EOM-Q-510041@1",
+      "semantic_role": "reviewed_total_direct_path_load",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 36, Selected priority path full load carry-through",
+          "method": "adapted",
+          "native_id": "identity:i",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "One declared active direct path should carry the full reviewed load. No equal sharing or topology inference."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "selected path current",
+      "pin": "EOM-Q-510042@1",
+      "semantic_role": "selected_path_current",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 36, Selected priority path full load carry-through",
+          "method": "adapted",
+          "native_id": "identity:o",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        }
+      ],
+      "unit": "A"
+    }
+  ],
+  "import": {
+    "adapter": "EOM-A-510001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 68, Simultaneous positive rail-load sum",
+          "method": "adapted",
+          "native_id": "current_sum:a",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        },
+        "target": "EOM-Q-510011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 68, Simultaneous positive rail-load sum",
+          "method": "adapted",
+          "native_id": "current_sum:b",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        },
+        "target": "EOM-Q-510012@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 68, Simultaneous positive rail-load sum",
+          "method": "adapted",
+          "native_id": "current_sum:total",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        },
+        "target": "EOM-Q-510013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 65, Two receiving module voltage envelopes intersection",
+          "method": "adapted",
+          "native_id": "intersection:a",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        },
+        "target": "EOM-Q-510021@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 65, Two receiving module voltage envelopes intersection",
+          "method": "adapted",
+          "native_id": "intersection:b",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        },
+        "target": "EOM-Q-510022@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 65, Two receiving module voltage envelopes intersection",
+          "method": "adapted",
+          "native_id": "intersection:out",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        },
+        "target": "EOM-Q-510023@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 60, Declared diode path voltage drop",
+          "method": "adapted",
+          "native_id": "difference:a",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        },
+        "target": "EOM-Q-510031@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 60, Declared diode path voltage drop",
+          "method": "adapted",
+          "native_id": "difference:b",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        },
+        "target": "EOM-Q-510032@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 60, Declared diode path voltage drop",
+          "method": "adapted",
+          "native_id": "difference:out",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        },
+        "target": "EOM-Q-510033@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 36, Selected priority path full load carry-through",
+          "method": "adapted",
+          "native_id": "identity:i",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        },
+        "target": "EOM-Q-510041@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 36, Selected priority path full load carry-through",
+          "method": "adapted",
+          "native_id": "identity:o",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        },
+        "target": "EOM-Q-510042@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "MIT",
+          "locator": "Python function JacobianBody, lines 631–661",
+          "method": "adapted",
+          "native_id": "JacobianBody",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        },
+        "target": "EOM-T-510001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "MIT",
+          "locator": "Python function EndEffectorForces, lines 1092–1140",
+          "method": "adapted",
+          "native_id": "EndEffectorForces",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        },
+        "target": "EOM-T-510002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "MIT",
+          "locator": "Python function GravityForces, lines 1043–1090",
+          "method": "adapted",
+          "native_id": "GravityForces",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        },
+        "target": "EOM-T-510003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "MIT",
+          "locator": "Python function MassMatrix, lines 936–992",
+          "method": "adapted",
+          "native_id": "MassMatrix",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        },
+        "target": "EOM-T-510004@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "MIT",
+          "locator": "Python function VelQuadraticForces, lines 994–1041",
+          "method": "adapted",
+          "native_id": "VelQuadraticForces",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        },
+        "target": "EOM-T-510005@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "MIT",
+          "locator": "Python function InverseDynamics, lines 854–934",
+          "method": "adapted",
+          "native_id": "InverseDynamics",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        },
+        "target": "EOM-T-510006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "Technical Specifications, Speed at no load/max load",
+          "method": "manual",
+          "native_id": "reference-7",
+          "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        },
+        "target": "EOM-T-510007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "Technical Specifications, Actuator Weight table",
+          "method": "manual",
+          "native_id": "reference-8",
+          "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        },
+        "target": "EOM-T-510008@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "How to Order, Ordering Key and mounting footnotes",
+          "method": "manual",
+          "native_id": "reference-9",
+          "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        },
+        "target": "EOM-T-510009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "Specifications, Stall Torque and No Load Speed",
+          "method": "manual",
+          "native_id": "reference-10",
+          "revision": "Undated e-Manual specification, captured 2027-01-01",
+          "sha256": "38038f5b32cbbb7e3c26570658855986be33589b06eb6d15e6259db338caafd3",
+          "uri": "https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/"
+        },
+        "target": "EOM-T-510010@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "SPECIFICATION, Output current (typical)",
+          "method": "manual",
+          "native_id": "reference-11",
+          "revision": "NPB-120-SPEC 2026-07-06",
+          "sha256": "384963e5972a3cded15f1e7dc7390c1ceaeae1b582f8afb19dbe07ab1a588342",
+          "uri": "https://www.meanwell.com/Upload/PDF/NPB-120/NPB-120-SPEC.PDF"
+        },
+        "target": "EOM-T-510011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "SPECIFICATION, Inrush current (typical)",
+          "method": "manual",
+          "native_id": "reference-12",
+          "revision": "DDR-60-SPEC 2026-03-31",
+          "sha256": "43a4971b4985df29cc2a55a310a604b2b6edb9c91d762ff7f0d76be66b1d617c",
+          "uri": "https://www.meanwell.com/Upload/PDF/DDR-60/DDR-60-SPEC.PDF"
+        },
+        "target": "EOM-T-510012@1"
+      },
+      {
+        "decision": "rejected",
+        "reason": "Separate documented endpoints; do not interpolate without the applicable curve and operating conditions.",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "Technical Specifications, Speed at no load/max load",
+          "method": "manual",
+          "native_id": "reference-7:executable",
+          "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Mass depends on exact ordered stroke and configuration. The table does not qualify mounting fastener strength.",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "Technical Specifications, Actuator Weight table",
+          "method": "manual",
+          "native_id": "reference-8:executable",
+          "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Interface dimensions and exact selected options require physical review; no generic fastener or joint limit.",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "How to Order, Ordering Key and mounting footnotes",
+          "method": "manual",
+          "native_id": "reference-9:executable",
+          "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Endpoint characteristics only. Loaded torque-speed, duty, control configuration and sustained heat require separate evidence.",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "Specifications, Stall Torque and No Load Speed",
+          "method": "manual",
+          "native_id": "reference-10:executable",
+          "revision": "Undated e-Manual specification, captured 2027-01-01",
+          "sha256": "38038f5b32cbbb7e3c26570658855986be33589b06eb6d15e6259db338caafd3",
+          "uri": "https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Typical current is not a guaranteed capability and does not authorize an installed pack or charge profile.",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "SPECIFICATION, Output current (typical)",
+          "method": "manual",
+          "native_id": "reference-11:executable",
+          "revision": "NPB-120-SPEC 2026-07-06",
+          "sha256": "384963e5972a3cded15f1e7dc7390c1ceaeae1b582f8afb19dbe07ab1a588342",
+          "uri": "https://www.meanwell.com/Upload/PDF/NPB-120/NPB-120-SPEC.PDF"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "Typical single-condition impulse is insufficient for firm source, fuse, or concurrent-start sizing.",
+        "source": {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "SPECIFICATION, Inrush current (typical)",
+          "method": "manual",
+          "native_id": "reference-12:executable",
+          "revision": "DDR-60-SPEC 2026-03-31",
+          "sha256": "43a4971b4985df29cc2a55a310a604b2b6edb9c91d762ff7f0d76be66b1d617c",
+          "uri": "https://www.meanwell.com/Upload/PDF/DDR-60/DDR-60-SPEC.PDF"
+        }
+      }
+    ]
+  },
+  "library": "vocabulary",
+  "pack": "EOM-P-510002@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1",
+  "terms": [
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510001@1",
+      "reason": "Frame-specific vector mapping; requires axes, pose and rate convention.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "Python function JacobianBody, lines 631–661",
+          "method": "adapted",
+          "native_id": "JacobianBody",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Body-frame Jacobian and joint velocities"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510002@1",
+      "reason": "Exact frame-consistent wrench and geometry. Multi-axis J-transpose relation is source-only.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "Python function EndEffectorForces, lines 1092–1140",
+          "method": "adapted",
+          "native_id": "EndEffectorForces",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Endpoint wrench mapped to joint loads"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510003@1",
+      "reason": "Requires exact masses, centers of mass, orientation and known configuration.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "Python function GravityForces, lines 1043–1090",
+          "method": "adapted",
+          "native_id": "GravityForces",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Off-the-shelf robot assembly gravity torques"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510004@1",
+      "reason": "Requires physical inertias and center-of-mass transforms; no scalar independent-limit substitute.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "Python function MassMatrix, lines 936–992",
+          "method": "adapted",
+          "native_id": "MassMatrix",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Inertia coupling of an assembled robot"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510005@1",
+      "reason": "Requires full model, velocities and inertias; excludes identification and safety margins.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "Python function VelQuadraticForces, lines 994–1041",
+          "method": "adapted",
+          "native_id": "VelQuadraticForces",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Velocity-dependent joint loads"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510006@1",
+      "reason": "Rigid-body model with accelerations, gravity and known loads. Gear efficiency and actuator limits are separate.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "Python function InverseDynamics, lines 854–934",
+          "method": "adapted",
+          "native_id": "InverseDynamics",
+          "revision": "cbd41fdf0bf75dbd5e986d832ae14226964ff0ac",
+          "sha256": "0147b8635e55a77cb9d8bfa02396d20e5c9f63989a6a75b3ba9bec1002b964c7",
+          "uri": "https://github.com/NxRLab/ModernRobotics/blob/cbd41fdf0bf75dbd5e986d832ae14226964ff0ac/packages/Python/modern_robotics/core.py"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Combined joint torque demand"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510007@1",
+      "reason": "Separate documented endpoints; do not interpolate without the applicable curve and operating conditions.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "Technical Specifications, Speed at no load/max load",
+          "method": "manual",
+          "native_id": "reference-7",
+          "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Linear actuator loaded and unloaded speed"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510008@1",
+      "reason": "Mass depends on exact ordered stroke and configuration. The table does not qualify mounting fastener strength.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "Technical Specifications, Actuator Weight table",
+          "method": "manual",
+          "native_id": "reference-8",
+          "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Actuator mass by stroke and force variant"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510009@1",
+      "reason": "Interface dimensions and exact selected options require physical review; no generic fastener or joint limit.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "How to Order, Ordering Key and mounting footnotes",
+          "method": "manual",
+          "native_id": "reference-9",
+          "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Linear actuator mounting and stroke ordering options"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510010@1",
+      "reason": "Endpoint characteristics only. Loaded torque-speed, duty, control configuration and sustained heat require separate evidence.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "Specifications, Stall Torque and No Load Speed",
+          "method": "manual",
+          "native_id": "reference-10",
+          "revision": "Undated e-Manual specification, captured 2027-01-01",
+          "sha256": "38038f5b32cbbb7e3c26570658855986be33589b06eb6d15e6259db338caafd3",
+          "uri": "https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Smart servo stall torque and unloaded speed"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510011@1",
+      "reason": "Typical current is not a guaranteed capability and does not authorize an installed pack or charge profile.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "SPECIFICATION, Output current (typical)",
+          "method": "manual",
+          "native_id": "reference-11",
+          "revision": "NPB-120-SPEC 2026-07-06",
+          "sha256": "384963e5972a3cded15f1e7dc7390c1ceaeae1b582f8afb19dbe07ab1a588342",
+          "uri": "https://www.meanwell.com/Upload/PDF/NPB-120/NPB-120-SPEC.PDF"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "NPB-120 charger typical output current"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-510012@1",
+      "reason": "Typical single-condition impulse is insufficient for firm source, fuse, or concurrent-start sizing.",
+      "reviewer": "Builder scope disposition; no execution admission",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original withheld.",
+          "locator": "SPECIFICATION, Inrush current (typical)",
+          "method": "manual",
+          "native_id": "reference-12",
+          "revision": "DDR-60-SPEC 2026-03-31",
+          "sha256": "43a4971b4985df29cc2a55a310a604b2b6edb9c91d762ff7f0d76be66b1d617c",
+          "uri": "https://www.meanwell.com/Upload/PDF/DDR-60/DDR-60-SPEC.PDF"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Module typical converter input inrush"
+    }
+  ]
+}

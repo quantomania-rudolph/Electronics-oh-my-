@@ -1,4 +1,7 @@
 # EV2 — Dot / Codex launch packet
+
+**January 1 revision.** [Agent-guided Phase 1](AGENT-GUIDED-V1.md) governs current implementation, role sequencing and acceptance. This packet records the earlier automatic-binding scope. Its Phase 1 gate remains HOLD.
+
 Read [PLAN.md](PLAN.md) in full before launching. Follow all its links and inspect actual EV1 main code/test contracts. This packet implements the approved three-phase plan; if a conflict exists, stop for overseer clarification. Repo: quantomania-rudolph/Electronics-oh-my-. No roofing robot implementation, ngspice integration, Atopile topology engine, EV3 extraction system, or hardware qualification. Sol only (GPT-6.2 Sol low, per founder's standing instruction); never Astra or substitute model. If unavailable report blocker. Four Codex sessions maximum in total, reused across phases. Dot coordinates, main ChatGPT is overseer only, never worker, fixture author or execution operator.
 
 ## Launch sequence and common handoff

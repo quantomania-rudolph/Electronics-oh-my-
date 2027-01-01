@@ -1,0 +1,1387 @@
+{
+  "import": {
+    "adapter": "EOM-A-400001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, Table 2, VS recommended supply",
+          "method": "manual",
+          "native_id": "vs_operating_supply:EOM-R-400001@1",
+          "revision": "DocID031065 Rev 2, December 2017",
+          "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455",
+          "uri": "https://www.st.com/resource/en/datasheet/stspin820.pdf"
+        },
+        "target": "EOM-R-400001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, §8.3 Table 5, VPWR(SS)",
+          "method": "manual",
+          "native_id": "vpwr_steady_supply:EOM-R-400002@1",
+          "revision": "Rev 16, 19 February 2020",
+          "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e",
+          "uri": "https://www.nxp.com/docs/en/data-sheet/MC33926.pdf"
+        },
+        "target": "EOM-R-400002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VCC recommended supply",
+          "method": "manual",
+          "native_id": "can_bus_supply:EOM-R-400003@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        },
+        "target": "EOM-R-400003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VIO recommended supply",
+          "method": "manual",
+          "native_id": "can_io_supply:EOM-R-400004@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        },
+        "target": "EOM-R-400004@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p7, §7.5 I(OL), 12 kΩ column and table test conditions",
+          "method": "manual",
+          "native_id": "efuse_overload_limit:EOM-R-400005@1",
+          "revision": "SLVSDG2G; Rev G, December 2019",
+          "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de",
+          "uri": "https://www.ti.com/lit/ds/symlink/tps2660.pdf"
+        },
+        "target": "EOM-R-400005@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Specifications, OUTPUT reverse voltage (maximum), note 1",
+          "method": "manual",
+          "native_id": "module_reverse_voltage:EOM-R-400006@1",
+          "revision": "DR-RDN20-SPEC, 2022-02-28",
+          "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439",
+          "uri": "https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF"
+        },
+        "target": "EOM-R-400006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p35, §5.3.1, Protections:COV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cov_configured_threshold:EOM-R-400007@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        },
+        "target": "EOM-R-400007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p37, §5.3.2, Protections:CUV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cuv_configured_threshold:EOM-R-400008@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        },
+        "target": "EOM-R-400008@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p60, §7.5.1.2 REG01 charge voltage limit",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:EOM-R-400009@1",
+          "revision": "SLUSDV2C Rev C, June 2026",
+          "sha256": "163e45683f62f208545920e1470054b352b4a4b0cdc201e1f19fcb1007f1e222",
+          "uri": "https://www.ti.com/lit/ds/symlink/bq25798.pdf"
+        },
+        "target": "EOM-R-400009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, Temperature / Charge",
+          "method": "manual",
+          "native_id": "cell_charge_temperature:EOM-R-400010@1",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        },
+        "target": "EOM-R-400010@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, Table 5, brass AWG 18, 2–3 loaded circuits",
+          "method": "manual",
+          "native_id": "connector_continuous_per_circuit_draw:EOM-R-400011@1",
+          "revision": "PS-5556-002 H4, 2026-03-24",
+          "sha256": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
+          "uri": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/555/5556/PS-5556-002-001.pdf"
+        },
+        "target": "EOM-R-400011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Selection Guide, exact R-78E5.0-0.5 row",
+          "method": "manual",
+          "native_id": "recom_exact_input_voltage:EOM-R-400012@1",
+          "revision": "Rev 9/2025",
+          "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
+          "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf"
+        },
+        "target": "EOM-R-400012@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p39, §7 Other, maximum storage time at 25 °C and note 1",
+          "method": "manual",
+          "native_id": "pack_storage_duration:EOM-R-400013@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        "target": "EOM-R-400013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Charge, 12.8 V model charge voltage",
+          "method": "manual",
+          "native_id": "pack_charge_terminal_voltage:EOM-R-400014@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        "target": "EOM-R-400014@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Operating conditions, Charge temperature",
+          "method": "manual",
+          "native_id": "pack_charging_temperature:EOM-R-400015@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        "target": "EOM-R-400015@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p15, §7.3.2 current regulation, VREF linear relation boundary",
+          "method": "manual",
+          "native_id": "drv8256p_linear_trip_vref:EOM-R-400016@1",
+          "revision": "SLOSE50A; Rev A, June 2021",
+          "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f",
+          "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf"
+        },
+        "target": "EOM-R-400016@1"
+      },
+      {
+        "decision": "rejected",
+        "reason": "Different applicable revision; V3 condition must be confirmed independently.",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, Temperature / Charge",
+          "method": "manual",
+          "native_id": "P42A.1.7.charge_temperature",
+          "revision": "INR21700P42A 1.7, 80092",
+          "sha256": "dca433d5bba5c3b10d157fc3ab22ddaaa1b9d4162de70c7d76a347d925fe4db5",
+          "uri": "https://www.molicel.com/cn/wp-content/uploads/INR21700P42A_1.7_Product-Data-Sheet-of-INR-21700-P42A-80092.pdf"
+        }
+      }
+    ]
+  },
+  "library": "component",
+  "pack": "EOM-P-400001@1",
+  "policies": [],
+  "purpose": "catalog",
+  "rules": [
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800002@1",
+          "conditions": {
+            "basis": "steady state recommended operation",
+            "endpoint": "VS to local ground"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "vs_operating_supply.demand",
+          "variant": "EOM-V-400001@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400001:boundary"
+        ],
+        "gold": [
+          "manufacturer:400001:gold"
+        ],
+        "missing": [
+          "manufacturer:400001:missing"
+        ],
+        "poison": [
+          "manufacturer:400001:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800003@1",
+          "hi": "45",
+          "lo": "7"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400001@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Table 2, VS recommended supply",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400001@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, Table 2, VS recommended supply",
+          "method": "manual",
+          "native_id": "vs_operating_supply:EOM-R-400001@1",
+          "revision": "DocID031065 Rev 2, December 2017",
+          "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455",
+          "uri": "https://www.st.com/resource/en/datasheet/stspin820.pdf"
+        }
+      ],
+      "title": "STSPIN820 motor driver VS operating window"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800004@1",
+          "conditions": {
+            "ambient": "-40 to 125 degC",
+            "basis": "steady state only",
+            "endpoint": "VPWR relative to local GND"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "vpwr_steady_supply.demand",
+          "variant": "EOM-V-400002@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400002:boundary"
+        ],
+        "gold": [
+          "manufacturer:400002:gold"
+        ],
+        "missing": [
+          "manufacturer:400002:missing"
+        ],
+        "poison": [
+          "manufacturer:400002:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800005@1",
+          "hi": "28",
+          "lo": "5"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400002@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "§8.3 Table 5, VPWR(SS)",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400002@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p6, §8.3 Table 5, VPWR(SS)",
+          "method": "manual",
+          "native_id": "vpwr_steady_supply:EOM-R-400002@1",
+          "revision": "Rev 16, 19 February 2020",
+          "sha256": "b0e828e5dbbd9adadd486fae1fa91ce0c8a67ba96aa0e11ff32906d2d1514a4e",
+          "uri": "https://www.nxp.com/docs/en/data-sheet/MC33926.pdf"
+        }
+      ],
+      "title": "MC33926 motor driver steady-state VPWR"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800006@1",
+          "conditions": {
+            "basis": "recommended steady state for HGV",
+            "endpoint": "VCC to device GND"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "can_bus_supply.demand",
+          "variant": "EOM-V-400003@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400003:boundary"
+        ],
+        "gold": [
+          "manufacturer:400003:gold"
+        ],
+        "missing": [
+          "manufacturer:400003:missing"
+        ],
+        "poison": [
+          "manufacturer:400003:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800007@1",
+          "hi": "5.5",
+          "lo": "4.5"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400003@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "§6.4, VCC recommended supply",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400003@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VCC recommended supply",
+          "method": "manual",
+          "native_id": "can_bus_supply:EOM-R-400003@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        }
+      ],
+      "title": "TCAN1051HGV VCC supply window"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800008@1",
+          "conditions": {
+            "basis": "recommended steady state for HGV",
+            "endpoint": "VIO to device GND"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "can_io_supply.demand",
+          "variant": "EOM-V-400003@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400004:boundary"
+        ],
+        "gold": [
+          "manufacturer:400004:gold"
+        ],
+        "missing": [
+          "manufacturer:400004:missing"
+        ],
+        "poison": [
+          "manufacturer:400004:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800009@1",
+          "hi": "5.5",
+          "lo": "2.8"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400004@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "§6.4, VIO recommended supply",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400003@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, §6.4, VIO recommended supply",
+          "method": "manual",
+          "native_id": "can_io_supply:EOM-R-400004@1",
+          "revision": "SLLSES8E; Rev E, April 2021",
+          "sha256": "b67e07292d2120d01b2c0728e4c0f8bcf82919937ef915a2290ec98c1aee0f87",
+          "uri": "https://www.ti.com/lit/ds/symlink/tcan1051hgv.pdf"
+        }
+      ],
+      "title": "TCAN1051HGV VIO supply window"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800010@1",
+          "conditions": {
+            "rilim": "12 kΩ",
+            "test_drop": "VIN - VOUT = 1 V",
+            "test_mode": "verified §7.5 test conditions and matching TPS26600 program mode",
+            "test_vin": "24 V"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "efuse_overload_limit.demand",
+          "variant": "EOM-V-400005@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400005:boundary"
+        ],
+        "gold": [
+          "manufacturer:400005:gold"
+        ],
+        "missing": [
+          "manufacturer:400005:missing"
+        ],
+        "poison": [
+          "manufacturer:400005:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800011@1",
+          "hi": "1.05",
+          "lo": "0.95"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400005@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "§7.5 I(OL), 12 kΩ column and table test conditions",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400005@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p7, §7.5 I(OL), 12 kΩ column and table test conditions",
+          "method": "manual",
+          "native_id": "efuse_overload_limit:EOM-R-400005@1",
+          "revision": "SLVSDG2G; Rev G, December 2019",
+          "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de",
+          "uri": "https://www.ti.com/lit/ds/symlink/tps2660.pdf"
+        }
+      ],
+      "title": "TPS26600 eFuse current limit at the 12 kΩ test point"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800012@1",
+          "conditions": {
+            "architecture": "exact dual-input DR-RDN20 module",
+            "endpoint": "reviewed non-driving input path reverse stress",
+            "rating_basis": "exact page 1 reverse specification and applicable thermal/derating conditions"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "module_reverse_voltage.demand",
+          "variant": "EOM-V-400006@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400006:boundary"
+        ],
+        "gold": [
+          "manufacturer:400006:gold"
+        ],
+        "missing": [
+          "manufacturer:400006:missing"
+        ],
+        "poison": [
+          "manufacturer:400006:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800013@1",
+          "hi": "30",
+          "lo": "30"
+        },
+        "op": "at_most",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400006@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Specifications, OUTPUT reverse voltage (maximum), note 1",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400006@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Specifications, OUTPUT reverse voltage (maximum), note 1",
+          "method": "manual",
+          "native_id": "module_reverse_voltage:EOM-R-400006@1",
+          "revision": "DR-RDN20-SPEC, 2022-02-28",
+          "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439",
+          "uri": "https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF"
+        }
+      ],
+      "title": "DR-RDN20 actual redundancy module reverse-voltage ceiling"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800014@1",
+          "conditions": {
+            "cell_basis": "independently reviewed exact installed cell limit and protection context",
+            "configuration": "installed enabled COV register and threshold tolerance",
+            "scope_basis": "per cell, matching mode and polarity"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "bms_cov_configured_threshold.demand",
+          "variant": "EOM-V-400007@1"
+        },
+        "limit": {
+          "concept": "EOM-Q-800015@1",
+          "conditions": {
+            "cell_basis": "independently reviewed exact installed cell limit and protection context",
+            "configuration": "installed enabled COV register and threshold tolerance",
+            "scope_basis": "per cell, matching mode and polarity"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "bms_cov_configured_threshold.limit",
+          "variant": "EOM-V-400007@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400007:boundary"
+        ],
+        "gold": [
+          "manufacturer:400007:gold"
+        ],
+        "missing": [
+          "manufacturer:400007:missing"
+        ],
+        "poison": [
+          "manufacturer:400007:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400007@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "§5.3.1, Protections:COV:Threshold activation",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400007@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p35, §5.3.1, Protections:COV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cov_configured_threshold:EOM-R-400007@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        }
+      ],
+      "title": "BQ76952 BMS configured COV threshold vs selected cell allowance"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800016@1",
+          "conditions": {
+            "cell_basis": "independently reviewed exact installed cell limit and protection context",
+            "configuration": "installed enabled CUV register and threshold tolerance",
+            "scope_basis": "per cell, matching mode and polarity"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "bms_cuv_configured_threshold.demand",
+          "variant": "EOM-V-400007@1"
+        },
+        "limit": {
+          "concept": "EOM-Q-800017@1",
+          "conditions": {
+            "cell_basis": "independently reviewed exact installed cell limit and protection context",
+            "configuration": "installed enabled CUV register and threshold tolerance",
+            "scope_basis": "per cell, matching mode and polarity"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "bms_cuv_configured_threshold.limit",
+          "variant": "EOM-V-400007@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400008:boundary"
+        ],
+        "gold": [
+          "manufacturer:400008:gold"
+        ],
+        "missing": [
+          "manufacturer:400008:missing"
+        ],
+        "poison": [
+          "manufacturer:400008:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "binding": "limit"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400008@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "§5.3.2, Protections:CUV:Threshold activation",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400007@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p37, §5.3.2, Protections:CUV:Threshold activation",
+          "method": "manual",
+          "native_id": "bms_cuv_configured_threshold:EOM-R-400008@1",
+          "revision": "SLUUBY2B Rev B, May 2022",
+          "sha256": "89d061fa414c36e3082f6f2da091e0739661d51e4caa181c09ec5feb79e41bee",
+          "uri": "https://www.ti.com/lit/ug/sluuby2b/sluuby2b.pdf"
+        }
+      ],
+      "title": "BQ76952 BMS configured CUV threshold vs selected cell allowance"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800018@1",
+          "conditions": {
+            "basis": "reviewed worst-case per-cell charge target, not battery overvoltage protection",
+            "cell_profile": "independently confirmed exact P42A V3, CC-CV target",
+            "configuration": "actual VREG plus tolerance, cell count and balance"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "charger_per_cell_cv.demand",
+          "variant": "EOM-V-400009@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400009:boundary"
+        ],
+        "gold": [
+          "manufacturer:400009:gold"
+        ],
+        "missing": [
+          "manufacturer:400009:missing"
+        ],
+        "poison": [
+          "manufacturer:400009:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800019@1",
+          "hi": "4.2",
+          "lo": "4.2"
+        },
+        "op": "at_most",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400009@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "§7.5.1.2 REG01 charge voltage limit",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400009@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p60, §7.5.1.2 REG01 charge voltage limit",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:EOM-R-400009@1",
+          "revision": "SLUSDV2C Rev C, June 2026",
+          "sha256": "163e45683f62f208545920e1470054b352b4a4b0cdc201e1f19fcb1007f1e222",
+          "uri": "https://www.ti.com/lit/ds/symlink/bq25798.pdf"
+        },
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, charge cell voltage",
+          "method": "manual",
+          "native_id": "charger_per_cell_cv:support",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        }
+      ],
+      "title": "BQ25798 configured charge target vs P42A V3 per-cell profile"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800020@1",
+          "conditions": {
+            "measurement": "reviewed actual cell temperature during charge",
+            "profile": "confirmed V3 exact cell and charge profile"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "cell_charge_temperature.demand",
+          "variant": "EOM-V-400010@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400010:boundary"
+        ],
+        "gold": [
+          "manufacturer:400010:gold"
+        ],
+        "missing": [
+          "manufacturer:400010:missing"
+        ],
+        "poison": [
+          "manufacturer:400010:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800021@1",
+          "hi": "333.15",
+          "lo": "273.15"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400010@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Cell characteristics, Temperature / Charge",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400010@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Cell characteristics, Temperature / Charge",
+          "method": "manual",
+          "native_id": "cell_charge_temperature:EOM-R-400010@1",
+          "revision": "INR21700P42A-V3-80092",
+          "sha256": "2017a164290d01e18e02b7c2fb80cc6bb6eaa6b789a4b2b10ea8527c99154075",
+          "uri": "https://www.molicel.com/wp-content/uploads/INR21700P42A-V3-80092.pdf"
+        }
+      ],
+      "title": "P42A V3 lithium-ion cell charge temperature"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800022@1",
+          "conditions": {
+            "configuration": "Table 5 wire-to-board brass AWG18, 2–3 loaded circuits, approved exact mate",
+            "service": "steady per circuit, no hot mate or current sharing",
+            "thermal": "verified room ambient and 30 degC rise test basis, with independent evidence that no lower limit applies"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "connector_continuous_per_circuit_draw.demand",
+          "variant": "EOM-V-400011@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400011:boundary"
+        ],
+        "gold": [
+          "manufacturer:400011:gold"
+        ],
+        "missing": [
+          "manufacturer:400011:missing"
+        ],
+        "poison": [
+          "manufacturer:400011:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800023@1",
+          "hi": "9",
+          "lo": "9"
+        },
+        "op": "at_most",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400011@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Table 5, brass AWG 18, 2–3 loaded circuits",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400011@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p8, Table 5, brass AWG 18, 2–3 loaded circuits",
+          "method": "manual",
+          "native_id": "connector_continuous_per_circuit_draw:EOM-R-400011@1",
+          "revision": "PS-5556-002 H4, 2026-03-24",
+          "sha256": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
+          "uri": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/555/5556/PS-5556-002-001.pdf"
+        }
+      ],
+      "title": "Molex Mini-Fit Jr BMI connector current ceiling under table conditions"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800024@1",
+          "conditions": {
+            "basis": "exact selection row and applicable voltage/temperature conditions",
+            "endpoint": "input relative to device ground"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "recom_exact_input_voltage.demand",
+          "variant": "EOM-V-400012@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400012:boundary"
+        ],
+        "gold": [
+          "manufacturer:400012:gold"
+        ],
+        "missing": [
+          "manufacturer:400012:missing"
+        ],
+        "poison": [
+          "manufacturer:400012:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800025@1",
+          "hi": "28",
+          "lo": "7"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400012@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Selection Guide, exact R-78E5.0-0.5 row",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400012@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p1, Selection Guide, exact R-78E5.0-0.5 row",
+          "method": "manual",
+          "native_id": "recom_exact_input_voltage:EOM-R-400012@1",
+          "revision": "Rev 9/2025",
+          "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
+          "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf"
+        }
+      ],
+      "title": "R-78E5.0-0.5 exact 5 V regulator input window"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800026@1",
+          "conditions": {
+            "initial_state": "fully charged, note 1",
+            "interval_basis": "conservative 365-day projection of one year for exact pack",
+            "storage_temperature": "verified 25 degC storage"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "pack_storage_duration.demand",
+          "variant": "EOM-V-400013@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400013:boundary"
+        ],
+        "gold": [
+          "manufacturer:400013:gold"
+        ],
+        "missing": [
+          "manufacturer:400013:missing"
+        ],
+        "poison": [
+          "manufacturer:400013:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800027@1",
+          "hi": "31536000",
+          "lo": "31536000"
+        },
+        "op": "at_most",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400013@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "§7 Other, maximum storage time at 25 °C and note 1",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400013@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p39, §7 Other, maximum storage time at 25 °C and note 1",
+          "method": "manual",
+          "native_id": "pack_storage_duration:EOM-R-400013@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 exact 12.8 V 100 Ah LFP-Smart model column",
+          "method": "manual",
+          "native_id": "pack_storage_duration:support",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        }
+      ],
+      "title": "Victron LFP-Smart 12.8 V 100 Ah storage duration"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800028@1",
+          "conditions": {
+            "endpoint": "single exact pack terminals, verified BMS and charger configuration",
+            "mode": "actual regulated charge mode, excluding float or storage"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "pack_charge_terminal_voltage.demand",
+          "variant": "EOM-V-400013@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400014:boundary"
+        ],
+        "gold": [
+          "manufacturer:400014:gold"
+        ],
+        "missing": [
+          "manufacturer:400014:missing"
+        ],
+        "poison": [
+          "manufacturer:400014:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800029@1",
+          "hi": "14.4",
+          "lo": "14"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400014@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "§7 Charge, 12.8 V model charge voltage",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400013@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Charge, 12.8 V model charge voltage",
+          "method": "manual",
+          "native_id": "pack_charge_terminal_voltage:EOM-R-400014@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        }
+      ],
+      "title": "Victron LFP-Smart 12.8 V 100 Ah configured pack-terminal charge voltage"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800030@1",
+          "conditions": {
+            "measurement": "reviewed manufacturer-applicable pack operating temperature",
+            "mode": "verified active charging on exact pack"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "pack_charging_temperature.demand",
+          "variant": "EOM-V-400013@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400015:boundary"
+        ],
+        "gold": [
+          "manufacturer:400015:gold"
+        ],
+        "missing": [
+          "manufacturer:400015:missing"
+        ],
+        "poison": [
+          "manufacturer:400015:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800031@1",
+          "hi": "323.15",
+          "lo": "278.15"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400015@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "§7 Operating conditions, Charge temperature",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400013@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Operating conditions, Charge temperature",
+          "method": "manual",
+          "native_id": "pack_charging_temperature:EOM-R-400015@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        }
+      ],
+      "title": "Victron LFP-Smart 12.8 V 100 Ah charging temperature"
+    },
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-800032@1",
+          "conditions": {
+            "basis": "declared PWM current regulation using the linear relation, with separately verified VREF lower limit; not a winding current or thermal check",
+            "endpoint": "VREF at the exact DRV8256P relative to its local GND"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "drv8256p_linear_trip_vref.demand",
+          "variant": "EOM-V-400016@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "manufacturer:400016:boundary"
+        ],
+        "gold": [
+          "manufacturer:400016:gold"
+        ],
+        "missing": [
+          "manufacturer:400016:missing"
+        ],
+        "poison": [
+          "manufacturer:400016:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-800033@1",
+          "hi": "3.3",
+          "lo": "3.3"
+        },
+        "op": "at_most",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-400016@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "§7.3.2 current regulation, VREF linear relation boundary",
+      "review": {
+        "reason": "Source-pinned projection; independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-400016@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p15, §7.3.2 current regulation, VREF linear relation boundary",
+          "method": "manual",
+          "native_id": "drv8256p_linear_trip_vref:EOM-R-400016@1",
+          "revision": "SLOSE50A; Rev A, June 2021",
+          "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f",
+          "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf"
+        }
+      ],
+      "title": "DRV8256P VREF linear current-regulation domain"
+    }
+  ],
+  "schema_version": "ev2.catalog@1"
+}
