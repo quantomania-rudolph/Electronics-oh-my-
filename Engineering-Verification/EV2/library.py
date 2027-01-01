@@ -49,9 +49,12 @@ def taxonomy(path=TAXONOMY):
 
     for category in nodes:
         parents(category, set())
-    for categories in [*data["classification"].values(), *data["category_hints"].values()]:
+    for categories in [*data["classification"].values(), *data.get("artifact_classification", {}).values(),
+                       *data["category_hints"].values()]:
         if set(categories) - nodes.keys():
             raise ValueError("unknown taxonomy reference")
+    if set(data.get("entrypoints", ())) - nodes.keys():
+        raise ValueError("unknown taxonomy entrypoint")
     if data["category_hints"].keys() - nodes.keys():
         raise ValueError("unknown taxonomy hint owner")
     return data, closure
@@ -62,7 +65,7 @@ def _card(kind, record, category_ids):
     selector = record.get("selector", {})
     title = next((record[key] for key in ("title", "label", "variant", "token", "name") if key in record), pin)
     conditions = sorted({key for binding in record.get("bindings", {}).values() for key in binding.get("conditions", {})})
-    return {"pin": pin, "view": VIEWS[kind], "title": title,
+    return {"pin": pin, "view": ("reference" if kind == "terms" and record["state"] == "out_of_scope" else VIEWS[kind]), "title": title,
             "description": record.get("rationale", record.get("reason", title))[:150],
             "maturity": record.get("review", {}).get("state", record.get("state", "reference")),
             "scope": selector.get("scope"), "context": selector, "condition_keys": conditions,
@@ -82,7 +85,9 @@ def write_index(path, cards, data, closure, *, dataset, pin):
             db.executemany("INSERT INTO metadata VALUES (?,?)", [("dataset", dataset), ("snapshot", pin)])
             for key, node in sorted(data["categories"].items()):
                 children = sorted(item for item, entry in data["categories"].items() if key in entry["parents"])
+                priority = data.get("entrypoints", ())
                 body = {"id": key, **node, "children": children,
+                        "entrypoint_order": priority.index(key) if key in priority else None,
                         "related_categories": data["category_hints"].get(key, [])}
                 db.execute("INSERT INTO categories VALUES (?,?)", (key, _canonical(body)))
                 db.executemany("INSERT INTO category_alias VALUES (?,?)",
@@ -118,13 +123,16 @@ def build(path, catalog, taxonomy_path=TAXONOMY):
     rules = catalog.records["rules"]
     if any(pin in catalog.owners and pin not in rules for pin in data["classification"]):
         raise ValueError("taxonomy classifications must point to exact invariant pins")
-    if any("@" not in pin for pin in data["classification"]):
+    artifact_categories = data.get("artifact_classification", {})
+    if any(pin in rules for pin in artifact_categories):
+        raise ValueError("invariant pins use invariant classifications")
+    if any("@" not in pin for pin in data["classification"].keys() | artifact_categories.keys()):
         raise ValueError("taxonomy classifications require versioned rule pins")
 
     def rows():
         for kind, records in sorted(catalog.records.items()):
             for pin, record in sorted(records.items()):
-                categories = data["classification"].get(pin, ())
+                categories = data["classification"].get(pin, artifact_categories.get(pin, ()))
                 if not categories and kind in ("dependencies", "variants"):
                     fallback = VIEWS[kind]
                     categories = (fallback,) if fallback in closure else ()
@@ -210,6 +218,8 @@ class Library:
             rows = self.db.execute("SELECT c.body FROM category_alias a JOIN categories c ON c.id=a.id "
                                    "WHERE a.term=? ORDER BY c.id", (token_key(term),))
         categories = [json.loads(row[0]) for row in rows]
+        if term is None:
+            categories.sort(key=lambda node: (node["entrypoint_order"] is None, node["entrypoint_order"], node["id"]))
         for node in categories:
             counts = dict(self.db.execute("SELECT c.maturity,count(*) FROM membership m JOIN cards c ON c.pin=m.pin "
                                          "WHERE m.category=? GROUP BY c.maturity", (node["id"],)))

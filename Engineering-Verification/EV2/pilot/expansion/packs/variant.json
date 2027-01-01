@@ -1,0 +1,541 @@
+{
+  "import": {
+    "adapter": "EOM-A-500001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, continuous output current",
+          "method": "manual",
+          "native_id": "continuous_output_current:EOM-V-500001@1",
+          "revision": "DDR-30-SPEC, 2026-03-31",
+          "sha256": "7f88cbe504a9688ead8c239941de58c8f1fde0b930c922461748804b9f615d72",
+          "uri": "https://www.meanwell.com/Upload/PDF/DDR-30/DDR-30-SPEC.PDF"
+        },
+        "target": "EOM-V-500001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500011@1",
+          "revision": "HDR-60-SPEC 2026-10-09",
+          "sha256": "4af7626ce92441bb4806c4d3c47eef0345d1cc45091523ecca1cb70fae6ad80d",
+          "uri": "https://www.meanwell.com/Upload/PDF/HDR-60/HDR-60-SPEC.PDF"
+        },
+        "target": "EOM-V-500011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500017@1",
+          "revision": "NDR-120-SPEC 2026-11-30",
+          "sha256": "103ea34704a3aaccc51e81256375222cee50f178f930ec624a969d36c3e65500",
+          "uri": "https://www.meanwell.com/Upload/PDF/NDR-120/NDR-120-SPEC.PDF"
+        },
+        "target": "EOM-V-500017@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500023@1",
+          "revision": "DDR-60-SPEC 2026-03-31",
+          "sha256": "43a4971b4985df29cc2a55a310a604b2b6edb9c91d762ff7f0d76be66b1d617c",
+          "uri": "https://www.meanwell.com/Upload/PDF/DDR-60/DDR-60-SPEC.PDF"
+        },
+        "target": "EOM-V-500023@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p3, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500028@1",
+          "revision": "DDR-120-SPEC 2026-09-10",
+          "sha256": "0d9b59264c0c5cbae8101d60b858e9169814921c71c067b450c312b670180327",
+          "uri": "https://www.meanwell.com/Upload/PDF/DDR-120/DDR-120-SPEC.PDF"
+        },
+        "target": "EOM-V-500028@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p3, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500033@1",
+          "revision": "RSD-60-SPEC 2026-07-09",
+          "sha256": "0255ea8800b54bd52e46a29414dcba0501dae1326d1d306a2aba04bf817441c6",
+          "uri": "https://www.meanwell.com/Upload/PDF/RSD-60/RSD-60-SPEC.PDF"
+        },
+        "target": "EOM-V-500033@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500038@1",
+          "revision": "DRC-100-SPEC 2026-11-30",
+          "sha256": "ff51309960dfbb2efc9d348905ccb40a592de1bf97ac391377b2616c364f05f1",
+          "uri": "https://www.meanwell.com/Upload/PDF/DRC-100/DRC-100-SPEC.PDF"
+        },
+        "target": "EOM-V-500038@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500044@1",
+          "revision": "NPB-120-SPEC 2026-07-06",
+          "sha256": "384963e5972a3cded15f1e7dc7390c1ceaeae1b582f8afb19dbe07ab1a588342",
+          "uri": "https://www.meanwell.com/Upload/PDF/NPB-120/NPB-120-SPEC.PDF"
+        },
+        "target": "EOM-V-500044@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, motor supply at board terminals",
+          "method": "manual",
+          "native_id": "motor_supply:EOM-V-500048@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "aa57db14634166573041b0b33a169a4f72c7ff3303fdc5dece4a0165a63ffc3b",
+          "uri": "https://www.pololu.com/product/4039/specs"
+        },
+        "target": "EOM-V-500048@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, motor supply at board terminals",
+          "method": "manual",
+          "native_id": "motor_supply:EOM-V-500052@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "dc38121087de7d9a2c524b5abf34190753e2273c08e3baec5103cd55dc940fbb",
+          "uri": "https://www.pololu.com/product/2878/specs"
+        },
+        "target": "EOM-V-500052@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, motor supply at board terminals",
+          "method": "manual",
+          "native_id": "motor_supply:EOM-V-500054@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "371765c8c7e1d16a2dcffe50f3ffea969716a77decdcb03b30890cb1be294d81",
+          "uri": "https://www.pololu.com/product/1212/specs"
+        },
+        "target": "EOM-V-500054@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, logic control voltage domain",
+          "method": "manual",
+          "native_id": "logic_control:EOM-V-500057@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "ac7ba79e640ad6b34010549e860d4437fecddab744c3aa45dad3dc0aa32872da",
+          "uri": "https://www.pololu.com/product/2991/specs"
+        },
+        "target": "EOM-V-500057@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, DC input at module terminals",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500059@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "dc697e8e287ac4d35610e69c872c3b0ccd872bc2528d9a51c3b0031341e4e8fa",
+          "uri": "https://www.pololu.com/product/2851/specs"
+        },
+        "target": "EOM-V-500059@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, DC input at module terminals",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500060@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "71403780ccc98e22cc4b744106eaf85059a7c13b42fb8b9a37b1cb58e4005f9e",
+          "uri": "https://www.pololu.com/product/3784/specs"
+        },
+        "target": "EOM-V-500060@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, input terminal operating range",
+          "method": "manual",
+          "native_id": "input_supply:EOM-V-500061@1",
+          "revision": "Undated e-Manual specification, captured 2027-01-01",
+          "sha256": "38038f5b32cbbb7e3c26570658855986be33589b06eb6d15e6259db338caafd3",
+          "uri": "https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/"
+        },
+        "target": "EOM-V-500061@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p19, Technical Specifications, dynamic axial force ceiling",
+          "method": "manual",
+          "native_id": "dynamic_axial_force:EOM-V-500066@1",
+          "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        },
+        "target": "EOM-V-500066@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, dynamic axial force at 12 V",
+          "method": "manual",
+          "native_id": "lact_dynamic_axial_force:EOM-V-500073@1",
+          "revision": "Undated exact item specifications, separate builder snapshot 2027-01-01",
+          "sha256": "1b60322cb32716814391d481e76eae141e5f20dec27380004506785f1eb5e6c3",
+          "uri": "https://www.pololu.com/product/2312/specs"
+        },
+        "target": "EOM-V-500073@1"
+      }
+    ]
+  },
+  "library": "variant",
+  "pack": "EOM-P-500002@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1",
+  "variants": [
+    {
+      "manufacturer": "Mean Well",
+      "part": "DDR-30G-5",
+      "pin": "EOM-V-500001@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, continuous output current",
+          "method": "manual",
+          "native_id": "continuous_output_current:EOM-V-500001@1",
+          "revision": "DDR-30-SPEC, 2026-03-31",
+          "sha256": "7f88cbe504a9688ead8c239941de58c8f1fde0b930c922461748804b9f615d72",
+          "uri": "https://www.meanwell.com/Upload/PDF/DDR-30/DDR-30-SPEC.PDF"
+        }
+      ],
+      "variant": "DDR-30G-5"
+    },
+    {
+      "manufacturer": "Mean Well",
+      "part": "HDR-60-24",
+      "pin": "EOM-V-500011@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500011@1",
+          "revision": "HDR-60-SPEC 2026-10-09",
+          "sha256": "4af7626ce92441bb4806c4d3c47eef0345d1cc45091523ecca1cb70fae6ad80d",
+          "uri": "https://www.meanwell.com/Upload/PDF/HDR-60/HDR-60-SPEC.PDF"
+        }
+      ],
+      "variant": "HDR-60-24"
+    },
+    {
+      "manufacturer": "Mean Well",
+      "part": "NDR-120-24",
+      "pin": "EOM-V-500017@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500017@1",
+          "revision": "NDR-120-SPEC 2026-11-30",
+          "sha256": "103ea34704a3aaccc51e81256375222cee50f178f930ec624a969d36c3e65500",
+          "uri": "https://www.meanwell.com/Upload/PDF/NDR-120/NDR-120-SPEC.PDF"
+        }
+      ],
+      "variant": "NDR-120-24"
+    },
+    {
+      "manufacturer": "Mean Well",
+      "part": "DDR-60L-24",
+      "pin": "EOM-V-500023@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500023@1",
+          "revision": "DDR-60-SPEC 2026-03-31",
+          "sha256": "43a4971b4985df29cc2a55a310a604b2b6edb9c91d762ff7f0d76be66b1d617c",
+          "uri": "https://www.meanwell.com/Upload/PDF/DDR-60/DDR-60-SPEC.PDF"
+        }
+      ],
+      "variant": "DDR-60L-24"
+    },
+    {
+      "manufacturer": "Mean Well",
+      "part": "DDR-120C-48",
+      "pin": "EOM-V-500028@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p3, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500028@1",
+          "revision": "DDR-120-SPEC 2026-09-10",
+          "sha256": "0d9b59264c0c5cbae8101d60b858e9169814921c71c067b450c312b670180327",
+          "uri": "https://www.meanwell.com/Upload/PDF/DDR-120/DDR-120-SPEC.PDF"
+        }
+      ],
+      "variant": "DDR-120C-48"
+    },
+    {
+      "manufacturer": "Mean Well",
+      "part": "RSD-60H-24",
+      "pin": "EOM-V-500033@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p3, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500033@1",
+          "revision": "RSD-60-SPEC 2026-07-09",
+          "sha256": "0255ea8800b54bd52e46a29414dcba0501dae1326d1d306a2aba04bf817441c6",
+          "uri": "https://www.meanwell.com/Upload/PDF/RSD-60/RSD-60-SPEC.PDF"
+        }
+      ],
+      "variant": "RSD-60H-24"
+    },
+    {
+      "manufacturer": "Mean Well",
+      "part": "DRC-100B",
+      "pin": "EOM-V-500038@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500038@1",
+          "revision": "DRC-100-SPEC 2026-11-30",
+          "sha256": "ff51309960dfbb2efc9d348905ccb40a592de1bf97ac391377b2616c364f05f1",
+          "uri": "https://www.meanwell.com/Upload/PDF/DRC-100/DRC-100-SPEC.PDF"
+        }
+      ],
+      "variant": "DRC-100B"
+    },
+    {
+      "manufacturer": "Mean Well",
+      "part": "NPB-120-24",
+      "pin": "EOM-V-500044@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p2, DC input terminal range",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500044@1",
+          "revision": "NPB-120-SPEC 2026-07-06",
+          "sha256": "384963e5972a3cded15f1e7dc7390c1ceaeae1b582f8afb19dbe07ab1a588342",
+          "uri": "https://www.meanwell.com/Upload/PDF/NPB-120/NPB-120-SPEC.PDF"
+        }
+      ],
+      "variant": "NPB-120-24"
+    },
+    {
+      "manufacturer": "Pololu",
+      "part": "Pololu-4039",
+      "pin": "EOM-V-500048@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, motor supply at board terminals",
+          "method": "manual",
+          "native_id": "motor_supply:EOM-V-500048@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "aa57db14634166573041b0b33a169a4f72c7ff3303fdc5dece4a0165a63ffc3b",
+          "uri": "https://www.pololu.com/product/4039/specs"
+        }
+      ],
+      "variant": "Pololu-4039"
+    },
+    {
+      "manufacturer": "Pololu",
+      "part": "Pololu-2878",
+      "pin": "EOM-V-500052@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, motor supply at board terminals",
+          "method": "manual",
+          "native_id": "motor_supply:EOM-V-500052@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "dc38121087de7d9a2c524b5abf34190753e2273c08e3baec5103cd55dc940fbb",
+          "uri": "https://www.pololu.com/product/2878/specs"
+        }
+      ],
+      "variant": "Pololu-2878"
+    },
+    {
+      "manufacturer": "Pololu",
+      "part": "Pololu-1212",
+      "pin": "EOM-V-500054@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, motor supply at board terminals",
+          "method": "manual",
+          "native_id": "motor_supply:EOM-V-500054@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "371765c8c7e1d16a2dcffe50f3ffea969716a77decdcb03b30890cb1be294d81",
+          "uri": "https://www.pololu.com/product/1212/specs"
+        }
+      ],
+      "variant": "Pololu-1212"
+    },
+    {
+      "manufacturer": "Pololu",
+      "part": "Pololu-2991",
+      "pin": "EOM-V-500057@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, logic control voltage domain",
+          "method": "manual",
+          "native_id": "logic_control:EOM-V-500057@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "ac7ba79e640ad6b34010549e860d4437fecddab744c3aa45dad3dc0aa32872da",
+          "uri": "https://www.pololu.com/product/2991/specs"
+        }
+      ],
+      "variant": "Pololu-2991"
+    },
+    {
+      "manufacturer": "Pololu",
+      "part": "Pololu-2851-D24V50F5",
+      "pin": "EOM-V-500059@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, DC input at module terminals",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500059@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "dc697e8e287ac4d35610e69c872c3b0ccd872bc2528d9a51c3b0031341e4e8fa",
+          "uri": "https://www.pololu.com/product/2851/specs"
+        }
+      ],
+      "variant": "Pololu-2851-D24V50F5"
+    },
+    {
+      "manufacturer": "Pololu",
+      "part": "Pololu-3784-D36V28F7",
+      "pin": "EOM-V-500060@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, DC input at module terminals",
+          "method": "manual",
+          "native_id": "dc_input:EOM-V-500060@1",
+          "revision": "Undated item specifications, captured 2027-01-01",
+          "sha256": "71403780ccc98e22cc4b744106eaf85059a7c13b42fb8b9a37b1cb58e4005f9e",
+          "uri": "https://www.pololu.com/product/3784/specs"
+        }
+      ],
+      "variant": "Pololu-3784-D36V28F7"
+    },
+    {
+      "manufacturer": "ROBOTIS",
+      "part": "XM430-W350-T",
+      "pin": "EOM-V-500061@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, input terminal operating range",
+          "method": "manual",
+          "native_id": "input_supply:EOM-V-500061@1",
+          "revision": "Undated e-Manual specification, captured 2027-01-01",
+          "sha256": "38038f5b32cbbb7e3c26570658855986be33589b06eb6d15e6259db338caafd3",
+          "uri": "https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/"
+        }
+      ],
+      "variant": "XM430-W350-T"
+    },
+    {
+      "manufacturer": "Thomson",
+      "part": "Electrak-HD",
+      "pin": "EOM-V-500066@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p19, Technical Specifications, dynamic axial force ceiling",
+          "method": "manual",
+          "native_id": "dynamic_axial_force:EOM-V-500066@1",
+          "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        }
+      ],
+      "variant": "HD24-B017"
+    },
+    {
+      "manufacturer": "Pololu",
+      "part": "Glideforce-LACT12",
+      "pin": "EOM-V-500073@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original web content withheld.",
+          "locator": "Web specification, dynamic axial force at 12 V",
+          "method": "manual",
+          "native_id": "lact_dynamic_axial_force:EOM-V-500073@1",
+          "revision": "Undated exact item specifications, separate builder snapshot 2027-01-01",
+          "sha256": "1b60322cb32716814391d481e76eae141e5f20dec27380004506785f1eb5e6c3",
+          "uri": "https://www.pololu.com/product/2312/specs"
+        }
+      ],
+      "variant": "LACT12-12V-20-2312"
+    }
+  ]
+}

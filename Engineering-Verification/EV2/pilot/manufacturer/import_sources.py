@@ -23,10 +23,10 @@ def verify_bytes(path, doc, key):
         raise ValueError(f"source pin mismatch: {key}")
 
 
-def fetch(manufacturer):
+def fetch(manufacturer, inventory=INVENTORY):
     """Stage pinned manufacturer references privately without accepting a changed revision."""
     manufacturer.mkdir(parents=True, exist_ok=True)
-    for key, doc in INVENTORY["documents"].items():
+    for key, doc in inventory["documents"].items():
         if doc["cache"] != "manufacturer":
             continue
         target = manufacturer / doc["file"]
@@ -45,10 +45,16 @@ def fetch(manufacturer):
             staged.unlink(missing_ok=True)
 
 
-def compile_packs(ev1, manufacturer):
+def pdf_page(path, page):
+    return subprocess.check_output(
+        ["pdftotext", "-layout", "-f", str(page), "-l", str(page), str(path), "-"], timeout=30
+    ).decode("utf-8")
+
+
+def compile_packs(ev1, manufacturer, inventory=INVENTORY, *, base=400001, read_page=pdf_page, prior_blobs=()):
     roots = {"ev1": ev1, "manufacturer": manufacturer}
     paths, page_text = {}, {}
-    for key, doc in INVENTORY["documents"].items():
+    for key, doc in inventory["documents"].items():
         path = roots[doc["cache"]] / doc["file"]
         verify_bytes(path, doc, key)
         paths[key] = path
@@ -56,32 +62,36 @@ def compile_packs(ev1, manufacturer):
     def citation(key, page, locator, anchor, identity):
         cache_key = key, page
         if cache_key not in page_text:
-            page_text[cache_key] = subprocess.check_output(
-                ["pdftotext", "-layout", "-f", str(page), "-l", str(page), str(paths[key]), "-"], timeout=30
-            ).decode("utf-8")
+            page_text[cache_key] = read_page(paths[key], page)
         if not re.search(anchor, page_text[cache_key]):
             raise ValueError(f"pinned source anchor missing: {key} p{page} {locator}")
-        doc = INVENTORY["documents"][key]
+        doc = inventory["documents"][key]
+        html = paths[key].suffix == ".html"
+        section = "Web specification" if html else f"PDF p{page}"
         return {"uri": doc["uri"], "revision": doc["revision"], "sha256": doc["sha256"],
-                "locator": f"PDF p{page}, {locator}", "native_id": identity,
-                "license": "Manufacturer reference only. Original PDF withheld.", "method": "manual"}
+                "locator": f"{section}, {locator}", "native_id": identity,
+                "license": ("Manufacturer reference only. Original web content withheld." if html
+                            else "Manufacturer reference only. Original PDF withheld."), "method": "manual"}
 
     tables = {"component": {"rules": [], "policies": []},
               "variant": {"variants": []}, "vocabulary": {"concepts": [], "terms": []}}
-    variants = {}
-    for row in INVENTORY["rules"]:
+    variants = {(entry["manufacturer"], entry["part"], entry["variant"]): entry["pin"]
+                for blob in prior_blobs for entry in json.loads(blob).get("variants", ())}
+    for row in inventory["rules"]:
         number = row["number"]
         sources = [citation(row["source"], row["page"], row["locator"], row["anchor"], row["role"])]
         sources.extend(citation(item["source"], item["page"], item["locator"], item["anchor"], row["role"] + ":support")
                        for item in row["support"])
-        if row["subject"] not in variants:
+        identity = row["manufacturer"], row["part"], row["subject"]
+        if identity not in variants:
             variant = f"EOM-V-{number}@1"
-            variants[row["subject"]] = variant
+            variants[identity] = variant
             tables["variant"]["variants"].append(
                 {"pin": variant, "manufacturer": row["manufacturer"], "part": row["part"],
                  "variant": row["subject"], "sources": sources})
-        variant = variants[row["subject"]]
-        dimension = {"V": "voltage", "A": "current", "K": "temperature", "s": "time"}[row["unit"]]
+        variant = variants[identity]
+        dimension = {"V": "voltage", "A": "current", "K": "temperature", "s": "time", "W": "power",
+                     "Hz": "frequency", "1": "dimensionless", "F": "capacitance", "Ohm": "resistance", "N": "force", "m": "length"}[row["unit"]]
         context = {"kind": "absolute", "rating": "model_derived", "time_basis": row.get("time_basis", "steady_state"),
                    "variant": variant, "conditions": row["conditions"]}
         demand, limit = f"EOM-Q-{2 * number}@1", f"EOM-Q-{2 * number + 1}@1"
@@ -117,15 +127,15 @@ def compile_packs(ev1, manufacturer):
                 record["sources"] = [source, *record["sources"][1:]]
                 events.append({"source": source, "decision": "accepted", "target": record["pin"],
                                "reason": "Auditable candidate projection"})
-        if library == "component":
+        if library == "component" and "cell-old" in inventory["documents"]:
             old = citation("cell-old", 1, "Cell characteristics, Temperature / Charge", r"Charge\s+0°C to 45°C",
                            "P42A.1.7.charge_temperature")
             events.append({"source": old, "decision": "rejected", "reason": "Different applicable revision; V3 condition must be confirmed independently."})
-        pack = {"schema_version": "ev2.catalog@1", "pack": f"EOM-P-{400001 + offset}@1",
+        pack = {"schema_version": "ev2.catalog@1", "pack": f"EOM-P-{base + offset}@1",
                 "library": library, "purpose": "catalog",
-                "import": {"adapter": "EOM-A-400001@1", "revision": "1", "trace": events}, **records}
+                "import": {"adapter": f"EOM-A-{base}@1", "revision": "1", "trace": events}, **records}
         output[library + ".json"] = (json.dumps(pack, indent=2, ensure_ascii=False, sort_keys=True) + "\n").encode()
-    import_packs(output.values())
+    import_packs([*prior_blobs, *output.values()])
     return output
 
 

@@ -1,0 +1,285 @@
+{
+  "dependencies": [
+    {
+      "bindings": {
+        "a": {
+          "concept": "EOM-Q-510011@1",
+          "conditions": {
+            "scope_basis": "Illustrative two explicit forward-drawing endpoints in one scenario; reviewed net membership, no missing or double counted load."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "forward_load_a_current"
+        },
+        "b": {
+          "concept": "EOM-Q-510012@1",
+          "conditions": {
+            "scope_basis": "Illustrative two explicit forward-drawing endpoints in one scenario; reviewed net membership, no missing or double counted load."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "forward_load_b_current"
+        }
+      },
+      "definition": "module.current_sum@1",
+      "operator": "current_sum",
+      "outputs": {
+        "total": {
+          "concept": "EOM-Q-510013@1",
+          "conditions": {
+            "scope_basis": "Illustrative two explicit forward-drawing endpoints in one scenario; reviewed net membership, no missing or double counted load."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "simultaneous_rail_draw"
+        }
+      },
+      "pin": "EOM-D-510001@1",
+      "rationale": "Illustrative two explicit forward-drawing endpoints in one scenario; reviewed net membership, no missing or double counted load.",
+      "review": {
+        "reason": "Requires exact graph incidence and independent lineage review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "relation"
+      },
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 68, Simultaneous positive rail-load sum",
+          "method": "adapted",
+          "native_id": "current_sum",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        }
+      ],
+      "title": "Simultaneous positive rail-load sum"
+    },
+    {
+      "bindings": {
+        "a": {
+          "concept": "EOM-Q-510021@1",
+          "conditions": {
+            "scope_basis": "Illustrative two reviewed sink windows on one reference, scenario and declared supply net. Disjoint windows have no viable solution."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "load_a_operating_window"
+        },
+        "b": {
+          "concept": "EOM-Q-510022@1",
+          "conditions": {
+            "scope_basis": "Illustrative two reviewed sink windows on one reference, scenario and declared supply net. Disjoint windows have no viable solution."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "load_b_operating_window"
+        }
+      },
+      "definition": "module.intersection@1",
+      "operator": "intersection",
+      "outputs": {
+        "out": {
+          "concept": "EOM-Q-510023@1",
+          "conditions": {
+            "scope_basis": "Illustrative two reviewed sink windows on one reference, scenario and declared supply net. Disjoint windows have no viable solution."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "common_load_operating_window"
+        }
+      },
+      "pin": "EOM-D-510002@1",
+      "rationale": "Illustrative two reviewed sink windows on one reference, scenario and declared supply net. Disjoint windows have no viable solution.",
+      "review": {
+        "reason": "Requires exact graph incidence and independent lineage review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "relation"
+      },
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 65, Two receiving module voltage envelopes intersection",
+          "method": "adapted",
+          "native_id": "intersection",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        }
+      ],
+      "title": "Two receiving module voltage envelopes intersection"
+    },
+    {
+      "bindings": {
+        "a": {
+          "concept": "EOM-Q-510031@1",
+          "conditions": {
+            "scope_basis": "Reviewed explicit conducting diode path, input hull and applicable forward-drop enclosure. Excludes reverse isolation qualification."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "diode_path_input_voltage"
+        },
+        "b": {
+          "concept": "EOM-Q-510032@1",
+          "conditions": {
+            "scope_basis": "Reviewed explicit conducting diode path, input hull and applicable forward-drop enclosure. Excludes reverse isolation qualification."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "selected_diode_forward_drop"
+        }
+      },
+      "definition": "module.difference@1",
+      "operator": "difference",
+      "outputs": {
+        "out": {
+          "concept": "EOM-Q-510033@1",
+          "conditions": {
+            "scope_basis": "Reviewed explicit conducting diode path, input hull and applicable forward-drop enclosure. Excludes reverse isolation qualification."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "diode_path_output_voltage"
+        }
+      },
+      "pin": "EOM-D-510003@1",
+      "rationale": "Reviewed explicit conducting diode path, input hull and applicable forward-drop enclosure. Excludes reverse isolation qualification.",
+      "review": {
+        "reason": "Requires exact graph incidence and independent lineage review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "relation"
+      },
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 60, Declared diode path voltage drop",
+          "method": "adapted",
+          "native_id": "difference",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        }
+      ],
+      "title": "Declared diode path voltage drop"
+    },
+    {
+      "bindings": {
+        "i": {
+          "concept": "EOM-Q-510041@1",
+          "conditions": {
+            "scope_basis": "One declared active direct path should carry the full reviewed load. No equal sharing or topology inference."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "reviewed_total_direct_path_load"
+        }
+      },
+      "definition": "module.identity@1",
+      "operator": "identity",
+      "outputs": {
+        "o": {
+          "concept": "EOM-Q-510042@1",
+          "conditions": {
+            "scope_basis": "One declared active direct path should carry the full reviewed load. No equal sharing or topology inference."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "selected_path_current"
+        }
+      },
+      "pin": "EOM-D-510004@1",
+      "rationale": "One declared active direct path should carry the full reviewed load. No equal sharing or topology inference.",
+      "review": {
+        "reason": "Requires exact graph incidence and independent lineage review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "relation"
+      },
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "line 36, Selected priority path full load carry-through",
+          "method": "adapted",
+          "native_id": "identity",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        }
+      ],
+      "title": "Selected priority path full load carry-through"
+    }
+  ],
+  "import": {
+    "adapter": "EOM-A-510001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 68, Simultaneous positive rail-load sum",
+          "method": "adapted",
+          "native_id": "current_sum",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        },
+        "target": "EOM-D-510001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 65, Two receiving module voltage envelopes intersection",
+          "method": "adapted",
+          "native_id": "intersection",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "0fc10f12a3cc1f6ba982feb1f389f294c1f266fe69204d4102b49866117126ba",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/electronics_interfaces/VoltagePorts.py"
+        },
+        "target": "EOM-D-510002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 60, Declared diode path voltage drop",
+          "method": "adapted",
+          "native_id": "difference",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        },
+        "target": "EOM-D-510003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Candidate scaffold or reference only",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "line 36, Selected priority path full load carry-through",
+          "method": "adapted",
+          "native_id": "identity",
+          "revision": "ba2695cd835ef0c1797ebc546ebd2e99faa338d8",
+          "sha256": "d43aa2150dd70099978ce25d86a0507e74244beb400edef9061ff40b10567684",
+          "uri": "https://github.com/BerkeleyHCI/PolymorphicBlocks/blob/ba2695cd835ef0c1797ebc546ebd2e99faa338d8/edg/circuits/PowerConditioning.py"
+        },
+        "target": "EOM-D-510004@1"
+      }
+    ]
+  },
+  "library": "dependency",
+  "pack": "EOM-P-510001@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1"
+}

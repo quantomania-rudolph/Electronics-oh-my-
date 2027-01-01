@@ -64,19 +64,31 @@ def _scaffold(library, pin, subject, scenario):
 def _named(library, families, words, size, offset):
     db = library.db
     match = " OR ".join(f'"{term}"' for term in words)
+    unique = list(dict.fromkeys(families))
     ranked, summaries = {}, []
-    for family in dict.fromkeys(families):
+    placeholders = ",".join("?" for _ in unique)
+    if match:
+        scored = "hits AS MATERIALIZED (SELECT pin,rank AS score FROM words WHERE words MATCH ?),"
+        join = "LEFT JOIN hits ON hits.pin=c.pin"
+        relevance = "hits.score IS NULL,hits.score,"
+        args = [match]
+    else:
+        scored, join, relevance, args = "", "", "", []
+    # General templates get a place ahead of SKU-specific profiles in category
+    # search. Exact SKU queries can use find/detail or the explicit profile view.
+    rows_by_family = {family: [] for family in unique}
+    for family, payload, direct in db.execute(
+        f"WITH {scored} ordered AS (SELECT m.category,c.summary,m.direct,ROW_NUMBER() OVER ("
+        "PARTITION BY m.category ORDER BY m.direct DESC,"
+        f"json_type(c.summary,'$.context.variants') IS NOT NULL,{relevance}m.pin) rownum "
+        f"FROM membership m JOIN cards c ON c.pin=m.pin {join} "
+        f"WHERE m.category IN ({placeholders}) AND c.view='invariant') "
+        "SELECT category,summary,direct FROM ordered WHERE rownum>? AND rownum<=? ORDER BY category,rownum",
+        [*args, *unique, offset, offset + size + 1]):
+        rows_by_family[family].append((payload, direct))
+    for family in unique:
         summary = _family(db, family, {})
-        if match:
-            join = "LEFT JOIN (SELECT pin,rank AS score FROM words WHERE words MATCH ?) hit ON hit.pin=c.pin"
-            order = "m.direct DESC,hit.score IS NULL,hit.score,m.pin"
-            args = [match]
-        else:
-            join, order, args = "", "m.direct DESC,m.pin", []
-        rows = db.execute(
-            f"SELECT c.summary,m.direct FROM membership m JOIN cards c ON c.pin=m.pin {join} "
-            f"WHERE m.category=? AND c.view='invariant' ORDER BY {order} LIMIT ? OFFSET ?",
-            [*args, family, size + 1, offset]).fetchall()
+        rows = rows_by_family[family]
         listed = []
         for payload, direct in rows[:size]:
             card = json.loads(payload)

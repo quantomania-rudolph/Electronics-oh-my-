@@ -1,0 +1,2419 @@
+{
+  "documents": {
+    "ddr30": {
+      "file": "datasheets/DDR-30-SPEC.PDF",
+      "cache": "ev1",
+      "uri": "https://www.meanwell.com/Upload/PDF/DDR-30/DDR-30-SPEC.PDF",
+      "revision": "DDR-30-SPEC, 2026-03-31",
+      "sha256": "7f88cbe504a9688ead8c239941de58c8f1fde0b930c922461748804b9f615d72",
+      "bytes": 689843
+    },
+    "rdn": {
+      "file": "datasheets/DR-RDN20-SPEC.PDF",
+      "cache": "ev1",
+      "uri": "https://www.meanwell.com/Upload/PDF/DR-RDN20/DR-RDN20-SPEC.PDF",
+      "revision": "DR-RDN20-SPEC, 2022-02-28",
+      "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439",
+      "bytes": 584289
+    },
+    "recom": {
+      "file": "datasheets/R-78E-0.5.pdf",
+      "cache": "ev1",
+      "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf",
+      "revision": "Rev 9/2025",
+      "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
+      "bytes": 643924
+    },
+    "victron": {
+      "file": "Victron-Lithium-Smart.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf",
+      "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+      "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+      "bytes": 6401735
+    },
+    "connector": {
+      "file": "Molex-5556.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/555/5556/PS-5556-002-001.pdf",
+      "revision": "PS-5556-002 H4, 2026-03-24",
+      "sha256": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
+      "bytes": 935220
+    },
+    "HDR-60": {
+      "file": "HDR-60.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.meanwell.com/Upload/PDF/HDR-60/HDR-60-SPEC.PDF",
+      "revision": "HDR-60-SPEC 2026-10-09",
+      "sha256": "4af7626ce92441bb4806c4d3c47eef0345d1cc45091523ecca1cb70fae6ad80d",
+      "bytes": 914030
+    },
+    "NDR-120": {
+      "file": "NDR-120.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.meanwell.com/Upload/PDF/NDR-120/NDR-120-SPEC.PDF",
+      "revision": "NDR-120-SPEC 2026-11-30",
+      "sha256": "103ea34704a3aaccc51e81256375222cee50f178f930ec624a969d36c3e65500",
+      "bytes": 689318
+    },
+    "DDR-60": {
+      "file": "DDR-60.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.meanwell.com/Upload/PDF/DDR-60/DDR-60-SPEC.PDF",
+      "revision": "DDR-60-SPEC 2026-03-31",
+      "sha256": "43a4971b4985df29cc2a55a310a604b2b6edb9c91d762ff7f0d76be66b1d617c",
+      "bytes": 705857
+    },
+    "DDR-120": {
+      "file": "DDR-120.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.meanwell.com/Upload/PDF/DDR-120/DDR-120-SPEC.PDF",
+      "revision": "DDR-120-SPEC 2026-09-10",
+      "sha256": "0d9b59264c0c5cbae8101d60b858e9169814921c71c067b450c312b670180327",
+      "bytes": 1604234
+    },
+    "RSD-60": {
+      "file": "RSD-60.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.meanwell.com/Upload/PDF/RSD-60/RSD-60-SPEC.PDF",
+      "revision": "RSD-60-SPEC 2026-07-09",
+      "sha256": "0255ea8800b54bd52e46a29414dcba0501dae1326d1d306a2aba04bf817441c6",
+      "bytes": 1130290
+    },
+    "DRC-100": {
+      "file": "DRC-100.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.meanwell.com/Upload/PDF/DRC-100/DRC-100-SPEC.PDF",
+      "revision": "DRC-100-SPEC 2026-11-30",
+      "sha256": "ff51309960dfbb2efc9d348905ccb40a592de1bf97ac391377b2616c364f05f1",
+      "bytes": 734649
+    },
+    "NPB-120": {
+      "file": "NPB-120.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.meanwell.com/Upload/PDF/NPB-120/NPB-120-SPEC.PDF",
+      "revision": "NPB-120-SPEC 2026-07-06",
+      "sha256": "384963e5972a3cded15f1e7dc7390c1ceaeae1b582f8afb19dbe07ab1a588342",
+      "bytes": 1559730
+    },
+    "4039": {
+      "file": "pololu-4039.html",
+      "cache": "manufacturer",
+      "uri": "https://www.pololu.com/product/4039/specs",
+      "revision": "Undated item specifications, captured 2027-01-01",
+      "sha256": "aa57db14634166573041b0b33a169a4f72c7ff3303fdc5dece4a0165a63ffc3b",
+      "bytes": 56001
+    },
+    "2878": {
+      "file": "pololu-2878.html",
+      "cache": "manufacturer",
+      "uri": "https://www.pololu.com/product/2878/specs",
+      "revision": "Undated item specifications, captured 2027-01-01",
+      "sha256": "dc38121087de7d9a2c524b5abf34190753e2273c08e3baec5103cd55dc940fbb",
+      "bytes": 51743
+    },
+    "1212": {
+      "file": "pololu-1212.html",
+      "cache": "manufacturer",
+      "uri": "https://www.pololu.com/product/1212/specs",
+      "revision": "Undated item specifications, captured 2027-01-01",
+      "sha256": "371765c8c7e1d16a2dcffe50f3ffea969716a77decdcb03b30890cb1be294d81",
+      "bytes": 49787
+    },
+    "2991": {
+      "file": "pololu-2991.html",
+      "cache": "manufacturer",
+      "uri": "https://www.pololu.com/product/2991/specs",
+      "revision": "Undated item specifications, captured 2027-01-01",
+      "sha256": "ac7ba79e640ad6b34010549e860d4437fecddab744c3aa45dad3dc0aa32872da",
+      "bytes": 57467
+    },
+    "2851": {
+      "file": "pololu-2851.html",
+      "cache": "manufacturer",
+      "uri": "https://www.pololu.com/product/2851/specs",
+      "revision": "Undated item specifications, captured 2027-01-01",
+      "sha256": "dc697e8e287ac4d35610e69c872c3b0ccd872bc2528d9a51c3b0031341e4e8fa",
+      "bytes": 57306
+    },
+    "3784": {
+      "file": "pololu-3784.html",
+      "cache": "manufacturer",
+      "uri": "https://www.pololu.com/product/3784/specs",
+      "revision": "Undated item specifications, captured 2027-01-01",
+      "sha256": "71403780ccc98e22cc4b744106eaf85059a7c13b42fb8b9a37b1cb58e4005f9e",
+      "bytes": 57575
+    },
+    "xm430": {
+      "file": "xm430.html",
+      "cache": "manufacturer",
+      "uri": "https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/",
+      "revision": "Undated e-Manual specification, captured 2027-01-01",
+      "sha256": "38038f5b32cbbb7e3c26570658855986be33589b06eb6d15e6259db338caafd3",
+      "bytes": 388676
+    },
+    "hd": {
+      "file": "ElectrakHD.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf",
+      "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+      "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+      "bytes": 3126641
+    },
+    "2312": {
+      "file": "pololu-2312.html",
+      "cache": "manufacturer",
+      "uri": "https://www.pololu.com/product/2312/specs",
+      "revision": "Undated exact item specifications, separate builder snapshot 2027-01-01",
+      "sha256": "1b60322cb32716814391d481e76eae141e5f20dec27380004506785f1eb5e6c3",
+      "bytes": 55728
+    }
+  },
+  "rules": [
+    {
+      "number": 500001,
+      "title": "DDR-30G-5: continuous output current",
+      "part": "DDR-30G-5",
+      "subject": "DDR-30G-5",
+      "manufacturer": "Mean Well",
+      "source": "ddr30",
+      "page": 2,
+      "locator": "continuous output current",
+      "anchor": "RATED CURRENT\\s+6A",
+      "unit": "A",
+      "role": "continuous_output_current",
+      "conditions": {
+        "module_identity": "Exact DDR-30G-5 board or housed module, matched hardware and source revision",
+        "applicability": "Exact output channel, steady load; verify ambient/line derating, mounting and combined output power. ",
+        "variant_basis": "G input class and 5 V output column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "0",
+        "6"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500002,
+      "title": "DDR-30G-5: total output power ceiling",
+      "part": "DDR-30G-5",
+      "subject": "DDR-30G-5",
+      "manufacturer": "Mean Well",
+      "source": "ddr30",
+      "page": 2,
+      "locator": "total output power ceiling",
+      "anchor": "RATED POWER\\s+30W",
+      "unit": "W",
+      "role": "total_output_power",
+      "conditions": {
+        "module_identity": "Exact DDR-30G-5 board or housed module, matched hardware and source revision",
+        "applicability": "Sum applicable simultaneous output channels, and prove all line/ambient/mounting derating. ",
+        "variant_basis": "G input class and 5 V output column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module_budget"
+      ],
+      "bounds": [
+        "0",
+        "30"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500003,
+      "title": "DDR-30G-5: configured output voltage range",
+      "part": "DDR-30G-5",
+      "subject": "DDR-30G-5",
+      "manufacturer": "Mean Well",
+      "source": "ddr30",
+      "page": 2,
+      "locator": "configured output voltage range",
+      "anchor": "VOLTAGE ADJ\\. RANGE\\s+4\\.5 ~ 5\\.5V",
+      "unit": "V",
+      "role": "configured_output",
+      "conditions": {
+        "module_identity": "Exact DDR-30G-5 board or housed module, matched hardware and source revision",
+        "applicability": "Output adjustment setpoint on specified terminals; check separate ripple and load headroom. ",
+        "variant_basis": "G input class and 5 V output column"
+      },
+      "categories": [
+        "conversion.module"
+      ],
+      "bounds": [
+        "4.5",
+        "5.5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500004,
+      "title": "DDR-30G-5: non-condensing operating humidity",
+      "part": "DDR-30G-5",
+      "subject": "DDR-30G-5",
+      "manufacturer": "Mean Well",
+      "source": "ddr30",
+      "page": 2,
+      "locator": "non-condensing operating humidity",
+      "anchor": "WORKING HUMIDITY\\s+\\d+ ~ \\d+% RH non[ -]condensing",
+      "unit": "1",
+      "role": "working_humidity",
+      "conditions": {
+        "module_identity": "Exact DDR-30G-5 board or housed module, matched hardware and source revision",
+        "applicability": "Relative humidity fraction, non-condensing with actual installation scope",
+        "variant_basis": "G input class and 5 V output column"
+      },
+      "categories": [
+        "conversion.module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "0.05",
+        "0.95"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500005,
+      "title": "DR-RDN20: DC input terminal range",
+      "part": "DR-RDN20",
+      "subject": "DR-RDN20",
+      "manufacturer": "Mean Well",
+      "source": "rdn",
+      "page": 1,
+      "locator": "DC input terminal range",
+      "anchor": "INPUT VOLTAGE RANGE\\s+21 ~ 28V",
+      "unit": "V",
+      "role": "dc_input",
+      "conditions": {
+        "module_identity": "Exact DR-RDN20 board or housed module, matched hardware and source revision",
+        "applicability": "Each declared input relative to common return, exact redundancy module and operating conditions"
+      },
+      "categories": [
+        "power.merge_module",
+        "power.module"
+      ],
+      "bounds": [
+        "21",
+        "28"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500006,
+      "title": "DR-RDN20: continuous output current",
+      "part": "DR-RDN20",
+      "subject": "DR-RDN20",
+      "manufacturer": "Mean Well",
+      "source": "rdn",
+      "page": 1,
+      "locator": "continuous output current",
+      "anchor": "OUTPUT CURRENT \\(max\\.\\)\\s+20A",
+      "unit": "A",
+      "role": "continuous_output_current",
+      "conditions": {
+        "module_identity": "Exact DR-RDN20 board or housed module, matched hardware and source revision",
+        "applicability": "Exact output channel, steady load; verify ambient/line derating, mounting and combined output power. Combined output, not additive input capability."
+      },
+      "categories": [
+        "power.merge_module",
+        "power.module"
+      ],
+      "bounds": [
+        "0",
+        "20"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500007,
+      "title": "DR-RDN20: per-input current ceiling",
+      "part": "DR-RDN20",
+      "subject": "DR-RDN20",
+      "manufacturer": "Mean Well",
+      "source": "rdn",
+      "page": 1,
+      "locator": "per-input current ceiling",
+      "anchor": "INPUT CURRENT \\(max\\.\\)\\s+20A per input",
+      "unit": "A",
+      "role": "single_input_current",
+      "conditions": {
+        "module_identity": "Exact DR-RDN20 board or housed module, matched hardware and source revision",
+        "applicability": "Each separately observed input path, operating direction and thermal applicability"
+      },
+      "categories": [
+        "power.merge_module",
+        "protection.module"
+      ],
+      "bounds": [
+        "0",
+        "20"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500008,
+      "title": "DR-RDN20: non-condensing operating humidity",
+      "part": "DR-RDN20",
+      "subject": "DR-RDN20",
+      "manufacturer": "Mean Well",
+      "source": "rdn",
+      "page": 1,
+      "locator": "non-condensing operating humidity",
+      "anchor": "WORKING HUMIDITY\\s+\\d+ ~ \\d+% RH non[ -]condensing",
+      "unit": "1",
+      "role": "working_humidity",
+      "conditions": {
+        "module_identity": "Exact DR-RDN20 board or housed module, matched hardware and source revision",
+        "applicability": "Relative humidity fraction, non-condensing with actual installation scope"
+      },
+      "categories": [
+        "power.merge_module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "0.2",
+        "0.9"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500009,
+      "title": "R-78E5.0-0.5: maximum capacitive load",
+      "part": "R-78E",
+      "subject": "R-78E5.0-0.5",
+      "manufacturer": "RECOM",
+      "source": "recom",
+      "page": 1,
+      "locator": "maximum capacitive load",
+      "anchor": "R-78E5\\.0-0\\.5\\s+7-28\\s+5\\s+0\\.5\\s+92\\s+82\\s+220",
+      "unit": "F",
+      "role": "capacitive_load",
+      "conditions": {
+        "module_identity": "Exact R-78E5.0-0.5 board or housed module, matched hardware and source revision",
+        "applicability": "Exact 5 V selection row, total effective output capacitance including local and downstream loading"
+      },
+      "categories": [
+        "conversion.module",
+        "passives"
+      ],
+      "bounds": [
+        "0",
+        "0.00022"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500010,
+      "title": "R-78E5.0-0.5: ambient operating envelope",
+      "part": "R-78E",
+      "subject": "R-78E5.0-0.5",
+      "manufacturer": "RECOM",
+      "source": "recom",
+      "page": 2,
+      "locator": "ambient operating envelope",
+      "anchor": "Operating Temperature Range.*?-40°C to \\+85°C",
+      "unit": "K",
+      "role": "ambient_operating",
+      "conditions": {
+        "module_identity": "Exact R-78E5.0-0.5 board or housed module, matched hardware and source revision",
+        "applicability": "Natural convection and exact derating curve; independent load applicability required"
+      },
+      "categories": [
+        "conversion.module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "233.15",
+        "358.15"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500011,
+      "title": "HDR-60-24: DC input terminal range",
+      "part": "HDR-60-24",
+      "subject": "HDR-60-24",
+      "manufacturer": "Mean Well",
+      "source": "HDR-60",
+      "page": 2,
+      "locator": "DC input terminal range",
+      "anchor": "120 ~ 370VDC",
+      "unit": "V",
+      "role": "dc_input",
+      "conditions": {
+        "module_identity": "Exact HDR-60-24 board or housed module, matched hardware and source revision",
+        "applicability": "Steady DC across input terminals, applicable line and mounting envelope",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "120",
+        "370"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500012,
+      "title": "HDR-60-24: continuous output current",
+      "part": "HDR-60-24",
+      "subject": "HDR-60-24",
+      "manufacturer": "Mean Well",
+      "source": "HDR-60",
+      "page": 2,
+      "locator": "continuous output current",
+      "anchor": "RATED CURRENT.*?2\\.5A",
+      "unit": "A",
+      "role": "continuous_output_current",
+      "conditions": {
+        "module_identity": "Exact HDR-60-24 board or housed module, matched hardware and source revision",
+        "applicability": "Exact output channel, steady load; verify ambient/line derating, mounting and combined output power. ",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "0",
+        "2.5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500013,
+      "title": "HDR-60-24: total output power ceiling",
+      "part": "HDR-60-24",
+      "subject": "HDR-60-24",
+      "manufacturer": "Mean Well",
+      "source": "HDR-60",
+      "page": 2,
+      "locator": "total output power ceiling",
+      "anchor": "RATED POWER.*?60W",
+      "unit": "W",
+      "role": "total_output_power",
+      "conditions": {
+        "module_identity": "Exact HDR-60-24 board or housed module, matched hardware and source revision",
+        "applicability": "Sum applicable simultaneous output channels, and prove all line/ambient/mounting derating. ",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module_budget"
+      ],
+      "bounds": [
+        "0",
+        "60"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500014,
+      "title": "HDR-60-24: configured output voltage range",
+      "part": "HDR-60-24",
+      "subject": "HDR-60-24",
+      "manufacturer": "Mean Well",
+      "source": "HDR-60",
+      "page": 2,
+      "locator": "configured output voltage range",
+      "anchor": "21\\.6 ~ 29V",
+      "unit": "V",
+      "role": "configured_output",
+      "conditions": {
+        "module_identity": "Exact HDR-60-24 board or housed module, matched hardware and source revision",
+        "applicability": "Output adjustment setpoint on specified terminals; check separate ripple and load headroom. ",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module"
+      ],
+      "bounds": [
+        "21.6",
+        "29"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500015,
+      "title": "HDR-60-24: AC input frequency",
+      "part": "HDR-60-24",
+      "subject": "HDR-60-24",
+      "manufacturer": "Mean Well",
+      "source": "HDR-60",
+      "page": 2,
+      "locator": "AC input frequency",
+      "anchor": "FREQUENCY RANGE\\s+47 ~ 63Hz",
+      "unit": "Hz",
+      "role": "ac_input_frequency",
+      "conditions": {
+        "module_identity": "Exact HDR-60-24 board or housed module, matched hardware and source revision",
+        "applicability": "AC input only, voltage and line conditions separately verified",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "47",
+        "63"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500016,
+      "title": "HDR-60-24: non-condensing operating humidity",
+      "part": "HDR-60-24",
+      "subject": "HDR-60-24",
+      "manufacturer": "Mean Well",
+      "source": "HDR-60",
+      "page": 2,
+      "locator": "non-condensing operating humidity",
+      "anchor": "WORKING HUMIDITY\\s+\\d+ ~ \\d+% RH non[ -]condensing",
+      "unit": "1",
+      "role": "working_humidity",
+      "conditions": {
+        "module_identity": "Exact HDR-60-24 board or housed module, matched hardware and source revision",
+        "applicability": "Relative humidity fraction, non-condensing with actual installation scope",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "0.2",
+        "0.9"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500017,
+      "title": "NDR-120-24: DC input terminal range",
+      "part": "NDR-120-24",
+      "subject": "NDR-120-24",
+      "manufacturer": "Mean Well",
+      "source": "NDR-120",
+      "page": 2,
+      "locator": "DC input terminal range",
+      "anchor": "127 ~ 370VDC",
+      "unit": "V",
+      "role": "dc_input",
+      "conditions": {
+        "module_identity": "Exact NDR-120-24 board or housed module, matched hardware and source revision",
+        "applicability": "DC input only when manufacturer note 6 and the documented terminal polarity are verified",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "127",
+        "370"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500018,
+      "title": "NDR-120-24: continuous output current",
+      "part": "NDR-120-24",
+      "subject": "NDR-120-24",
+      "manufacturer": "Mean Well",
+      "source": "NDR-120",
+      "page": 2,
+      "locator": "continuous output current",
+      "anchor": "RATED CURRENT\\s+10A\\s+5A",
+      "unit": "A",
+      "role": "continuous_output_current",
+      "conditions": {
+        "module_identity": "Exact NDR-120-24 board or housed module, matched hardware and source revision",
+        "applicability": "Exact output channel, steady load; verify ambient/line derating, mounting and combined output power. ",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "0",
+        "5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500019,
+      "title": "NDR-120-24: total output power ceiling",
+      "part": "NDR-120-24",
+      "subject": "NDR-120-24",
+      "manufacturer": "Mean Well",
+      "source": "NDR-120",
+      "page": 2,
+      "locator": "total output power ceiling",
+      "anchor": "RATED POWER\\s+120W",
+      "unit": "W",
+      "role": "total_output_power",
+      "conditions": {
+        "module_identity": "Exact NDR-120-24 board or housed module, matched hardware and source revision",
+        "applicability": "Sum applicable simultaneous output channels, and prove all line/ambient/mounting derating. ",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module_budget"
+      ],
+      "bounds": [
+        "0",
+        "120"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500020,
+      "title": "NDR-120-24: configured output voltage range",
+      "part": "NDR-120-24",
+      "subject": "NDR-120-24",
+      "manufacturer": "Mean Well",
+      "source": "NDR-120",
+      "page": 2,
+      "locator": "configured output voltage range",
+      "anchor": "24 ~ 28V",
+      "unit": "V",
+      "role": "configured_output",
+      "conditions": {
+        "module_identity": "Exact NDR-120-24 board or housed module, matched hardware and source revision",
+        "applicability": "Output adjustment setpoint on specified terminals; check separate ripple and load headroom. ",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module"
+      ],
+      "bounds": [
+        "24",
+        "28"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500021,
+      "title": "NDR-120-24: AC input frequency",
+      "part": "NDR-120-24",
+      "subject": "NDR-120-24",
+      "manufacturer": "Mean Well",
+      "source": "NDR-120",
+      "page": 2,
+      "locator": "AC input frequency",
+      "anchor": "FREQUENCY RANGE\\s+47 ~ 63Hz",
+      "unit": "Hz",
+      "role": "ac_input_frequency",
+      "conditions": {
+        "module_identity": "Exact NDR-120-24 board or housed module, matched hardware and source revision",
+        "applicability": "AC input only, voltage and line conditions separately verified",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "47",
+        "63"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500022,
+      "title": "NDR-120-24: non-condensing operating humidity",
+      "part": "NDR-120-24",
+      "subject": "NDR-120-24",
+      "manufacturer": "Mean Well",
+      "source": "NDR-120",
+      "page": 2,
+      "locator": "non-condensing operating humidity",
+      "anchor": "WORKING HUMIDITY\\s+\\d+ ~ \\d+% RH non[ -]condensing",
+      "unit": "1",
+      "role": "working_humidity",
+      "conditions": {
+        "module_identity": "Exact NDR-120-24 board or housed module, matched hardware and source revision",
+        "applicability": "Relative humidity fraction, non-condensing with actual installation scope",
+        "variant_basis": "24 V model column"
+      },
+      "categories": [
+        "conversion.module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "0.2",
+        "0.95"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500023,
+      "title": "DDR-60L-24: DC input terminal range",
+      "part": "DDR-60L-24",
+      "subject": "DDR-60L-24",
+      "manufacturer": "Mean Well",
+      "source": "DDR-60",
+      "page": 2,
+      "locator": "DC input terminal range",
+      "anchor": "18 ~ 75Vdc",
+      "unit": "V",
+      "role": "dc_input",
+      "conditions": {
+        "module_identity": "Exact DDR-60L-24 board or housed module, matched hardware and source revision",
+        "applicability": "Steady DC across input terminals, applicable line and mounting envelope",
+        "variant_basis": "L input group, 24 V output column, including note 4"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "18",
+        "75"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500024,
+      "title": "DDR-60L-24: continuous output current",
+      "part": "DDR-60L-24",
+      "subject": "DDR-60L-24",
+      "manufacturer": "Mean Well",
+      "source": "DDR-60",
+      "page": 2,
+      "locator": "continuous output current",
+      "anchor": "RATED CURRENT.*?2\\.5A",
+      "unit": "A",
+      "role": "continuous_output_current",
+      "conditions": {
+        "module_identity": "Exact DDR-60L-24 board or housed module, matched hardware and source revision",
+        "applicability": "Exact output channel, steady load; verify ambient/line derating, mounting and combined output power. ",
+        "variant_basis": "L input group, 24 V output column, including note 4"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "0",
+        "2.5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500025,
+      "title": "DDR-60L-24: total output power ceiling",
+      "part": "DDR-60L-24",
+      "subject": "DDR-60L-24",
+      "manufacturer": "Mean Well",
+      "source": "DDR-60",
+      "page": 2,
+      "locator": "total output power ceiling",
+      "anchor": "RATED POWER.*?60W",
+      "unit": "W",
+      "role": "total_output_power",
+      "conditions": {
+        "module_identity": "Exact DDR-60L-24 board or housed module, matched hardware and source revision",
+        "applicability": "Sum applicable simultaneous output channels, and prove all line/ambient/mounting derating. ",
+        "variant_basis": "L input group, 24 V output column, including note 4"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module_budget"
+      ],
+      "bounds": [
+        "0",
+        "60"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500026,
+      "title": "DDR-60L-24: configured output voltage range",
+      "part": "DDR-60L-24",
+      "subject": "DDR-60L-24",
+      "manufacturer": "Mean Well",
+      "source": "DDR-60",
+      "page": 2,
+      "locator": "configured output voltage range",
+      "anchor": "21\\.6 ~ 28V",
+      "unit": "V",
+      "role": "configured_output",
+      "conditions": {
+        "module_identity": "Exact DDR-60L-24 board or housed module, matched hardware and source revision",
+        "applicability": "Output adjustment setpoint on specified terminals; check separate ripple and load headroom. ",
+        "variant_basis": "L input group, 24 V output column, including note 4"
+      },
+      "categories": [
+        "conversion.module"
+      ],
+      "bounds": [
+        "21.6",
+        "28"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500027,
+      "title": "DDR-60L-24: non-condensing operating humidity",
+      "part": "DDR-60L-24",
+      "subject": "DDR-60L-24",
+      "manufacturer": "Mean Well",
+      "source": "DDR-60",
+      "page": 2,
+      "locator": "non-condensing operating humidity",
+      "anchor": "WORKING HUMIDITY\\s+\\d+ ~ \\d+% RH non[ -]condensing",
+      "unit": "1",
+      "role": "working_humidity",
+      "conditions": {
+        "module_identity": "Exact DDR-60L-24 board or housed module, matched hardware and source revision",
+        "applicability": "Relative humidity fraction, non-condensing with actual installation scope",
+        "variant_basis": "L input group, 24 V output column, including note 4"
+      },
+      "categories": [
+        "conversion.module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "0.05",
+        "0.95"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500028,
+      "title": "DDR-120C-48: DC input terminal range",
+      "part": "DDR-120C-48",
+      "subject": "DDR-120C-48",
+      "manufacturer": "Mean Well",
+      "source": "DDR-120",
+      "page": 3,
+      "locator": "DC input terminal range",
+      "anchor": "33\\.6 ~ 67\\.2Vdc",
+      "unit": "V",
+      "role": "dc_input",
+      "conditions": {
+        "module_identity": "Exact DDR-120C-48 board or housed module, matched hardware and source revision",
+        "applicability": "Steady DC across input terminals, applicable line and mounting envelope",
+        "variant_basis": "C input group, 48 V output column, including note 4"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "33.6",
+        "67.2"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500029,
+      "title": "DDR-120C-48: continuous output current",
+      "part": "DDR-120C-48",
+      "subject": "DDR-120C-48",
+      "manufacturer": "Mean Well",
+      "source": "DDR-120",
+      "page": 3,
+      "locator": "continuous output current",
+      "anchor": "RATED CURRENT\\s+10A\\s+5A\\s+2\\.5A",
+      "unit": "A",
+      "role": "continuous_output_current",
+      "conditions": {
+        "module_identity": "Exact DDR-120C-48 board or housed module, matched hardware and source revision",
+        "applicability": "Exact output channel, steady load; verify ambient/line derating, mounting and combined output power. ",
+        "variant_basis": "C input group, 48 V output column, including note 4"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "0",
+        "2.5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500030,
+      "title": "DDR-120C-48: total output power ceiling",
+      "part": "DDR-120C-48",
+      "subject": "DDR-120C-48",
+      "manufacturer": "Mean Well",
+      "source": "DDR-120",
+      "page": 3,
+      "locator": "total output power ceiling",
+      "anchor": "RATED POWER\\s+120W",
+      "unit": "W",
+      "role": "total_output_power",
+      "conditions": {
+        "module_identity": "Exact DDR-120C-48 board or housed module, matched hardware and source revision",
+        "applicability": "Sum applicable simultaneous output channels, and prove all line/ambient/mounting derating. ",
+        "variant_basis": "C input group, 48 V output column, including note 4"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module_budget"
+      ],
+      "bounds": [
+        "0",
+        "120"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500031,
+      "title": "DDR-120C-48: configured output voltage range",
+      "part": "DDR-120C-48",
+      "subject": "DDR-120C-48",
+      "manufacturer": "Mean Well",
+      "source": "DDR-120",
+      "page": 3,
+      "locator": "configured output voltage range",
+      "anchor": "48 ~ 56V",
+      "unit": "V",
+      "role": "configured_output",
+      "conditions": {
+        "module_identity": "Exact DDR-120C-48 board or housed module, matched hardware and source revision",
+        "applicability": "Output adjustment setpoint on specified terminals; check separate ripple and load headroom. ",
+        "variant_basis": "C input group, 48 V output column, including note 4"
+      },
+      "categories": [
+        "conversion.module"
+      ],
+      "bounds": [
+        "48",
+        "56"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500032,
+      "title": "DDR-120C-48: non-condensing operating humidity",
+      "part": "DDR-120C-48",
+      "subject": "DDR-120C-48",
+      "manufacturer": "Mean Well",
+      "source": "DDR-120",
+      "page": 3,
+      "locator": "non-condensing operating humidity",
+      "anchor": "WORKING HUMIDITY\\s+\\d+ ~ \\d+% RH non[ -]condensing",
+      "unit": "1",
+      "role": "working_humidity",
+      "conditions": {
+        "module_identity": "Exact DDR-120C-48 board or housed module, matched hardware and source revision",
+        "applicability": "Relative humidity fraction, non-condensing with actual installation scope",
+        "variant_basis": "C input group, 48 V output column, including note 4"
+      },
+      "categories": [
+        "conversion.module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "0.05",
+        "0.95"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500033,
+      "title": "RSD-60H-24: DC input terminal range",
+      "part": "RSD-60H-24",
+      "subject": "RSD-60H-24",
+      "manufacturer": "Mean Well",
+      "source": "RSD-60",
+      "page": 3,
+      "locator": "DC input terminal range",
+      "anchor": "CONTINUOUS 40 ~ 160VDC",
+      "unit": "V",
+      "role": "dc_input",
+      "conditions": {
+        "module_identity": "Exact RSD-60H-24 board or housed module, matched hardware and source revision",
+        "applicability": "Steady DC across input terminals, applicable line and mounting envelope",
+        "variant_basis": "H input group, 24 V output column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "40",
+        "160"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500034,
+      "title": "RSD-60H-24: continuous output current",
+      "part": "RSD-60H-24",
+      "subject": "RSD-60H-24",
+      "manufacturer": "Mean Well",
+      "source": "RSD-60",
+      "page": 3,
+      "locator": "continuous output current",
+      "anchor": "RATED CURRENT.*?2\\.5A",
+      "unit": "A",
+      "role": "continuous_output_current",
+      "conditions": {
+        "module_identity": "Exact RSD-60H-24 board or housed module, matched hardware and source revision",
+        "applicability": "Exact output channel, steady load; verify ambient/line derating, mounting and combined output power. ",
+        "variant_basis": "H input group, 24 V output column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "0",
+        "2.5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500035,
+      "title": "RSD-60H-24: total output power ceiling",
+      "part": "RSD-60H-24",
+      "subject": "RSD-60H-24",
+      "manufacturer": "Mean Well",
+      "source": "RSD-60",
+      "page": 3,
+      "locator": "total output power ceiling",
+      "anchor": "RATED POWER.*?60W",
+      "unit": "W",
+      "role": "total_output_power",
+      "conditions": {
+        "module_identity": "Exact RSD-60H-24 board or housed module, matched hardware and source revision",
+        "applicability": "Sum applicable simultaneous output channels, and prove all line/ambient/mounting derating. ",
+        "variant_basis": "H input group, 24 V output column"
+      },
+      "categories": [
+        "conversion.module",
+        "power.module_budget"
+      ],
+      "bounds": [
+        "0",
+        "60"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500036,
+      "title": "RSD-60H-24: ambient operating envelope",
+      "part": "RSD-60H-24",
+      "subject": "RSD-60H-24",
+      "manufacturer": "Mean Well",
+      "source": "RSD-60",
+      "page": 3,
+      "locator": "ambient operating envelope",
+      "anchor": "WORKING TEMP\\.\\s+-40 ~ \\+55℃ \\(no derating\\)",
+      "unit": "K",
+      "role": "ambient_operating",
+      "conditions": {
+        "module_identity": "Exact RSD-60H-24 board or housed module, matched hardware and source revision",
+        "applicability": "No-derating temperature branch; exclude base-plate and partial-load extensions unless reviewed separately",
+        "variant_basis": "H input group, 24 V output column"
+      },
+      "categories": [
+        "conversion.module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "233.15",
+        "328.15"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500037,
+      "title": "RSD-60H-24: non-condensing operating humidity",
+      "part": "RSD-60H-24",
+      "subject": "RSD-60H-24",
+      "manufacturer": "Mean Well",
+      "source": "RSD-60",
+      "page": 3,
+      "locator": "non-condensing operating humidity",
+      "anchor": "WORKING HUMIDITY\\s+\\d+ ~ \\d+% RH non[ -]condensing",
+      "unit": "1",
+      "role": "working_humidity",
+      "conditions": {
+        "module_identity": "Exact RSD-60H-24 board or housed module, matched hardware and source revision",
+        "applicability": "Relative humidity fraction, non-condensing with actual installation scope",
+        "variant_basis": "H input group, 24 V output column"
+      },
+      "categories": [
+        "conversion.module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "0.05",
+        "0.95"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500038,
+      "title": "DRC-100B: DC input terminal range",
+      "part": "DRC-100B",
+      "subject": "DRC-100B",
+      "manufacturer": "Mean Well",
+      "source": "DRC-100",
+      "page": 2,
+      "locator": "DC input terminal range",
+      "anchor": "127 ~ 370VDC",
+      "unit": "V",
+      "role": "dc_input",
+      "conditions": {
+        "module_identity": "Exact DRC-100B board or housed module, matched hardware and source revision",
+        "applicability": "DC input only with documented terminal polarity",
+        "variant_basis": "B model, separate CH1 load and CH2 battery columns"
+      },
+      "categories": [
+        "battery.charger_module",
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "127",
+        "370"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500039,
+      "title": "DRC-100B: continuous output current",
+      "part": "DRC-100B",
+      "subject": "DRC-100B",
+      "manufacturer": "Mean Well",
+      "source": "DRC-100",
+      "page": 2,
+      "locator": "continuous output current",
+      "anchor": "RATED CURRENT\\s+4\\.5A\\s+2\\.5A\\s+2\\.25A",
+      "unit": "A",
+      "role": "continuous_output_current",
+      "conditions": {
+        "module_identity": "Exact DRC-100B board or housed module, matched hardware and source revision",
+        "applicability": "Exact output channel, steady load; verify ambient/line derating, mounting and combined output power. CH1 load channel only, simultaneous CH2 charging power also required.",
+        "variant_basis": "B model, separate CH1 load and CH2 battery columns"
+      },
+      "categories": [
+        "battery.charger_module",
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "0",
+        "2.25"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500040,
+      "title": "DRC-100B: charge-channel current ceiling",
+      "part": "DRC-100B",
+      "subject": "DRC-100B",
+      "manufacturer": "Mean Well",
+      "source": "DRC-100",
+      "page": 2,
+      "locator": "charge-channel current ceiling",
+      "anchor": "RATED CURRENT.*?1\\.25A",
+      "unit": "A",
+      "role": "charge_channel_current",
+      "conditions": {
+        "module_identity": "Exact DRC-100B board or housed module, matched hardware and source revision",
+        "applicability": "CH2 battery channel only; verify installed battery profile and combined channel budget",
+        "variant_basis": "B model, separate CH1 load and CH2 battery columns"
+      },
+      "categories": [
+        "battery.charger_module",
+        "conversion.module"
+      ],
+      "bounds": [
+        "0",
+        "1.25"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500041,
+      "title": "DRC-100B: total output power ceiling",
+      "part": "DRC-100B",
+      "subject": "DRC-100B",
+      "manufacturer": "Mean Well",
+      "source": "DRC-100",
+      "page": 2,
+      "locator": "total output power ceiling",
+      "anchor": "RATED POWER\\s+96\\.6W",
+      "unit": "W",
+      "role": "total_output_power",
+      "conditions": {
+        "module_identity": "Exact DRC-100B board or housed module, matched hardware and source revision",
+        "applicability": "Sum applicable simultaneous output channels, and prove all line/ambient/mounting derating. CH1 and CH2 combined.",
+        "variant_basis": "B model, separate CH1 load and CH2 battery columns"
+      },
+      "categories": [
+        "battery.charger_module",
+        "conversion.module",
+        "power.module_budget"
+      ],
+      "bounds": [
+        "0",
+        "96.6"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500042,
+      "title": "DRC-100B: configured output voltage range",
+      "part": "DRC-100B",
+      "subject": "DRC-100B",
+      "manufacturer": "Mean Well",
+      "source": "DRC-100",
+      "page": 2,
+      "locator": "configured output voltage range",
+      "anchor": "CH1:24 ~ 30V",
+      "unit": "V",
+      "role": "configured_output",
+      "conditions": {
+        "module_identity": "Exact DRC-100B board or housed module, matched hardware and source revision",
+        "applicability": "Output adjustment setpoint on specified terminals; check separate ripple and load headroom. CH1 only.",
+        "variant_basis": "B model, separate CH1 load and CH2 battery columns"
+      },
+      "categories": [
+        "battery.charger_module",
+        "conversion.module",
+        "conversion.module"
+      ],
+      "bounds": [
+        "24",
+        "30"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500043,
+      "title": "DRC-100B: non-condensing operating humidity",
+      "part": "DRC-100B",
+      "subject": "DRC-100B",
+      "manufacturer": "Mean Well",
+      "source": "DRC-100",
+      "page": 2,
+      "locator": "non-condensing operating humidity",
+      "anchor": "WORKING HUMIDITY\\s+\\d+ ~ \\d+% RH non[ -]condensing",
+      "unit": "1",
+      "role": "working_humidity",
+      "conditions": {
+        "module_identity": "Exact DRC-100B board or housed module, matched hardware and source revision",
+        "applicability": "Relative humidity fraction, non-condensing with actual installation scope",
+        "variant_basis": "B model, separate CH1 load and CH2 battery columns"
+      },
+      "categories": [
+        "battery.charger_module",
+        "conversion.module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "0.2",
+        "0.9"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500044,
+      "title": "NPB-120-24: DC input terminal range",
+      "part": "NPB-120-24",
+      "subject": "NPB-120-24",
+      "manufacturer": "Mean Well",
+      "source": "NPB-120",
+      "page": 2,
+      "locator": "DC input terminal range",
+      "anchor": "127 ~ 370VDC",
+      "unit": "V",
+      "role": "dc_input",
+      "conditions": {
+        "module_identity": "Exact NPB-120-24 board or housed module, matched hardware and source revision",
+        "applicability": "DC input only under manufacturer input note and suitable charger operating conditions",
+        "variant_basis": "Exact 24 V model column"
+      },
+      "categories": [
+        "battery.charger_module",
+        "power.module"
+      ],
+      "bounds": [
+        "127",
+        "370"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500045,
+      "title": "NPB-120-24: configured charger target range",
+      "part": "NPB-120-24",
+      "subject": "NPB-120-24",
+      "manufacturer": "Mean Well",
+      "source": "NPB-120",
+      "page": 2,
+      "locator": "configured charger target range",
+      "anchor": "21 ~ 30\\.4V",
+      "unit": "V",
+      "role": "charger_setpoint",
+      "conditions": {
+        "module_identity": "Exact NPB-120-24 board or housed module, matched hardware and source revision",
+        "applicability": "Control setting only; external pack and charge stage must independently authorize the chosen setpoint",
+        "variant_basis": "Exact 24 V model column"
+      },
+      "categories": [
+        "battery.charger_module"
+      ],
+      "bounds": [
+        "21",
+        "30.4"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500046,
+      "title": "NPB-120-24: ambient operating envelope",
+      "part": "NPB-120-24",
+      "subject": "NPB-120-24",
+      "manufacturer": "Mean Well",
+      "source": "NPB-120",
+      "page": 2,
+      "locator": "ambient operating envelope",
+      "anchor": "WORKING TEMP\\.\\s+-30 ~ \\+70℃",
+      "unit": "K",
+      "role": "ambient_operating",
+      "conditions": {
+        "module_identity": "Exact NPB-120-24 board or housed module, matched hardware and source revision",
+        "applicability": "Applicable derating curve, load and system thermal scope verified",
+        "variant_basis": "Exact 24 V model column"
+      },
+      "categories": [
+        "battery.charger_module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "243.15",
+        "343.15"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500047,
+      "title": "NPB-120-24: non-condensing operating humidity",
+      "part": "NPB-120-24",
+      "subject": "NPB-120-24",
+      "manufacturer": "Mean Well",
+      "source": "NPB-120",
+      "page": 2,
+      "locator": "non-condensing operating humidity",
+      "anchor": "WORKING HUMIDITY\\s+\\d+ ~ \\d+% RH non[ -]condensing",
+      "unit": "1",
+      "role": "working_humidity",
+      "conditions": {
+        "module_identity": "Exact NPB-120-24 board or housed module, matched hardware and source revision",
+        "applicability": "Relative humidity fraction, non-condensing with actual installation scope",
+        "variant_basis": "Exact 24 V model column"
+      },
+      "categories": [
+        "battery.charger_module",
+        "thermal.module"
+      ],
+      "bounds": [
+        "0.2",
+        "0.95"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500048,
+      "title": "Pololu-4039: motor supply at board terminals",
+      "part": "Pololu-4039",
+      "subject": "Pololu-4039",
+      "manufacturer": "Pololu",
+      "source": "4039",
+      "page": 1,
+      "locator": "motor supply at board terminals",
+      "anchor": "Minimum operating voltage: 4\\.5 V",
+      "unit": "V",
+      "role": "motor_supply",
+      "conditions": {
+        "hardware": "Exact Pololu-4039 purchased module and documented interface",
+        "applicability": "Respect board transient, thermal, wiring and voltage footnotes; confirm no lower application ceiling. Vendor excludes recommending this carrier for 48 V batteries; verify ripple and surges."
+      },
+      "categories": [
+        "motor.carrier",
+        "power.module"
+      ],
+      "bounds": [
+        "4.5",
+        "48"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500049,
+      "title": "Pololu-4039: logic control voltage domain",
+      "part": "Pololu-4039",
+      "subject": "Pololu-4039",
+      "manufacturer": "Pololu",
+      "source": "4039",
+      "page": 1,
+      "locator": "logic control voltage domain",
+      "anchor": "Maximum logic voltage: 5\\.5 V",
+      "unit": "V",
+      "role": "logic_control",
+      "conditions": {
+        "hardware": "Exact Pololu-4039 purchased module and documented interface",
+        "applicability": "Exact module control pins and reference; separate VIH/VIL noise-margin review."
+      },
+      "categories": [
+        "motor.carrier",
+        "signals.module_logic"
+      ],
+      "bounds": [
+        "1.8",
+        "5.5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500050,
+      "title": "Pololu-4039: PWM command frequency ceiling",
+      "part": "Pololu-4039",
+      "subject": "Pololu-4039",
+      "manufacturer": "Pololu",
+      "source": "4039",
+      "page": 1,
+      "locator": "PWM command frequency ceiling",
+      "anchor": "Maximum PWM frequency: 100 kHz",
+      "unit": "Hz",
+      "role": "pwm_frequency",
+      "conditions": {
+        "hardware": "Exact Pololu-4039 purchased module and documented interface",
+        "applicability": "Applicable board control mode and any reduced output at maximum PWM frequency; duty budget separate."
+      },
+      "categories": [
+        "motor.carrier",
+        "communications.module"
+      ],
+      "bounds": [
+        "0",
+        "100000"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500051,
+      "title": "Pololu-4039: published short peak motor-current ceiling",
+      "part": "Pololu-4039",
+      "subject": "Pololu-4039",
+      "manufacturer": "Pololu",
+      "source": "4039",
+      "page": 1,
+      "locator": "published short peak motor-current ceiling",
+      "anchor": "Peak output current per channel: 6\\.4 A",
+      "unit": "A",
+      "role": "short_peak_motor_current",
+      "conditions": {
+        "hardware": "Exact Pololu-4039 purchased module and documented interface",
+        "applicability": "Peak only; under one second, verified thermal initial conditions and independently justified repetition; continuous duty separate."
+      },
+      "categories": [
+        "motor.carrier_load",
+        "protection.module"
+      ],
+      "bounds": [
+        "0",
+        "6.4"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "transient"
+    },
+    {
+      "number": 500052,
+      "title": "Pololu-2878: motor supply at board terminals",
+      "part": "Pololu-2878",
+      "subject": "Pololu-2878",
+      "manufacturer": "Pololu",
+      "source": "2878",
+      "page": 1,
+      "locator": "motor supply at board terminals",
+      "anchor": "Minimum operating voltage: 7 V",
+      "unit": "V",
+      "role": "motor_supply",
+      "conditions": {
+        "hardware": "Exact Pololu-2878 purchased module and documented interface",
+        "applicability": "Respect board transient, thermal, wiring and voltage footnotes; confirm no lower application ceiling."
+      },
+      "categories": [
+        "motor.carrier",
+        "power.module"
+      ],
+      "bounds": [
+        "7",
+        "45"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500053,
+      "title": "Pololu-2878: logic control voltage domain",
+      "part": "Pololu-2878",
+      "subject": "Pololu-2878",
+      "manufacturer": "Pololu",
+      "source": "2878",
+      "page": 1,
+      "locator": "logic control voltage domain",
+      "anchor": "Maximum logic voltage: 5\\.5 V",
+      "unit": "V",
+      "role": "logic_control",
+      "conditions": {
+        "hardware": "Exact Pololu-2878 purchased module and documented interface",
+        "applicability": "Exact module control pins and reference; separate VIH/VIL noise-margin review."
+      },
+      "categories": [
+        "motor.carrier",
+        "signals.module_logic"
+      ],
+      "bounds": [
+        "2",
+        "5.5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500054,
+      "title": "Pololu-1212: motor supply at board terminals",
+      "part": "Pololu-1212",
+      "subject": "Pololu-1212",
+      "manufacturer": "Pololu",
+      "source": "1212",
+      "page": 1,
+      "locator": "motor supply at board terminals",
+      "anchor": "Minimum operating voltage: 5 V",
+      "unit": "V",
+      "role": "motor_supply",
+      "conditions": {
+        "hardware": "Exact Pololu-1212 purchased module and documented interface",
+        "applicability": "Respect board transient, thermal, wiring and voltage footnotes; confirm no lower application ceiling. Operation between 5 and 8 V reduces available output current."
+      },
+      "categories": [
+        "motor.carrier",
+        "power.module"
+      ],
+      "bounds": [
+        "5",
+        "28"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500055,
+      "title": "Pololu-1212: logic control voltage domain",
+      "part": "Pololu-1212",
+      "subject": "Pololu-1212",
+      "manufacturer": "Pololu",
+      "source": "1212",
+      "page": 1,
+      "locator": "logic control voltage domain",
+      "anchor": "Maximum logic voltage: 5\\.5 V",
+      "unit": "V",
+      "role": "logic_control",
+      "conditions": {
+        "hardware": "Exact Pololu-1212 purchased module and documented interface",
+        "applicability": "Exact module control pins and reference; separate VIH/VIL noise-margin review."
+      },
+      "categories": [
+        "motor.carrier",
+        "signals.module_logic"
+      ],
+      "bounds": [
+        "2.5",
+        "5.5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500056,
+      "title": "Pololu-1212: PWM command frequency ceiling",
+      "part": "Pololu-1212",
+      "subject": "Pololu-1212",
+      "manufacturer": "Pololu",
+      "source": "1212",
+      "page": 1,
+      "locator": "PWM command frequency ceiling",
+      "anchor": "Maximum PWM frequency: 20 kHz",
+      "unit": "Hz",
+      "role": "pwm_frequency",
+      "conditions": {
+        "hardware": "Exact Pololu-1212 purchased module and documented interface",
+        "applicability": "Applicable board control mode and any reduced output at maximum PWM frequency; duty budget separate. SLEW pin must be HIGH above 10 kHz."
+      },
+      "categories": [
+        "motor.carrier",
+        "communications.module"
+      ],
+      "bounds": [
+        "0",
+        "20000"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500057,
+      "title": "Pololu-2991: logic control voltage domain",
+      "part": "Pololu-2991",
+      "subject": "Pololu-2991",
+      "manufacturer": "Pololu",
+      "source": "2991",
+      "page": 1,
+      "locator": "logic control voltage domain",
+      "anchor": "Minimum logic voltage: 1\\.8 V",
+      "unit": "V",
+      "role": "logic_control",
+      "conditions": {
+        "hardware": "Exact Pololu-2991 purchased module and documented interface",
+        "applicability": "Exact board input and local reference; separate VIH/VIL noise-margin review."
+      },
+      "categories": [
+        "motor.carrier",
+        "signals.module_logic"
+      ],
+      "bounds": [
+        "1.8",
+        "5.5"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500058,
+      "title": "Pololu-2991: PWM command frequency ceiling",
+      "part": "Pololu-2991",
+      "subject": "Pololu-2991",
+      "manufacturer": "Pololu",
+      "source": "2991",
+      "page": 1,
+      "locator": "PWM command frequency ceiling",
+      "anchor": "Maximum PWM frequency: 100 kHz",
+      "unit": "Hz",
+      "role": "pwm_frequency",
+      "conditions": {
+        "hardware": "Exact Pololu-2991 purchased module and documented interface",
+        "applicability": "Exact board compatible PWM mode; thermal and current availability separately established."
+      },
+      "categories": [
+        "motor.carrier",
+        "communications.module"
+      ],
+      "bounds": [
+        "0",
+        "100000"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500059,
+      "title": "Pololu-2851-D24V50F5: DC input at module terminals",
+      "part": "Pololu-2851-D24V50F5",
+      "subject": "Pololu-2851-D24V50F5",
+      "manufacturer": "Pololu",
+      "source": "2851",
+      "page": 1,
+      "locator": "DC input at module terminals",
+      "anchor": "Maximum operating voltage: 38 V",
+      "unit": "V",
+      "role": "dc_input",
+      "conditions": {
+        "hardware": "Exact Pololu-2851-D24V50F5 purchased module and documented interface",
+        "applicability": "Input dropout depends on load, plus exact test/mounting and transient limits; headline minimum is necessary only. Low-voltage endpoint applies to small loads only; vendor notes about 6.2 V needed at 5 A."
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "6",
+        "38"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500060,
+      "title": "Pololu-3784-D36V28F7: DC input at module terminals",
+      "part": "Pololu-3784-D36V28F7",
+      "subject": "Pololu-3784-D36V28F7",
+      "manufacturer": "Pololu",
+      "source": "3784",
+      "page": 1,
+      "locator": "DC input at module terminals",
+      "anchor": "Maximum operating voltage: 50 V",
+      "unit": "V",
+      "role": "dc_input",
+      "conditions": {
+        "hardware": "Exact Pololu-3784-D36V28F7 purchased module and documented interface",
+        "applicability": "Input dropout depends on load, plus exact test/mounting and transient limits; headline minimum is necessary only."
+      },
+      "categories": [
+        "conversion.module",
+        "power.module"
+      ],
+      "bounds": [
+        "8",
+        "50"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500061,
+      "title": "XM430-W350-T: input terminal operating range",
+      "part": "XM430-W350-T",
+      "subject": "XM430-W350-T",
+      "manufacturer": "ROBOTIS",
+      "source": "xm430",
+      "page": 1,
+      "locator": "input terminal operating range",
+      "anchor": "Input Voltage 10\\.0 ~ 14\\.8 \\[V\\]",
+      "unit": "V",
+      "role": "input_supply",
+      "conditions": {
+        "hardware": "Exact XM430-W350-T TTL module; the W350-R interface remains separate",
+        "applicability": "Exact W350-T or R model, correct physical interface and supply condition; 12 V is recommendation only."
+      },
+      "categories": [
+        "mechanical.actuation",
+        "power.module",
+        "electromechanical"
+      ],
+      "bounds": [
+        "10",
+        "14.8"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500062,
+      "title": "XM430-W350-T: actuator ambient operating temperature",
+      "part": "XM430-W350-T",
+      "subject": "XM430-W350-T",
+      "manufacturer": "ROBOTIS",
+      "source": "xm430",
+      "page": 1,
+      "locator": "actuator ambient operating temperature",
+      "anchor": "Operating Temperature -5 ~ \\+80",
+      "unit": "K",
+      "role": "ambient",
+      "conditions": {
+        "hardware": "Exact XM430-W350-T TTL module; the W350-R interface remains separate",
+        "applicability": "Exact actuator operating context; no joint load, continuous torque or duty inference."
+      },
+      "categories": [
+        "mechanical.actuation",
+        "thermal.module"
+      ],
+      "bounds": [
+        "268.15",
+        "353.15"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500063,
+      "title": "XM430-W350-T: serial rate range screen",
+      "part": "XM430-W350-T",
+      "subject": "XM430-W350-T",
+      "manufacturer": "ROBOTIS",
+      "source": "xm430",
+      "page": 1,
+      "locator": "serial rate range screen",
+      "anchor": "Baud Rate 9,600 \\[bps\\] ~ 4\\.5 \\[Mbps\\]",
+      "unit": "Hz",
+      "role": "serial_rate",
+      "conditions": {
+        "hardware": "Exact XM430-W350-T TTL module; the W350-R interface remains separate",
+        "applicability": "Compare configured bus rate to envelope; verify actual discrete register option and correct separate TTL/RS-485 physical layer."
+      },
+      "categories": [
+        "communications.module",
+        "mechanical.actuation",
+        "electromechanical"
+      ],
+      "bounds": [
+        "9600",
+        "4500000"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500064,
+      "title": "LFP-Smart 12.8 V 100 Ah: recommended continuous discharge current",
+      "part": "Lithium-Smart",
+      "subject": "LFP-Smart-12.8-100-Rev21",
+      "manufacturer": "Victron Energy",
+      "source": "victron",
+      "page": 38,
+      "locator": "§7 Discharge, recommended continuous row 12.8 V 100 Ah column",
+      "anchor": "Recommended\\s+continuous\\s+≤50A\\s+≤100A",
+      "unit": "A",
+      "role": "pack_continuous_discharge",
+      "conditions": {
+        "configuration": "Exact LFP-Smart 12.8 V 100 Ah pack and independently verified BMS",
+        "scope": "continuous terminal draw, not transient, selected temperature and operating constraints"
+      },
+      "categories": [
+        "battery.pack_profile",
+        "power.module_budget"
+      ],
+      "bounds": [
+        "0",
+        "100"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500065,
+      "title": "LFP-Smart 12.8 V 100 Ah: recommended continuous charge current",
+      "part": "Lithium-Smart",
+      "subject": "LFP-Smart-12.8-100-Rev21",
+      "manufacturer": "Victron Energy",
+      "source": "victron",
+      "page": 38,
+      "locator": "§7 Charge, recommended current row 12.8 V 100 Ah column",
+      "anchor": "Recommended\\s+≤30A\\s+≤50A",
+      "unit": "A",
+      "role": "pack_continuous_charge",
+      "conditions": {
+        "configuration": "Exact LFP-Smart 12.8 V 100 Ah pack and independently verified BMS and charger",
+        "scope": "verified charge mode and pack temperature; compare actual regulated terminal current"
+      },
+      "categories": [
+        "battery.charger_module"
+      ],
+      "bounds": [
+        "0",
+        "50"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500066,
+      "title": "Thomson HD24-B017: dynamic axial force ceiling",
+      "part": "Electrak-HD",
+      "subject": "HD24-B017",
+      "manufacturer": "Thomson",
+      "source": "hd",
+      "page": 19,
+      "locator": "Technical Specifications, dynamic axial force ceiling",
+      "anchor": "HDxx-B017\\s+1\\.7 \\(382\\)",
+      "unit": "N",
+      "role": "dynamic_axial_force",
+      "conditions": {
+        "variant": "Verified HD24-B017 configuration and exact order options",
+        "applicability": "Dynamic axial thrust only, verified alignment and mounting path, duty/temperature envelope separately verified"
+      },
+      "categories": [
+        "mechanical.linear",
+        "mechanical.strength"
+      ],
+      "bounds": [
+        "0",
+        "1700"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500067,
+      "title": "Thomson HD24-B017: retracted static axial load ceiling",
+      "part": "Electrak-HD",
+      "subject": "HD24-B017",
+      "manufacturer": "Thomson",
+      "source": "hd",
+      "page": 19,
+      "locator": "Technical Specifications, retracted static axial load ceiling",
+      "anchor": "Max\\. static load \\(1\\)\\s+\\[kN \\(lbs\\)\\]\\s+18 \\(4050\\)",
+      "unit": "N",
+      "role": "retracted_static_axial_force",
+      "conditions": {
+        "variant": "Verified HD24-B017 configuration and exact order options",
+        "applicability": "Static axial load at fully retracted stroke, exact supported load path, with independent attachment and load-factor checks"
+      },
+      "categories": [
+        "mechanical.linear",
+        "mechanical.strength"
+      ],
+      "bounds": [
+        "0",
+        "18000"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500068,
+      "title": "Thomson HD24-B017: ordered stroke span screen",
+      "part": "Electrak-HD",
+      "subject": "HD24-B017",
+      "manufacturer": "Thomson",
+      "source": "hd",
+      "page": 19,
+      "locator": "Technical Specifications, ordered stroke span screen",
+      "anchor": "\\[mm\\]\\s+1000",
+      "unit": "m",
+      "role": "ordered_stroke",
+      "conditions": {
+        "variant": "Verified HD24-B017 configuration and exact order options",
+        "applicability": "Span check only, with 50 mm discrete ordering increments and actual mount/option compatibility verified separately"
+      },
+      "categories": [
+        "mechanical.linear",
+        "mechanical.geometry"
+      ],
+      "bounds": [
+        "0.1",
+        "1"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500069,
+      "title": "Thomson HD24-B017: full-load duty at 25 C",
+      "part": "Electrak-HD",
+      "subject": "HD24-B017",
+      "manufacturer": "Thomson",
+      "source": "hd",
+      "page": 19,
+      "locator": "Technical Specifications, full-load duty at 25 C",
+      "anchor": "Full load duty cycle @ 25 °C \\(77 °F\\)\\s+\\[%\\]\\s+25",
+      "unit": "1",
+      "role": "full_load_duty_cycle",
+      "conditions": {
+        "variant": "Verified HD24-B017 configuration and exact order options",
+        "applicability": "B017 duty at 25 degC only, cycle interval and recoveries reviewed; exclude lower-duty variants"
+      },
+      "categories": [
+        "mechanical.actuation",
+        "thermal"
+      ],
+      "bounds": [
+        "0",
+        "0.25"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500070,
+      "title": "Thomson HD24-B017: end-play ceiling",
+      "part": "Electrak-HD",
+      "subject": "HD24-B017",
+      "manufacturer": "Thomson",
+      "source": "hd",
+      "page": 19,
+      "locator": "Technical Specifications, end-play ceiling",
+      "anchor": "End play, maximum\\s+\\[mm \\(in\\)\\]\\s+1\\.2",
+      "unit": "m",
+      "role": "end_play",
+      "conditions": {
+        "variant": "Verified HD24-B017 configuration and exact order options",
+        "applicability": "Axial end-play under documented inspection context; separate system alignment and backlash"
+      },
+      "categories": [
+        "mechanical.geometry",
+        "mechanical.linear"
+      ],
+      "bounds": [
+        "0",
+        "0.0012"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500071,
+      "title": "Thomson HD24-B017: DC supply terminal range",
+      "part": "Electrak-HD",
+      "subject": "HD24-B017",
+      "manufacturer": "Thomson",
+      "source": "hd",
+      "page": 19,
+      "locator": "Technical Specifications, DC supply terminal range",
+      "anchor": "HD24 \\(24 Vdc input voltage\\)\\s+18 - 32",
+      "unit": "V",
+      "role": "hd24_dc_supply",
+      "conditions": {
+        "variant": "Verified HD24-B017 configuration and exact order options",
+        "applicability": "HD24 direct DC input; supply PWM for speed control excluded by note 5"
+      },
+      "categories": [
+        "electromechanical",
+        "power.rail"
+      ],
+      "bounds": [
+        "18",
+        "32"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500072,
+      "title": "Thomson HD24-B017: ambient operating range",
+      "part": "Electrak-HD",
+      "subject": "HD24-B017",
+      "manufacturer": "Thomson",
+      "source": "hd",
+      "page": 19,
+      "locator": "Technical Specifications, ambient operating range",
+      "anchor": "Operating temperature limits\\s+\\[°C \\(F\\)\\] - 40 – 85",
+      "unit": "K",
+      "role": "ambient_operating",
+      "conditions": {
+        "variant": "Verified HD24-B017 configuration and exact order options",
+        "applicability": "Product envelope only, exact options and load/duty derating reviewed separately"
+      },
+      "categories": [
+        "mechanical.actuation",
+        "thermal"
+      ],
+      "bounds": [
+        "233.15",
+        "358.15"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500073,
+      "title": "Glideforce LACT12-12V-20: dynamic axial force at 12 V",
+      "part": "Glideforce-LACT12",
+      "subject": "LACT12-12V-20-2312",
+      "manufacturer": "Pololu",
+      "source": "2312",
+      "page": 1,
+      "locator": "dynamic axial force at 12 V",
+      "anchor": "Max linear force @ 12V: 110 lb",
+      "unit": "N",
+      "role": "lact_dynamic_axial_force",
+      "conditions": {
+        "basis": "Rated dynamic 110 lbf at 12 V, conservatively floored to 489 N; aligned axial moving load, reviewed load path",
+        "separation": "Separate application ceiling, static hold and stall/inrush not assessed"
+      },
+      "categories": [
+        "study.retrospective",
+        "mechanical.strength"
+      ],
+      "bounds": [
+        "0",
+        "489"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "steady_state"
+    },
+    {
+      "number": 500074,
+      "title": "Glideforce LACT12-12V-20: published usable stroke screen",
+      "part": "Glideforce-LACT12",
+      "subject": "LACT12-12V-20-2312",
+      "manufacturer": "Pololu",
+      "source": "2312",
+      "page": 1,
+      "locator": "published usable stroke screen",
+      "anchor": "Actual stroke length: 11\\.81 in",
+      "unit": "m",
+      "role": "lact_actual_stroke",
+      "conditions": {
+        "basis": "Listed 11.81 inch actual stroke, not nominal 12 inches; independently approved clearance and end margins"
+      },
+      "categories": [
+        "study.retrospective",
+        "mechanical.geometry"
+      ],
+      "bounds": [
+        "0",
+        "0.299974"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "not_applicable"
+    },
+    {
+      "number": 500075,
+      "title": "Glideforce LACT12-12V-20: maximum duty fraction",
+      "part": "Glideforce-LACT12",
+      "subject": "LACT12-12V-20-2312",
+      "manufacturer": "Pololu",
+      "source": "2312",
+      "page": 1,
+      "locator": "maximum duty fraction",
+      "anchor": "Maximum duty cycle: 25",
+      "unit": "1",
+      "role": "lact_duty_fraction",
+      "conditions": {
+        "basis": "Reviewed repeating powered-motion time over a four-minute window; check continuous on-time separately"
+      },
+      "categories": [
+        "study.retrospective",
+        "mechanical.actuation",
+        "thermal.module"
+      ],
+      "bounds": [
+        "0",
+        "0.25"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "continuous"
+    },
+    {
+      "number": 500076,
+      "title": "Glideforce LACT12-12V-20: one-minute continuous on-time in the four-minute duty example",
+      "part": "Glideforce-LACT12",
+      "subject": "LACT12-12V-20-2312",
+      "manufacturer": "Pololu",
+      "source": "2312",
+      "page": 1,
+      "locator": "one-minute continuous on-time in the four-minute duty example",
+      "anchor": "one minute of continuous operation in four minutes",
+      "unit": "s",
+      "role": "lact_on_time",
+      "conditions": {
+        "basis": "Explicitly chosen conservative cycle policy from the published one-minute-in-four illustration",
+        "separation": "This is a separately authored cap for this operating cycle; does not replace the duty-fraction check"
+      },
+      "categories": [
+        "study.retrospective",
+        "mechanical.actuation",
+        "thermal.module"
+      ],
+      "bounds": [
+        "0",
+        "60"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "support": [],
+      "time_basis": "continuous"
+    }
+  ]
+}
