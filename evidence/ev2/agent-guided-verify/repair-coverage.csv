@@ -1,0 +1,90 @@
+design,scenario,family,subject,critical,expected_disposition,scope_or_reason
+actuator,normal,bms,actuator,yes,unresolved,"Exact installed BMS, programming and cell limits are undisclosed"
+actuator,normal,charge,actuator,no,unresolved,No independently reviewed application for this family in the frozen fixture
+actuator,normal,chemistry,actuator,no,unresolved,No independently reviewed application for this family in the frozen fixture
+actuator,normal,discharge,actuator,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+actuator,normal,motor,actuator,no,unresolved,No independently reviewed application for this family in the frozen fixture
+actuator,normal,pack_voltage,actuator,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+actuator,normal,protection,actuator,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+actuator,normal,rail_current,actuator,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+actuator,normal,rail_voltage,brushed.VM,yes,selected,Only exact named input-window containment
+actuator,normal,storage,actuator,no,unresolved,No independently reviewed application for this family in the frozen fixture
+actuator,normal,thermal,actuator,no,unresolved,No independently reviewed application for this family in the frozen fixture
+actuator,normal,wiring,actuator,no,unresolved,No independently reviewed application for this family in the frozen fixture
+battery_logger,normal,analog,battery_logger,no,unresolved,No independently reviewed application for this family in the frozen fixture
+battery_logger,normal,bms,battery_logger,yes,unresolved,"Exact installed BMS, programming and cell limits are undisclosed"
+battery_logger,normal,charge,battery_logger,yes,unresolved,Exact manufacturer or installed-condition evidence is missing
+battery_logger,normal,chemistry,battery_logger,yes,unresolved,Exact manufacturer or installed-condition evidence is missing
+battery_logger,normal,conversion,buck.VIN,no,selected,Only exact named input-window containment
+battery_logger,normal,discharge,battery_logger,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+battery_logger,normal,pack_voltage,battery,yes,selected,Only synthetic same-reference containment under temporary review
+battery_logger,normal,rail_current,battery_logger,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+battery_logger,normal,rail_voltage,battery_logger,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+battery_logger,normal,storage,battery_logger,no,unresolved,No independently reviewed application for this family in the frozen fixture
+battery_logger,normal,thermal,battery_logger,yes,unresolved,Exact manufacturer or installed-condition evidence is missing
+battery_logger,normal,wiring,battery_logger,yes,unresolved,Exact manufacturer or installed-condition evidence is missing
+can_node,normal,bms,can_node,yes,unresolved,"Exact installed BMS, programming and cell limits are undisclosed"
+can_node,normal,charge,can_node,no,unresolved,No independently reviewed application for this family in the frozen fixture
+can_node,normal,chemistry,can_node,no,unresolved,No independently reviewed application for this family in the frozen fixture
+can_node,normal,communications,can_node,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+can_node,normal,conversion,din.VIN,no,selected,Only exact named input-window containment
+can_node,normal,digital,can_node,no,unresolved,No independently reviewed application for this family in the frozen fixture
+can_node,normal,discharge,can_node,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+can_node,normal,pack_voltage,can_node,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+can_node,normal,rail_current,can_node,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+can_node,normal,rail_voltage,can_node,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+can_node,normal,storage,can_node,no,unresolved,No independently reviewed application for this family in the frozen fixture
+can_node,normal,thermal,can_node,no,unresolved,No independently reviewed application for this family in the frozen fixture
+can_node,normal,wiring,can_node,no,unresolved,No independently reviewed application for this family in the frozen fixture
+motor_aux,normal,bms,motor_aux,yes,unresolved,"Exact installed BMS, programming and cell limits are undisclosed"
+motor_aux,normal,charge,motor_aux,no,unresolved,No independently reviewed application for this family in the frozen fixture
+motor_aux,normal,chemistry,motor_aux,no,unresolved,No independently reviewed application for this family in the frozen fixture
+motor_aux,normal,conversion,motor_aux,no,unresolved,No independently reviewed application for this family in the frozen fixture
+motor_aux,normal,discharge,motor_aux,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+motor_aux,normal,motor,motor_aux,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+motor_aux,normal,pack_voltage,motor_aux,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+motor_aux,normal,rail_current,motor_aux,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+motor_aux,normal,rail_voltage,bridge.VPWR_SS,yes,selected,Only exact named input-window containment
+motor_aux,normal,storage,motor_aux,no,unresolved,No independently reviewed application for this family in the frozen fixture
+motor_aux,normal,thermal,motor_aux,no,unresolved,No independently reviewed application for this family in the frozen fixture
+motor_aux,normal,wiring,motor_aux,no,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,bms,protected_can,yes,unresolved,"Exact installed BMS, programming and cell limits are undisclosed"
+protected_can,normal,charge,protected_can,no,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,chemistry,protected_can,no,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,communications,protected_can,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,conversion,protected_can,no,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,digital,protected_can,no,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,discharge,protected_can,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,pack_voltage,protected_can,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,protection,protected_can,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,rail_current,protected_can,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,rail_voltage,efuse.VIN,yes,selected,Only exact named input-window containment
+protected_can,normal,storage,protected_can,no,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,thermal,protected_can,no,unresolved,No independently reviewed application for this family in the frozen fixture
+protected_can,normal,wiring,protected_can,no,unresolved,No independently reviewed application for this family in the frozen fixture
+redundant_supply,normal,conversion,redundant_supply,no,unresolved,No independently reviewed application for this family in the frozen fixture
+redundant_supply,normal,digital,redundant_supply,no,unresolved,No independently reviewed application for this family in the frozen fixture
+redundant_supply,normal,rail_current,redundant_supply,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+redundant_supply,normal,rail_voltage,redundancy.VIN,yes,selected,Only exact named input-window containment
+redundant_supply,normal,redundancy,redundant_supply,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+redundant_supply,normal,reverse,redundant_supply,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+redundant_supply,normal,thermal,redundant_supply,no,unresolved,No independently reviewed application for this family in the frozen fixture
+redundant_supply,normal,wiring,redundant_supply,no,unresolved,No independently reviewed application for this family in the frozen fixture
+redundant_supply,normal,bms,redundant_supply,no,excluded,Two external DC sources with no battery or charging path in the declared control architecture
+redundant_supply,normal,charge,redundant_supply,no,excluded,Two external DC sources with no battery or charging path in the declared control architecture
+redundant_supply,normal,chemistry,redundant_supply,no,excluded,Two external DC sources with no battery or charging path in the declared control architecture
+redundant_supply,normal,discharge,redundant_supply,no,excluded,Two external DC sources with no battery or charging path in the declared control architecture
+redundant_supply,normal,pack_voltage,redundant_supply,no,excluded,Two external DC sources with no battery or charging path in the declared control architecture
+redundant_supply,normal,storage,redundant_supply,no,excluded,Two external DC sources with no battery or charging path in the declared control architecture
+stepper_stage,normal,bms,stepper_stage,yes,unresolved,"Exact installed BMS, programming and cell limits are undisclosed"
+stepper_stage,normal,charge,stepper_stage,no,unresolved,No independently reviewed application for this family in the frozen fixture
+stepper_stage,normal,chemistry,stepper_stage,no,unresolved,No independently reviewed application for this family in the frozen fixture
+stepper_stage,normal,conversion,stepper_stage,no,unresolved,No independently reviewed application for this family in the frozen fixture
+stepper_stage,normal,discharge,stepper_stage,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+stepper_stage,normal,motor,stepper_stage,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+stepper_stage,normal,pack_voltage,stepper_stage,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+stepper_stage,normal,rail_current,stepper_stage,yes,unresolved,No independently reviewed application for this family in the frozen fixture
+stepper_stage,normal,rail_voltage,stepper.VS,yes,selected,Only exact named input-window containment
+stepper_stage,normal,storage,stepper_stage,no,unresolved,No independently reviewed application for this family in the frozen fixture
+stepper_stage,normal,thermal,stepper_stage,no,unresolved,No independently reviewed application for this family in the frozen fixture
+stepper_stage,normal,wiring,stepper_stage,no,unresolved,No independently reviewed application for this family in the frozen fixture
