@@ -1,0 +1,714 @@
+{
+  "designs": {
+    "actuator": {
+      "candidate_critical_missing": [
+        "bms",
+        "protection"
+      ],
+      "candidate_hits": {
+        "EOM-R-200001@1": "rail_voltage",
+        "EOM-R-200002@1": "rail_current",
+        "EOM-R-200009@1": "pack_voltage",
+        "EOM-R-200010@1": "discharge",
+        "EOM-R-200015@1": "thermal"
+      },
+      "candidate_missing": [
+        "bms",
+        "charge",
+        "chemistry",
+        "motor",
+        "protection",
+        "storage",
+        "wiring"
+      ],
+      "category_critical_missing": [],
+      "category_hits": {
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "discharge": [
+          "battery.discharge"
+        ],
+        "motor": [
+          "motor"
+        ],
+        "pack_voltage": [
+          "battery.voltage"
+        ],
+        "protection": [
+          "protection"
+        ],
+        "rail_current": [
+          "power.rail"
+        ],
+        "rail_voltage": [
+          "power.rail"
+        ],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [
+          "thermal"
+        ],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "category_missing": [],
+      "elapsed_ms": 3.428,
+      "first_text_cards": 0,
+      "irrelevant_pins": [
+        "EOM-R-200003@1",
+        "EOM-R-200004@1",
+        "EOM-R-200005@1",
+        "EOM-R-200006@1",
+        "EOM-R-200011@1",
+        "EOM-R-200012@1",
+        "EOM-R-200013@1",
+        "EOM-R-300010@1"
+      ],
+      "query_calls": 27,
+      "reported_missing_coverage": {
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "discharge": [],
+        "motor": [
+          "motor"
+        ],
+        "pack_voltage": [],
+        "protection": [],
+        "rail_current": [],
+        "rail_voltage": [],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "response_bytes": 27554
+    },
+    "battery_logger": {
+      "candidate_critical_missing": [
+        "bms",
+        "charge",
+        "chemistry",
+        "wiring"
+      ],
+      "candidate_hits": {
+        "EOM-R-200001@1": "rail_voltage",
+        "EOM-R-200002@1": "rail_current",
+        "EOM-R-200009@1": "pack_voltage",
+        "EOM-R-200010@1": "discharge",
+        "EOM-R-200014@1": "conversion",
+        "EOM-R-200015@1": "thermal",
+        "EOM-R-300001@1": "analog",
+        "EOM-R-300002@1": "analog",
+        "EOM-R-300003@1": "analog",
+        "EOM-R-300004@1": "analog"
+      },
+      "candidate_missing": [
+        "bms",
+        "charge",
+        "chemistry",
+        "storage",
+        "wiring"
+      ],
+      "category_critical_missing": [],
+      "category_hits": {
+        "analog": [
+          "signals.analog"
+        ],
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "conversion": [
+          "conversion"
+        ],
+        "discharge": [
+          "battery.discharge"
+        ],
+        "pack_voltage": [
+          "battery.voltage"
+        ],
+        "rail_current": [
+          "power.rail"
+        ],
+        "rail_voltage": [
+          "power.rail"
+        ],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [
+          "thermal"
+        ],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "category_missing": [],
+      "elapsed_ms": 1.576,
+      "first_text_cards": 0,
+      "irrelevant_pins": [
+        "EOM-R-200003@1",
+        "EOM-R-200004@1",
+        "EOM-R-200005@1",
+        "EOM-R-200006@1",
+        "EOM-R-200007@1",
+        "EOM-R-200008@1",
+        "EOM-R-300010@1"
+      ],
+      "query_calls": 31,
+      "reported_missing_coverage": {
+        "analog": [],
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "conversion": [],
+        "discharge": [],
+        "pack_voltage": [],
+        "rail_current": [],
+        "rail_voltage": [],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "response_bytes": 30051
+    },
+    "can_node": {
+      "candidate_critical_missing": [
+        "bms",
+        "communications"
+      ],
+      "candidate_hits": {
+        "EOM-R-200001@1": "rail_voltage",
+        "EOM-R-200002@1": "rail_current",
+        "EOM-R-200009@1": "pack_voltage",
+        "EOM-R-200010@1": "discharge",
+        "EOM-R-200014@1": "conversion",
+        "EOM-R-200015@1": "thermal",
+        "EOM-R-300005@1": "digital",
+        "EOM-R-300006@1": "digital",
+        "EOM-R-300007@1": "digital"
+      },
+      "candidate_missing": [
+        "bms",
+        "charge",
+        "chemistry",
+        "communications",
+        "storage",
+        "wiring"
+      ],
+      "category_critical_missing": [],
+      "category_hits": {
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "communications": [
+          "communications"
+        ],
+        "conversion": [
+          "conversion"
+        ],
+        "digital": [
+          "signals.digital"
+        ],
+        "discharge": [
+          "battery.discharge"
+        ],
+        "pack_voltage": [
+          "battery.voltage"
+        ],
+        "rail_current": [
+          "power.rail"
+        ],
+        "rail_voltage": [
+          "power.rail"
+        ],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [
+          "thermal"
+        ],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "category_missing": [],
+      "elapsed_ms": 1.118,
+      "first_text_cards": 0,
+      "irrelevant_pins": [
+        "EOM-R-200003@1",
+        "EOM-R-200004@1",
+        "EOM-R-200005@1",
+        "EOM-R-200006@1",
+        "EOM-R-200007@1",
+        "EOM-R-200008@1",
+        "EOM-R-300010@1"
+      ],
+      "query_calls": 31,
+      "reported_missing_coverage": {
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "communications": [
+          "communications"
+        ],
+        "conversion": [],
+        "digital": [],
+        "discharge": [],
+        "pack_voltage": [],
+        "rail_current": [],
+        "rail_voltage": [],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "response_bytes": 29690
+    },
+    "motor_aux": {
+      "candidate_critical_missing": [
+        "bms",
+        "motor"
+      ],
+      "candidate_hits": {
+        "EOM-R-200001@1": "rail_voltage",
+        "EOM-R-200002@1": "rail_current",
+        "EOM-R-200009@1": "pack_voltage",
+        "EOM-R-200010@1": "discharge",
+        "EOM-R-200014@1": "conversion",
+        "EOM-R-200015@1": "thermal"
+      },
+      "candidate_missing": [
+        "bms",
+        "charge",
+        "chemistry",
+        "motor",
+        "storage",
+        "wiring"
+      ],
+      "category_critical_missing": [],
+      "category_hits": {
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "conversion": [
+          "conversion"
+        ],
+        "discharge": [
+          "battery.discharge"
+        ],
+        "motor": [
+          "motor"
+        ],
+        "pack_voltage": [
+          "battery.voltage"
+        ],
+        "rail_current": [
+          "power.rail"
+        ],
+        "rail_voltage": [
+          "power.rail"
+        ],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [
+          "thermal"
+        ],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "category_missing": [],
+      "elapsed_ms": 1.771,
+      "first_text_cards": 0,
+      "irrelevant_pins": [
+        "EOM-R-200003@1",
+        "EOM-R-200004@1",
+        "EOM-R-200005@1",
+        "EOM-R-200006@1",
+        "EOM-R-200007@1",
+        "EOM-R-200008@1",
+        "EOM-R-300010@1"
+      ],
+      "query_calls": 27,
+      "reported_missing_coverage": {
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "conversion": [],
+        "discharge": [],
+        "motor": [
+          "motor"
+        ],
+        "pack_voltage": [],
+        "rail_current": [],
+        "rail_voltage": [],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "response_bytes": 25116
+    },
+    "protected_can": {
+      "candidate_critical_missing": [
+        "bms",
+        "communications",
+        "protection"
+      ],
+      "candidate_hits": {
+        "EOM-R-200001@1": "rail_voltage",
+        "EOM-R-200002@1": "rail_current",
+        "EOM-R-200009@1": "pack_voltage",
+        "EOM-R-200010@1": "discharge",
+        "EOM-R-200014@1": "conversion",
+        "EOM-R-200015@1": "thermal",
+        "EOM-R-300005@1": "digital",
+        "EOM-R-300006@1": "digital",
+        "EOM-R-300007@1": "digital"
+      },
+      "candidate_missing": [
+        "bms",
+        "charge",
+        "chemistry",
+        "communications",
+        "protection",
+        "storage",
+        "wiring"
+      ],
+      "category_critical_missing": [],
+      "category_hits": {
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "communications": [
+          "communications"
+        ],
+        "conversion": [
+          "conversion"
+        ],
+        "digital": [
+          "signals.digital"
+        ],
+        "discharge": [
+          "battery.discharge"
+        ],
+        "pack_voltage": [
+          "battery.voltage"
+        ],
+        "protection": [
+          "protection"
+        ],
+        "rail_current": [
+          "power.rail"
+        ],
+        "rail_voltage": [
+          "power.rail"
+        ],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [
+          "thermal"
+        ],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "category_missing": [],
+      "elapsed_ms": 2.136,
+      "first_text_cards": 0,
+      "irrelevant_pins": [
+        "EOM-R-200003@1",
+        "EOM-R-200004@1",
+        "EOM-R-200005@1",
+        "EOM-R-200006@1",
+        "EOM-R-200007@1",
+        "EOM-R-200008@1",
+        "EOM-R-200011@1",
+        "EOM-R-200012@1",
+        "EOM-R-200013@1",
+        "EOM-R-300010@1"
+      ],
+      "query_calls": 35,
+      "reported_missing_coverage": {
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "communications": [
+          "communications"
+        ],
+        "conversion": [],
+        "digital": [],
+        "discharge": [],
+        "pack_voltage": [],
+        "protection": [],
+        "rail_current": [],
+        "rail_voltage": [],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "response_bytes": 36951
+    },
+    "redundant_supply": {
+      "candidate_critical_missing": [
+        "redundancy"
+      ],
+      "candidate_hits": {
+        "EOM-R-200001@1": "rail_voltage",
+        "EOM-R-200002@1": "rail_current",
+        "EOM-R-200003@1": "reverse",
+        "EOM-R-200004@1": "reverse",
+        "EOM-R-200005@1": "reverse",
+        "EOM-R-200006@1": "reverse",
+        "EOM-R-200014@1": "conversion",
+        "EOM-R-200015@1": "thermal",
+        "EOM-R-300005@1": "digital",
+        "EOM-R-300006@1": "digital",
+        "EOM-R-300007@1": "digital"
+      },
+      "candidate_missing": [
+        "redundancy",
+        "wiring"
+      ],
+      "category_critical_missing": [],
+      "category_hits": {
+        "conversion": [
+          "conversion"
+        ],
+        "digital": [
+          "signals.digital"
+        ],
+        "rail_current": [
+          "power.rail"
+        ],
+        "rail_voltage": [
+          "power.rail"
+        ],
+        "redundancy": [
+          "power.merge"
+        ],
+        "reverse": [
+          "power.reverse"
+        ],
+        "thermal": [
+          "thermal"
+        ],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "category_missing": [],
+      "elapsed_ms": 3.863,
+      "first_text_cards": 0,
+      "irrelevant_pins": [
+        "EOM-R-200007@1",
+        "EOM-R-200008@1",
+        "EOM-R-300010@1"
+      ],
+      "query_calls": 24,
+      "reported_missing_coverage": {
+        "conversion": [],
+        "digital": [],
+        "rail_current": [],
+        "rail_voltage": [],
+        "redundancy": [],
+        "reverse": [],
+        "thermal": [],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "response_bytes": 27988
+    },
+    "stepper_stage": {
+      "candidate_critical_missing": [
+        "bms",
+        "motor"
+      ],
+      "candidate_hits": {
+        "EOM-R-200001@1": "rail_voltage",
+        "EOM-R-200002@1": "rail_current",
+        "EOM-R-200009@1": "pack_voltage",
+        "EOM-R-200010@1": "discharge",
+        "EOM-R-200014@1": "conversion",
+        "EOM-R-200015@1": "thermal"
+      },
+      "candidate_missing": [
+        "bms",
+        "charge",
+        "chemistry",
+        "motor",
+        "storage",
+        "wiring"
+      ],
+      "category_critical_missing": [],
+      "category_hits": {
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "conversion": [
+          "conversion"
+        ],
+        "discharge": [
+          "battery.discharge"
+        ],
+        "motor": [
+          "motor"
+        ],
+        "pack_voltage": [
+          "battery.voltage"
+        ],
+        "rail_current": [
+          "power.rail"
+        ],
+        "rail_voltage": [
+          "power.rail"
+        ],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [
+          "thermal"
+        ],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "category_missing": [],
+      "elapsed_ms": 1.149,
+      "first_text_cards": 0,
+      "irrelevant_pins": [
+        "EOM-R-200003@1",
+        "EOM-R-200004@1",
+        "EOM-R-200005@1",
+        "EOM-R-200006@1",
+        "EOM-R-200007@1",
+        "EOM-R-200008@1",
+        "EOM-R-300010@1"
+      ],
+      "query_calls": 27,
+      "reported_missing_coverage": {
+        "bms": [
+          "battery.bms"
+        ],
+        "charge": [
+          "battery.charge"
+        ],
+        "chemistry": [
+          "battery.chemistry"
+        ],
+        "conversion": [],
+        "discharge": [],
+        "motor": [
+          "motor"
+        ],
+        "pack_voltage": [],
+        "rail_current": [],
+        "rail_voltage": [],
+        "storage": [
+          "battery.storage"
+        ],
+        "thermal": [],
+        "wiring": [
+          "battery.wiring"
+        ]
+      },
+      "response_bytes": 25116
+    }
+  },
+  "median_ms": 0.014,
+  "p95_ms": 0.239,
+  "power_descendants": 9,
+  "power_exact": 0,
+  "queries": 204,
+  "response_bytes": 208333
+}

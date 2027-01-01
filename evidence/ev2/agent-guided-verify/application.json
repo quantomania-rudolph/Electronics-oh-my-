@@ -1,0 +1,193 @@
+{
+  "profiles": {
+    "actuator": {
+      "cases": {
+        "boundary": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "gold": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "missing": {
+          "outcome": "UNKNOWN",
+          "reason": "rule_binding_unresolved"
+        },
+        "poison": {
+          "outcome": "FAIL",
+          "reason": "VIOLATION_PROVED"
+        }
+      },
+      "wall_s": 0.826
+    },
+    "battery_logger": {
+      "cases": {
+        "artifact": {
+          "outcome": "UNKNOWN",
+          "reason": "record_source_unverified"
+        },
+        "boundary": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "gold": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "lineage": {
+          "outcome": "UNKNOWN",
+          "reason": "rule_binding_unresolved"
+        },
+        "missing": {
+          "outcome": "UNKNOWN",
+          "reason": "rule_binding_unresolved"
+        },
+        "poison": {
+          "outcome": "FAIL",
+          "reason": "VIOLATION_PROVED"
+        },
+        "role": {
+          "outcome": "UNKNOWN",
+          "reason": "rule_binding_unresolved"
+        },
+        "stale": {
+          "outcome": "UNKNOWN",
+          "reason": "guided_application_approval_missing_or_stale"
+        },
+        "variant": {
+          "outcome": "UNKNOWN",
+          "reason": "rule_binding_unresolved"
+        }
+      },
+      "wall_s": 1.769
+    },
+    "can_node": {
+      "cases": {
+        "boundary": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "gold": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "missing": {
+          "outcome": "UNKNOWN",
+          "reason": "rule_binding_unresolved"
+        },
+        "poison": {
+          "outcome": "FAIL",
+          "reason": "VIOLATION_PROVED"
+        }
+      },
+      "wall_s": 0.464
+    },
+    "motor_aux": {
+      "cases": {
+        "boundary": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "gold": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "missing": {
+          "outcome": "UNKNOWN",
+          "reason": "rule_binding_unresolved"
+        },
+        "poison": {
+          "outcome": "FAIL",
+          "reason": "VIOLATION_PROVED"
+        }
+      },
+      "wall_s": 0.448
+    },
+    "protected_can": {
+      "cases": {
+        "boundary": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "gold": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "missing": {
+          "outcome": "UNKNOWN",
+          "reason": "rule_binding_unresolved"
+        },
+        "poison": {
+          "outcome": "FAIL",
+          "reason": "VIOLATION_PROVED"
+        }
+      },
+      "wall_s": 0.727
+    },
+    "redundant_supply": {
+      "cases": {
+        "boundary": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "gold": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "missing": {
+          "outcome": "UNKNOWN",
+          "reason": "rule_binding_unresolved"
+        },
+        "poison": {
+          "outcome": "FAIL",
+          "reason": "VIOLATION_PROVED"
+        }
+      },
+      "wall_s": 0.655
+    },
+    "stepper_stage": {
+      "cases": {
+        "boundary": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "gold": {
+          "outcome": "PASS",
+          "reason": "INCLUSION_PROVED"
+        },
+        "missing": {
+          "outcome": "UNKNOWN",
+          "reason": "rule_binding_unresolved"
+        },
+        "poison": {
+          "outcome": "FAIL",
+          "reason": "VIOLATION_PROVED"
+        }
+      },
+      "wall_s": 0.537
+    }
+  },
+  "shipped_battery_rule": {
+    "condition": {
+      "outcome": "N/A",
+      "reason": "guard_false:power_basis"
+    },
+    "gold": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "missing": {
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    },
+    "poison": {
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "shipped": {
+      "outcome": "UNKNOWN",
+      "reason": "record_candidate"
+    }
+  }
+}

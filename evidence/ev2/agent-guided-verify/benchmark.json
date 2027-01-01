@@ -1,0 +1,62 @@
+{
+  "dataset": "synthetic",
+  "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "measurements": [
+    {
+      "records": 1000,
+      "database_bytes": 1138688,
+      "build_ms": 72.934,
+      "process_cold_ms": {
+        "p50": 64.378,
+        "p95": 72.726
+      },
+      "warm_ms": {
+        "exact": {
+          "p50": 0.011,
+          "p95": 0.022
+        },
+        "facet": {
+          "p50": 0.079,
+          "p95": 0.198
+        },
+        "text_selective": {
+          "p50": 0.03,
+          "p95": 0.15
+        },
+        "text_broad": {
+          "p50": 0.25,
+          "p95": 0.579
+        }
+      }
+    },
+    {
+      "records": 10000,
+      "database_bytes": 10186752,
+      "build_ms": 419.441,
+      "process_cold_ms": {
+        "p50": 104.007,
+        "p95": 148.267
+      },
+      "warm_ms": {
+        "exact": {
+          "p50": 0.014,
+          "p95": 0.528
+        },
+        "facet": {
+          "p50": 0.15,
+          "p95": 0.674
+        },
+        "text_selective": {
+          "p50": 0.039,
+          "p95": 0.509
+        },
+        "text_broad": {
+          "p50": 4.89,
+          "p95": 9.263
+        }
+      }
+    }
+  ]
+}
