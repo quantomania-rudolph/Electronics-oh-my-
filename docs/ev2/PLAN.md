@@ -1,4 +1,7 @@
 # EV2 — automatic invariant library: three-phase execution plan
+
+**January 1 revision.** [Agent-guided Phase 1](AGENT-GUIDED-V1.md) governs current implementation, role sequencing and acceptance. This packet records the earlier automatic-binding scope. Its Phase 1 gate remains HOLD.
+
 Status: founder approved for Dot-coordinated implementation; checkpoints remain mandatory. December 31, 2026. Work only in Electronics Oh My; no roofing simulation code. Five roles maximum (four Codex workers plus lead ChatGPT overseer); reuse sessions, Sol only, no Astra. All implementation, source acquisition, fixtures, test execution, fixes and PR preparation are performed by Dot's Codex sessions; lead ChatGPT is exclusively overseer and does not implement or author fixtures. EV2.5 ngspice, EV3 extraction automation, EV4 large external corpus and EV5 final adversarial program remain later tracks. No hardware qualification claim.
 
 ## Mandatory reading / reuse first
