@@ -1,0 +1,240 @@
+{
+  "schema": "ev1-motion-fixture-authoring-1",
+  "family": "A5",
+  "design": "Separate redundant feeder and failover branches",
+  "domain": "distribution",
+  "source_pin": {
+    "bytes": 584289,
+    "sha256": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439"
+  },
+  "fixture_scope": "Partial authored bench model with a verified supplier input rating.",
+  "components": {
+    "device": [
+      "DR-RDN20",
+      "DR-RDN20"
+    ],
+    "primary": [
+      "fixture.primary",
+      "fixture"
+    ],
+    "backup": [
+      "fixture.backup",
+      "fixture"
+    ],
+    "load": [
+      "fixture.load",
+      "fixture"
+    ]
+  },
+  "facts": [
+    {
+      "id": "rating.in",
+      "source": "DR-RDN20-SPEC.PDF",
+      "component": "device",
+      "bounds": [
+        "21",
+        "28"
+      ],
+      "rating": "recommended",
+      "property": "input_voltage",
+      "kind": "absolute",
+      "locator": "p. 1 specification table, INPUT VOLTAGE RANGE",
+      "conditions": "Per input; separate feeders and no sharing model."
+    }
+  ],
+  "unbound_evidence": [],
+  "supply_ports": {
+    "primary.pos": [
+      "source",
+      "primary.neg"
+    ],
+    "backup.pos": [
+      "source",
+      "backup.neg"
+    ],
+    "device.in_a": [
+      "load",
+      "device.ret_a"
+    ],
+    "device.in_b": [
+      "load",
+      "device.ret_b"
+    ],
+    "device.out": [
+      "source",
+      "device.ret_out"
+    ],
+    "load.pos": [
+      "load",
+      "load.neg"
+    ]
+  },
+  "nets": [
+    {
+      "id": "feed_a",
+      "ports": [
+        "primary.pos",
+        "device.in_a"
+      ],
+      "scenarios": [
+        "active"
+      ],
+      "signal": false
+    },
+    {
+      "id": "return_a",
+      "ports": [
+        "primary.neg",
+        "device.ret_a"
+      ],
+      "scenarios": [
+        "active"
+      ],
+      "signal": false
+    },
+    {
+      "id": "feed_b",
+      "ports": [
+        "backup.pos",
+        "device.in_b"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "return_b",
+      "ports": [
+        "backup.neg",
+        "device.ret_b"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "output",
+      "ports": [
+        "device.out",
+        "load.pos"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "output_return",
+      "ports": [
+        "device.ret_out",
+        "load.neg"
+      ],
+      "scenarios": null,
+      "signal": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "selected_feeder",
+      "reads": {
+        "i": "demand"
+      },
+      "writes": "selected_input",
+      "unit": "V",
+      "adapter": "identity",
+      "revision": 1,
+      "guard": null
+    },
+    {
+      "id": "full_branch_budget",
+      "reads": {
+        "i": "load_current"
+      },
+      "writes": "single_feeder_capacity_needed",
+      "unit": "A",
+      "adapter": "identity",
+      "revision": 1,
+      "guard": null
+    }
+  ],
+  "cases": {
+    "gold": {
+      "voltage": "24",
+      "scenarios": {
+        "active": {
+          "status": "PASS",
+          "diagnostic": "INCLUSION_PROVED",
+          "outputs": {
+            "selected_input": [
+              "24",
+              "24"
+            ],
+            "single_feeder_capacity_needed": [
+              "4",
+              "4"
+            ]
+          },
+          "gate": "BLOCKED"
+        },
+        "failover": {
+          "status": "PASS",
+          "diagnostic": "INCLUSION_PROVED",
+          "outputs": {
+            "selected_input": [
+              "24",
+              "24"
+            ],
+            "single_feeder_capacity_needed": [
+              "4",
+              "4"
+            ]
+          },
+          "gate": "BLOCKED"
+        }
+      }
+    },
+    "poison": {
+      "voltage": "24",
+      "scenarios": {
+        "active": {
+          "status": "REJECTED",
+          "diagnostic": "PORT_UNCONNECTED",
+          "outputs": {},
+          "gate": "BLOCKED",
+          "stage": "B2",
+          "path": "ports.backup.pos.active"
+        },
+        "failover": {
+          "status": "REJECTED",
+          "diagnostic": "PORT_UNCONNECTED",
+          "outputs": {},
+          "gate": "BLOCKED",
+          "stage": "B2",
+          "path": "ports.backup.pos.active"
+        }
+      },
+      "drop_net": "feed_b"
+    }
+  },
+  "conditions_and_limits": [
+    "Primary branch is absent in failover. Both documented input paths are present in active mode.",
+    "Each feeder is budgeted for the full authored 4 A. No equal-sharing or module output-voltage bound is inferred."
+  ],
+  "interchange": {
+    "status": "BLOCKED_B6_API_UNAVAILABLE",
+    "payloads": [
+      "registry",
+      "component_graph",
+      "dependency_graph",
+      "adapters",
+      "declared_checks"
+    ],
+    "adapter_version": 1,
+    "reviewed_override": null
+  },
+  "expected_trace": {
+    "voltage_check": [
+      "q.demand",
+      "q.rating.in"
+    ],
+    "net_evidence": "provisional authored incidence",
+    "override": null,
+    "qualification": "not_evaluated"
+  }
+}

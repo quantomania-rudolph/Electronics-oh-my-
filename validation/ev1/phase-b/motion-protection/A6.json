@@ -1,0 +1,194 @@
+{
+  "schema": "ev1-motion-fixture-authoring-1",
+  "family": "A6",
+  "design": "Low-voltage eFuse branch with monitor tap",
+  "domain": "protection/logic",
+  "source_pin": {
+    "bytes": 5316794,
+    "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4"
+  },
+  "fixture_scope": "Partial authored bench model with a verified supplier input rating.",
+  "components": {
+    "device": [
+      "TPS259470L",
+      "TPS259470LRPWR"
+    ],
+    "supply": [
+      "fixture.supply",
+      "fixture"
+    ],
+    "logic": [
+      "fixture.logic",
+      "fixture"
+    ],
+    "monitor": [
+      "fixture.monitor",
+      "fixture"
+    ]
+  },
+  "facts": [
+    {
+      "id": "rating.in",
+      "source": "tps25947.pdf",
+      "component": "device",
+      "bounds": [
+        "2.7",
+        "23"
+      ],
+      "rating": "recommended",
+      "property": "input_voltage",
+      "kind": "absolute",
+      "locator": "p. 8 \u00a76.3 VIN and note 1; p. 4 variant table",
+      "conditions": "TPS259470L non-clamp input window."
+    }
+  ],
+  "unbound_evidence": [
+    {
+      "id": "mfr110.derating",
+      "part": "MF-R110",
+      "reason": "Flagged PDF skipped. Exact hold/trip and ambient derating needed before creating a PPTC-backed test."
+    }
+  ],
+  "supply_ports": {
+    "supply.pos": [
+      "source",
+      "supply.neg"
+    ],
+    "device.in": [
+      "load",
+      "device.gnd"
+    ],
+    "device.out": [
+      "source",
+      "device.gnd"
+    ],
+    "logic.pos": [
+      "load",
+      "logic.neg"
+    ],
+    "monitor.pos": [
+      "load",
+      "monitor.neg"
+    ]
+  },
+  "nets": [
+    {
+      "id": "input",
+      "ports": [
+        "supply.pos",
+        "device.in"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "protected",
+      "ports": [
+        "device.out",
+        "logic.pos",
+        "monitor.pos"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "return",
+      "ports": [
+        "supply.neg",
+        "device.gnd",
+        "logic.neg",
+        "monitor.neg"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "fault",
+      "ports": [
+        "device.flt",
+        "monitor.flt"
+      ],
+      "scenarios": null,
+      "signal": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "branch_current",
+      "reads": {
+        "logic": "logic_current",
+        "monitor": "monitor_current"
+      },
+      "writes": "combined_current",
+      "unit": "A",
+      "adapter": "current_sum",
+      "revision": 1,
+      "guard": null
+    }
+  ],
+  "cases": {
+    "gold": {
+      "voltage": "12",
+      "scenarios": {
+        "normal": {
+          "status": "PASS",
+          "diagnostic": "INCLUSION_PROVED",
+          "outputs": {
+            "combined_current": [
+              "3/10",
+              "3/10"
+            ]
+          },
+          "gate": "BLOCKED"
+        }
+      }
+    },
+    "poison": {
+      "voltage": "24",
+      "scenarios": {
+        "normal": {
+          "status": "FAIL",
+          "diagnostic": "VIOLATION_PROVED",
+          "outputs": {
+            "combined_current": [
+              "3/10",
+              "3/10"
+            ]
+          },
+          "gate": "BLOCKED"
+        }
+      }
+    }
+  },
+  "conditions_and_limits": [
+    "MF-R110 is explicitly unavailable. No hold, trip or derating value is asserted.",
+    "Alternate TPS259470L latch-off, non-clamp variant. At 12 V the input window check includes the point; 24 V is outside it.",
+    "Simultaneous authored loads 0.25 and 0.05 A sum to 0.30 A. This checks neither a programmed current limit nor thermal performance."
+  ],
+  "interchange": {
+    "status": "BLOCKED_B6_API_UNAVAILABLE",
+    "payloads": [
+      "registry",
+      "component_graph",
+      "dependency_graph",
+      "adapters",
+      "declared_checks"
+    ],
+    "adapter_version": 1,
+    "reviewed_override": null
+  },
+  "expected_trace": {
+    "voltage_check": [
+      "q.demand",
+      "q.rating.in"
+    ],
+    "net_evidence": "provisional authored incidence",
+    "override": null,
+    "qualification": "not_evaluated"
+  },
+  "external_settings": {
+    "protection_variant": "latch_off",
+    "clamp_variant": false,
+    "current_limit": "unbound"
+  }
+}

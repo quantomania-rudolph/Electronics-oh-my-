@@ -1,0 +1,225 @@
+{
+  "schema": "ev1-motion-fixture-authoring-1",
+  "family": "A2",
+  "design": "Stepper with independent phase windings",
+  "domain": "motion",
+  "source_pin": {
+    "bytes": 593558,
+    "sha256": "b1fd1d7e1b993fc00552d10202bfdbc354ec6029827d1c2101bd35ed01df3455"
+  },
+  "fixture_scope": "Partial authored bench model with a verified supplier input rating.",
+  "components": {
+    "device": [
+      "STSPIN820",
+      "STSPIN820"
+    ],
+    "supply": [
+      "fixture.supply",
+      "fixture"
+    ],
+    "phase_a": [
+      "fixture.phase_a",
+      "fixture"
+    ],
+    "phase_b": [
+      "fixture.phase_b",
+      "fixture"
+    ],
+    "controller": [
+      "fixture.controller",
+      "fixture"
+    ]
+  },
+  "facts": [
+    {
+      "id": "rating.in",
+      "source": "STSPIN820.pdf",
+      "component": "device",
+      "bounds": [
+        "7",
+        "45"
+      ],
+      "rating": "recommended",
+      "property": "input_voltage",
+      "kind": "absolute",
+      "locator": "p. 6 \u00a72.2 Table 2 VS",
+      "conditions": "Recommended VS to supply ground; phase RMS is separate."
+    }
+  ],
+  "unbound_evidence": [
+    {
+      "id": "carrier.2879",
+      "part": "Pololu2879",
+      "reason": "No pinned board-level evidence."
+    }
+  ],
+  "supply_ports": {
+    "supply.pos": [
+      "source",
+      "supply.neg"
+    ],
+    "device.vs": [
+      "load",
+      "device.gnd"
+    ]
+  },
+  "nets": [
+    {
+      "id": "supply",
+      "ports": [
+        "supply.pos",
+        "device.vs"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "return",
+      "ports": [
+        "supply.neg",
+        "device.gnd"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "a1",
+      "ports": [
+        "device.a1",
+        "phase_a.plus"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "a2",
+      "ports": [
+        "device.a2",
+        "phase_a.minus"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "b1",
+      "ports": [
+        "device.b1",
+        "phase_b.plus"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "b2",
+      "ports": [
+        "device.b2",
+        "phase_b.minus"
+      ],
+      "scenarios": null,
+      "signal": false
+    },
+    {
+      "id": "step",
+      "ports": [
+        "controller.step",
+        "device.step"
+      ],
+      "scenarios": null,
+      "signal": true
+    },
+    {
+      "id": "dir",
+      "ports": [
+        "controller.dir",
+        "device.dir"
+      ],
+      "scenarios": null,
+      "signal": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "phase_a_path",
+      "reads": {
+        "i": "phase_a_rms"
+      },
+      "writes": "phase_a_observed",
+      "unit": "A",
+      "adapter": "identity",
+      "revision": 1,
+      "guard": null
+    },
+    {
+      "id": "phase_b_path",
+      "reads": {
+        "i": "phase_b_rms"
+      },
+      "writes": "phase_b_observed",
+      "unit": "A",
+      "adapter": "identity",
+      "revision": 1,
+      "guard": null
+    }
+  ],
+  "cases": {
+    "gold": {
+      "voltage": "24",
+      "scenarios": {
+        "normal": {
+          "status": "PASS",
+          "diagnostic": "INCLUSION_PROVED",
+          "outputs": {
+            "phase_a_observed": [
+              "3/4",
+              "3/4"
+            ],
+            "phase_b_observed": [
+              "1/2",
+              "1/2"
+            ]
+          },
+          "gate": "BLOCKED"
+        }
+      }
+    },
+    "poison": {
+      "voltage": "24",
+      "scenarios": {
+        "normal": {
+          "status": "REJECTED",
+          "diagnostic": "RETURN_UNCONNECTED",
+          "outputs": {},
+          "gate": "BLOCKED",
+          "stage": "B2",
+          "path": "ports.supply.pos.normal"
+        }
+      },
+      "drop_net": "return"
+    }
+  },
+  "conditions_and_limits": [
+    "Phase assumptions are 0.75 and 0.5 A RMS, each winding separately. Table 1 per-bridge 1.5 Arms is kept out of the checks; no installed thermal claim.",
+    "Pololu 2879 carrier limits are unknown. No summation of phase currents as supply current."
+  ],
+  "interchange": {
+    "status": "BLOCKED_B6_API_UNAVAILABLE",
+    "payloads": [
+      "registry",
+      "component_graph",
+      "dependency_graph",
+      "adapters",
+      "declared_checks"
+    ],
+    "adapter_version": 1,
+    "reviewed_override": null
+  },
+  "expected_trace": {
+    "voltage_check": [
+      "q.demand",
+      "q.rating.in"
+    ],
+    "net_evidence": "provisional authored incidence",
+    "override": null,
+    "qualification": "not_evaluated"
+  }
+}
