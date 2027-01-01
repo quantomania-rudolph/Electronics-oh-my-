@@ -151,3 +151,14 @@ boundary correction. Then add the compact shortlist/scaffold and reviewed
 coverage inventory, acquire the narrowly scoped source slices, and rerun
 the frozen verifier with the new holdout, expected omissions and unchanged
 controls. Keep Phase 2 and the accumulated suite gated.
+
+Run the bounded review probes from the repository root with the pinned
+private PDF cache. These assert the observed defects at the reviewed heads
+and should be revised to expect fixed behavior on a repair branch.
+
+```sh
+EV1_TEST_DRIVE_PDF_DIR=/tmp/ev2-component-pdfs \
+  python -B evidence/ev2/agent-guided-critical/reproduce.py
+pdftotext -layout -f 1 -l 1 /tmp/ev2-component-pdfs/datasheets/R-78E-0.5.pdf - \
+  | rg 'R-78E5.0-0.5|Input Voltage Range'
+```
