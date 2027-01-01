@@ -67,7 +67,8 @@ class LibraryTest(TestCase):
                 self.assertEqual(len({item["pin"] for item in report["cards"]}), len(report["cards"]))
                 self.assertEqual(report["admission"], "advisory_discovery")
                 storage, = [family for family in report["families"] if family["id"] == "battery.storage"]
-                self.assertTrue(storage["missing_candidate"])
+                self.assertFalse(storage["missing_candidate"])
+                self.assertEqual(storage["direct"], 1)
                 scaffold, = report["scaffolds"]
                 self.assertEqual(scaffold["slots"]["demand"]["unit"], "V")
                 self.assertIsNone(scaffold["application"]["bindings"]["demand"])
@@ -75,6 +76,18 @@ class LibraryTest(TestCase):
                 self.assertTrue(all(value is None for value in scaffold["receipts"].values()))
                 self.assertIn("endpoint", scaffold["slots"]["demand"]["conditions"])
                 self.assertIn("uri", report["cards"][0]["source"][0])
+                named = library.discover("battery motor", families=["battery", "battery.charge", "battery.storage"],
+                                         named=True, per_family=1)
+                self.assertEqual(len({card["pin"] for card in named["cards"]}), len(named["cards"]))
+                battery, charge, storage = named["families"]
+                self.assertEqual(charge["shortlisted"][0]["membership"], "direct")
+                self.assertIsNotNone(battery["next_offset"])
+                self.assertTrue(storage["shortlisted"])
+                self.assertFalse(named["scaffolds"])
+                next_page = library.discover("battery motor", families=["battery"], named=True,
+                                             per_family=1, family_offset=battery["next_offset"])
+                self.assertNotEqual(next_page["cards"][0]["pin"], battery["shortlisted"][0]["pin"])
+
 
     def test_invalid_taxonomy_cycle(self):
         data, _ = taxonomy()

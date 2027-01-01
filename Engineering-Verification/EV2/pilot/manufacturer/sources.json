@@ -87,6 +87,22 @@
       "revision": "PS-5556-002 H4, 2026-03-24",
       "sha256": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
       "bytes": 935220
+    },
+    "drv8256": {
+      "file": "datasheets/drv8256.pdf",
+      "cache": "ev1",
+      "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf",
+      "revision": "SLOSE50A; Rev A, June 2021",
+      "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f",
+      "bytes": 3454857
+    },
+    "victron": {
+      "file": "Victron-Lithium-Smart.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf",
+      "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+      "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+      "bytes": 6401735
     }
   },
   "rules": [
@@ -426,6 +442,128 @@
       "op": "within",
       "rating": "recommended",
       "support": []
+    },
+    {
+      "number": 400013,
+      "title": "Victron LFP-Smart 12.8 V 100 Ah storage duration",
+      "role": "pack_storage_duration",
+      "unit": "s",
+      "source": "victron",
+      "page": 39,
+      "locator": "§7 Other, maximum storage time at 25 °C and note 1",
+      "anchor": "Max storage time @\\s+1 year",
+      "bounds": [
+        "31536000",
+        "31536000"
+      ],
+      "op": "at_most",
+      "rating": "recommended",
+      "conditions": {
+        "storage_temperature": "verified 25 degC storage",
+        "initial_state": "fully charged, note 1",
+        "interval_basis": "conservative 365-day projection of one year for exact pack"
+      },
+      "categories": [
+        "battery.storage"
+      ],
+      "support": [
+        {
+          "source": "victron",
+          "page": 38,
+          "locator": "§7 exact 12.8 V 100 Ah LFP-Smart model column",
+          "anchor": "Battery model LFP-\\s+12,8/"
+        }
+      ],
+      "time_basis": "not_applicable",
+      "part": "Lithium-Smart",
+      "subject": "LFP-Smart-12.8-100-Rev21",
+      "manufacturer": "Victron Energy"
+    },
+    {
+      "number": 400014,
+      "title": "Victron LFP-Smart 12.8 V 100 Ah configured pack-terminal charge voltage",
+      "role": "pack_charge_terminal_voltage",
+      "unit": "V",
+      "source": "victron",
+      "page": 38,
+      "locator": "§7 Charge, 12.8 V model charge voltage",
+      "anchor": "Charge voltage\\s+Between 14V/28V and 14.4V/28.8V",
+      "bounds": [
+        "14",
+        "14.4"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "conditions": {
+        "mode": "actual regulated charge mode, excluding float or storage",
+        "endpoint": "single exact pack terminals, verified BMS and charger configuration"
+      },
+      "categories": [
+        "battery.chemistry",
+        "battery.charge"
+      ],
+      "support": [],
+      "time_basis": "steady_state",
+      "part": "Lithium-Smart",
+      "subject": "LFP-Smart-12.8-100-Rev21",
+      "manufacturer": "Victron Energy"
+    },
+    {
+      "number": 400015,
+      "title": "Victron LFP-Smart 12.8 V 100 Ah charging temperature",
+      "role": "pack_charging_temperature",
+      "unit": "K",
+      "source": "victron",
+      "page": 38,
+      "locator": "§7 Operating conditions, Charge temperature",
+      "anchor": "Charge: \\+5°C to \\+50°C",
+      "bounds": [
+        "278.15",
+        "323.15"
+      ],
+      "op": "within",
+      "rating": "recommended",
+      "conditions": {
+        "mode": "verified active charging on exact pack",
+        "measurement": "reviewed manufacturer-applicable pack operating temperature"
+      },
+      "categories": [
+        "battery.charge",
+        "battery.thermal"
+      ],
+      "support": [],
+      "time_basis": "steady_state",
+      "part": "Lithium-Smart",
+      "subject": "LFP-Smart-12.8-100-Rev21",
+      "manufacturer": "Victron Energy"
+    },
+    {
+      "number": 400016,
+      "title": "DRV8256P VREF linear current-regulation domain",
+      "role": "drv8256p_linear_trip_vref",
+      "unit": "V",
+      "source": "drv8256",
+      "page": 15,
+      "locator": "§7.3.2 current regulation, VREF linear relation boundary",
+      "anchor": "voltage on the VREF pin does not exceed 3\\.3 V",
+      "bounds": [
+        "3.3",
+        "3.3"
+      ],
+      "op": "at_most",
+      "rating": "recommended",
+      "conditions": {
+        "endpoint": "VREF at the exact DRV8256P relative to its local GND",
+        "basis": "declared PWM current regulation using the linear relation, with separately verified VREF lower limit; not a winding current or thermal check"
+      },
+      "categories": [
+        "motor"
+      ],
+      "support": [],
+      "time_basis": "steady_state",
+      "part": "DRV8256",
+      "subject": "DRV8256P",
+      "manufacturer": "Texas Instruments"
     }
   ]
 }

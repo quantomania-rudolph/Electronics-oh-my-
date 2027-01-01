@@ -81,8 +81,8 @@ def compile_packs(ev1, manufacturer):
                 {"pin": variant, "manufacturer": row["manufacturer"], "part": row["part"],
                  "variant": row["subject"], "sources": sources})
         variant = variants[row["subject"]]
-        dimension = {"V": "voltage", "A": "current", "K": "temperature"}[row["unit"]]
-        context = {"kind": "absolute", "rating": "model_derived", "time_basis": "steady_state",
+        dimension = {"V": "voltage", "A": "current", "K": "temperature", "s": "time"}[row["unit"]]
+        context = {"kind": "absolute", "rating": "model_derived", "time_basis": row.get("time_basis", "steady_state"),
                    "variant": variant, "conditions": row["conditions"]}
         demand, limit = f"EOM-Q-{2 * number}@1", f"EOM-Q-{2 * number + 1}@1"
         concepts, bindings = tables["vocabulary"]["concepts"], {}

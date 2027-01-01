@@ -2,6 +2,7 @@
 import re
 
 from index import digest
+import census
 from review import validate_overlay
 
 _ID = re.compile(r"[A-Za-z][A-Za-z0-9_.:-]{0,127}")
@@ -86,7 +87,7 @@ def inventory(design, request, selected, subjects=None):
     return sorted((row | {"pins": sorted(row["pins"])} for row in rows), key=digest)
 
 
-def approval_subject(catalog, ev1_lock, request, overlay):
+def approval_subject(catalog, ev1_lock, request, overlay, census_pin=None):
     from runtime import engine_pin, overlay_receipt
 
     normalized = {"version": request["version"],
@@ -95,11 +96,11 @@ def approval_subject(catalog, ev1_lock, request, overlay):
     if "coverage" in request:
         normalized["coverage"] = sorted((row | {"pins": sorted(row["pins"])} for row in request["coverage"]), key=digest)
     packs = {pin: entry["sha256"] for pin, entry in catalog.summary["packs"].items()}
-    return digest(["ev2-guided-review@1", engine_pin(), ev1_lock, packs, normalized,
-                   overlay_receipt(catalog, ev1_lock, overlay)])
+    return digest(["ev2-guided-review@2", engine_pin(), ev1_lock, packs, normalized,
+                   overlay_receipt(catalog, ev1_lock, overlay), census_pin])
 
 
-def plan(catalog, design, request, *, artifacts=None, overlay=None):
+def plan(catalog, design, request, *, artifacts=None, overlay=None, expected_census=None, census_receipt=None):
     """Validate through B6 and prepare a review subject for exact authored data."""
     from verification import validate
     from runtime import _subjects, overlay_receipt, record_receipt
@@ -113,9 +114,15 @@ def plan(catalog, design, request, *, artifacts=None, overlay=None):
         if (scope, key) not in subjects:
             raise ValueError(f"selection requires an active graph subject: {scope}/{key}")
     coverage = inventory(design, request, decisions, subjects)
+    pin, verified, expected = census.prepare(catalog, manifest["lock_sha256"], design["scenario"],
+                                              subjects, expected_census, census_receipt)
+    diagnostics, _ = census.reconcile(expected, coverage, verified)
     records = catalog.records["rules"] | catalog.records["dependencies"]
-    return {"coverage_inventory": coverage, "coverage_status": "provided" if coverage else "unassessed",
-            "approval_subject": approval_subject(catalog, manifest["lock_sha256"], request, overlay),
+    return {"expected_census_subject": pin, "census_verified": verified, "census_diagnostics": diagnostics,
+            "coverage_inventory": coverage,
+            "coverage_status": ("unassessed" if not verified else "mismatch" if any(diagnostics.values())
+                                else "reconciled_census_scope"),
+            "approval_subject": approval_subject(catalog, manifest["lock_sha256"], request, overlay, pin if verified else None),
             "overlay_review_subject": overlay_receipt(catalog, manifest["lock_sha256"], overlay),
             "catalog_packs": {pin: entry["sha256"] for pin, entry in catalog.summary["packs"].items()},
             "review_subjects": {
@@ -127,11 +134,15 @@ def plan(catalog, design, request, *, artifacts=None, overlay=None):
             "applications": len(decisions), "status": manifest["status"]}
 
 
-def export(catalog, design, request, *, artifacts=None, overlay=None, trusted_receipts=()):
+def export(catalog, design, request, *, artifacts=None, overlay=None, trusted_receipts=(),
+           expected_census=None, census_receipt=None):
     """Release the exact B6 design under an independently approved application pin."""
-    checked = plan(catalog, design, request, artifacts=artifacts, overlay=overlay)
+    checked = plan(catalog, design, request, artifacts=artifacts, overlay=overlay,
+                   expected_census=expected_census, census_receipt=census_receipt)
     if checked["status"] != "valid" or any(item["state"] != "verified" for item in checked["source_artifacts"].values()):
         raise ValueError("reviewed export requires all declared B6 source bytes verified")
     if checked["approval_subject"] not in trusted_receipts:
         raise ValueError("guided application approval missing or stale")
+    if checked["census_verified"] and any(checked["census_diagnostics"].values()):
+        raise ValueError("reviewed export has an unreconciled expected census")
     return {"plan": checked, "design": design, "application": request, "overlay": overlay or {}}

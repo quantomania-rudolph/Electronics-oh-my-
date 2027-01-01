@@ -58,16 +58,61 @@ def _scaffold(library, pin, subject, scenario):
             slots[name]["variant"] = slot["variant"]
     return {"application": {"pin": pin, "scope": record["selector"]["scope"], "subject": subject,
                             "scenario": scenario, "bindings": dict.fromkeys(slots)},
-            "slots": slots, "receipts": dict.fromkeys(("rule", "observation", "overlay", "application"))}
+            "slots": slots, "receipts": dict.fromkeys(("rule", "observation", "overlay", "census", "application"))}
 
 
-def discover(library, intent, *, families=(), selected=(), subject=None, scenario=None, limit=12):
+def _named(library, families, words, size, offset):
+    db = library.db
+    match = " OR ".join(f'"{term}"' for term in words)
+    ranked, summaries = {}, []
+    for family in dict.fromkeys(families):
+        summary = _family(db, family, {})
+        if match:
+            join = "LEFT JOIN (SELECT pin,rank AS score FROM words WHERE words MATCH ?) hit ON hit.pin=c.pin"
+            order = "m.direct DESC,hit.score IS NULL,hit.score,m.pin"
+            args = [match]
+        else:
+            join, order, args = "", "m.direct DESC,m.pin", []
+        rows = db.execute(
+            f"SELECT c.summary,m.direct FROM membership m JOIN cards c ON c.pin=m.pin {join} "
+            f"WHERE m.category=? AND c.view='invariant' ORDER BY {order} LIMIT ? OFFSET ?",
+            [*args, family, size + 1, offset]).fetchall()
+        listed = []
+        for payload, direct in rows[:size]:
+            card = json.loads(payload)
+            ranked.setdefault(card["pin"], card | {"match": "named_family"})
+            listed.append({"pin": card["pin"], "membership": "direct" if direct else "inherited"})
+        summary["shortlisted"] = listed
+        summary["next_offset"] = offset + size if len(rows) > size and offset + size <= 1000 else None
+        summaries.append(summary)
+    return ranked, summaries
+
+
+def _result(library, shortlist, families, selected, subject, scenario):
+    return library.metadata | {
+        "cards": [dict(card, description=card["description"][:110], source=card["source"][:1])
+                  for card in shortlist.values()],
+        "families": families,
+        "scaffolds": [_scaffold(library, pin, subject, scenario) for pin in dict.fromkeys(selected)],
+        "unclassified_pins": [pin for pin, card in shortlist.items() if not card["categories"]],
+        "admission": "advisory_discovery",
+    }
+
+
+def discover(library, intent, *, families=(), selected=(), subject=None, scenario=None, limit=12,
+             named=False, per_family=3, family_offset=0):
     if type(intent) is not str or len(intent) > 256 or type(limit) is not int or not 1 <= limit <= 20:
         raise ValueError("discovery requires intent up to 256 characters and limit 1–20")
     if len(families) > 20 or len(selected) > 5:
         raise ValueError("at most 20 families and five explicit scaffold requests")
     db = library.db
     words = _terms(intent)
+    if named:
+        if (not families or type(per_family) is not int or not 1 <= per_family <= 4
+                or type(family_offset) is not int or not 0 <= family_offset <= 1000):
+            raise ValueError("named discovery requires families, per-family size 1–4 and offset 0–1000")
+        cards, summaries = _named(library, families, words, per_family, family_offset)
+        return _result(library, cards, summaries, selected, subject, scenario)
     detected = _category_hits(db, words)[:12]
     aliases = []
     if intent.strip():
@@ -111,11 +156,4 @@ def discover(library, intent, *, families=(), selected=(), subject=None, scenari
     ranked = exact_aliases | preferred | {pin: item for pin, item in cards.items() if pin not in preferred}
     shortlist = dict(list(ranked.items())[:limit])
     covered = list(dict.fromkeys((*families, *detected, *(key for card in shortlist.values() for key in card["categories"]))))
-    return library.metadata | {
-        "cards": [dict(card, description=card["description"][:110], source=card["source"][:1])
-                  for card in shortlist.values()],
-        "families": [_family(db, key, shortlist) for key in covered],
-        "scaffolds": [_scaffold(library, pin, subject, scenario) for pin in dict.fromkeys(selected)],
-        "unclassified_pins": [pin for pin, card in shortlist.items() if not card["categories"]],
-        "admission": "advisory_discovery",
-    }
+    return _result(library, shortlist, [_family(db, key, shortlist) for key in covered], selected, subject, scenario)

@@ -513,6 +513,20 @@
     ],
     "EOM-R-400012@1": [
       "conversion.regulator"
+    ],
+    "EOM-R-400013@1": [
+      "battery.storage"
+    ],
+    "EOM-R-400014@1": [
+      "battery.chemistry",
+      "battery.charge"
+    ],
+    "EOM-R-400015@1": [
+      "battery.charge",
+      "battery.thermal"
+    ],
+    "EOM-R-400016@1": [
+      "motor"
     ]
   },
   "related_rules": [

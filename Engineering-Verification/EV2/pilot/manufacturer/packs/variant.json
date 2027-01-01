@@ -142,6 +142,34 @@
           "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf"
         },
         "target": "EOM-V-400012@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p39, §7 Other, maximum storage time at 25 °C and note 1",
+          "method": "manual",
+          "native_id": "pack_storage_duration:EOM-V-400013@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        "target": "EOM-V-400013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p15, §7.3.2 current regulation, VREF linear relation boundary",
+          "method": "manual",
+          "native_id": "drv8256p_linear_trip_vref:EOM-V-400016@1",
+          "revision": "SLOSE50A; Rev A, June 2021",
+          "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f",
+          "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf"
+        },
+        "target": "EOM-V-400016@1"
       }
     ]
   },
@@ -328,6 +356,49 @@
         }
       ],
       "variant": "R-78E5.0-0.5"
+    },
+    {
+      "manufacturer": "Victron Energy",
+      "part": "Lithium-Smart",
+      "pin": "EOM-V-400013@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p39, §7 Other, maximum storage time at 25 °C and note 1",
+          "method": "manual",
+          "native_id": "pack_storage_duration:EOM-V-400013@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 exact 12.8 V 100 Ah LFP-Smart model column",
+          "method": "manual",
+          "native_id": "pack_storage_duration:support",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        }
+      ],
+      "variant": "LFP-Smart-12.8-100-Rev21"
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "part": "DRV8256",
+      "pin": "EOM-V-400016@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p15, §7.3.2 current regulation, VREF linear relation boundary",
+          "method": "manual",
+          "native_id": "drv8256p_linear_trip_vref:EOM-V-400016@1",
+          "revision": "SLOSE50A; Rev A, June 2021",
+          "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f",
+          "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf"
+        }
+      ],
+      "variant": "DRV8256P"
     }
   ]
 }

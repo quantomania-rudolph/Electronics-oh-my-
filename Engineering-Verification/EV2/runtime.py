@@ -13,7 +13,7 @@ from translation import artifact_verified, encloses_context, exact, translate
 @lru_cache(maxsize=1)
 def engine_pin():
     root = Path(__file__).resolve().parent
-    sources = ("catalog.py", "catalog_text.py", "catalog.schema.json", "index.py", "review.py", "runtime.py", "translation.py", "guided.py")
+    sources = ("catalog.py", "catalog_text.py", "catalog.schema.json", "index.py", "review.py", "runtime.py", "translation.py", "guided.py", "census.py")
     return digest({name: sha256((root / name).read_bytes()).hexdigest() for name in sources})
 
 
@@ -437,7 +437,8 @@ def _compute(catalog, design, trace, facts, record, scope, subject, subjects, ru
 
 
 def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None,
-        trusted_receipts=(), cache=None, expected_lock=None, workflow=None, submissions=None, application=None):
+        trusted_receipts=(), cache=None, expected_lock=None, workflow=None, submissions=None, application=None,
+        expected_census=None, census_receipt=None):
     """Execute a validated B6 design and then evaluate pinned catalog records."""
     from verification import run as run_ev1
 
@@ -448,13 +449,23 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
             "ev1_lock_sha256": upstream["lock_sha256"], "catalog_semantic_sha256": catalog.summary["semantic_sha256"],
             "pack_sha256": {pin: item["sha256"] for pin, item in catalog.summary["packs"].items()}}
     if application is not None:
+        import census
         from guided import approval_subject, inventory, selections
 
+        known_subjects = _subjects(design, catalog, {})
+        census_pin, census_verified, expected = census.prepare(
+            catalog, upstream["lock_sha256"], design["scenario"], known_subjects, expected_census, census_receipt)
         explicit = selections(catalog, design, application)
-        selection_pin = approval_subject(catalog, upstream["lock_sha256"], application, overlay or {})
+        selection_pin = approval_subject(catalog, upstream["lock_sha256"], application, overlay or {},
+                                         census_pin if census_verified else None)
+        if census_verified:
+            lock["expected_census_sha256"] = census_pin
         lock["guided_application_sha256"] = selection_pin
     else:
+        if expected_census is not None or census_receipt is not None:
+            raise ValueError("expected census requires a guided application")
         explicit, selection_pin = None, None
+        census_pin, census_verified, expected = None, False, []
     lock_sha256 = digest(lock)
     if expected_lock is not None and expected_lock != lock_sha256:
         raise ValueError("EV2 application lock mismatch")
@@ -479,6 +490,8 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
             if (scope, key) not in subjects:
                 raise ValueError(f"selection requires an active graph subject: {scope}/{key}")
     coverage_inventory = inventory(design, application, explicit, subjects) if explicit is not None else []
+    diagnostics, census_open = (census.reconcile(expected, coverage_inventory, census_verified)
+                                if explicit is not None else ({}, []))
     open_critical = [row for row in coverage_inventory if row["critical"] and row["state"] == "unresolved"]
     translations = {}
     translated = []
@@ -593,7 +606,7 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
             open_critical.append(row)
     open_requirements = sorted(set(application["open_requirements"])) if application is not None else []
     if (upstream["status"] == "blocked" or not review_ok or not selection_verified
-            or (application is not None and not coverage_inventory)
+            or (application is not None and (not census_verified or not coverage_inventory or any(diagnostics.values())))
             or open_requirements or open_critical or requests or unconsumed or any(
         item["required"] and item["outcome"] == "FAIL" for item in evaluations
     )):
@@ -614,9 +627,16 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
     if explicit is not None:
         disclosed = [{**row, "outcomes": {pin: selected_results.get((pin, row["scope"], row["subject"]), "UNKNOWN")
                                          for pin in row["pins"]}} for row in coverage_inventory]
-        result["guided"] = {"approval_subject": selection_pin, "approval_verified": selection_verified,
+        expected_keys = {census.key(row) for row in expected}
+        opened = {census.key(row): row for row in open_critical
+                  if not census_verified or census.key(row) in expected_keys}
+        for row in census_open:
+            opened[census.key(row)] = row | {"state": "unresolved", "reason": "expected_census_gap"}
+        result["guided"] = {"expected_census_subject": census_pin, "census_verified": census_verified,
+                            "census_diagnostics": diagnostics, "approval_subject": selection_pin, "approval_verified": selection_verified,
                             "open_requirements": open_requirements, "coverage_inventory": disclosed,
-                            "open_critical_families": open_critical,
-                            "coverage_status": ("unassessed" if not coverage_inventory else "review_pending"
-                                                if not selection_verified else "disclosed_scope_only")}
+                            "open_critical_families": [opened[key] for key in sorted(opened)],
+                            "coverage_status": ("unassessed" if not census_verified else "mismatch"
+                                                if any(diagnostics.values()) else "review_pending"
+                                                if not selection_verified else "reconciled_census_scope")}
     return dict(result, report_sha256=digest(result))

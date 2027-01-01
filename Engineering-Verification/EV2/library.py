@@ -218,9 +218,11 @@ class Library:
                                            "candidate_only" if counts.get("candidate") else "missing")
         return self.metadata | {"categories": categories}
 
-    def discover(self, intent, *, families=(), selected=(), subject=None, scenario=None, limit=12):
+    def discover(self, intent, *, families=(), selected=(), subject=None, scenario=None, limit=12,
+                 named=False, per_family=3, family_offset=0):
         from discovery import discover
-        return discover(self, intent, families=families, selected=selected, subject=subject, scenario=scenario, limit=limit)
+        return discover(self, intent, families=families, selected=selected, subject=subject, scenario=scenario, limit=limit,
+                        named=named, per_family=per_family, family_offset=family_offset)
 
     def batch(self, queries):
         if type(queries) is not list or not 1 <= len(queries) <= 25:
@@ -255,6 +257,9 @@ def main(argv=None):
     discover.add_argument("--subject")
     discover.add_argument("--scenario")
     discover.add_argument("--limit", type=int, default=12)
+    discover.add_argument("--named", action="store_true")
+    discover.add_argument("--per-family", type=int, default=3)
+    discover.add_argument("--family-offset", type=int, default=0)
     args = vars(parser.parse_args(argv))
     operation, database = args.pop("command"), args.pop("database")
     try:

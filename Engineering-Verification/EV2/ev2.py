@@ -70,6 +70,9 @@ def main(argv=None):
         guided.add_argument("design")
         guided.add_argument("application")
         guided.add_argument("--overlay")
+        guided.add_argument("--census", metavar="JSON")
+        guided.add_argument("--census-receipt", metavar="SHA256",
+                            help="Expected digest provisioned separately by the independent operator")
         guided.add_argument("--source", action="append", default=[], metavar="ID=PATH")
         _catalog_options(guided)
         _review_options(guided)
@@ -94,7 +97,9 @@ def main(argv=None):
                 elif args.command.startswith("guided-"):
                     design, request = read(args.design), read(args.application)
                     options = {"artifacts": supplied(args.source, MAX_ARTIFACT),
-                               "overlay": read(args.overlay) if args.overlay else None}
+                               "overlay": read(args.overlay) if args.overlay else None,
+                               "expected_census": read(args.census) if args.census else None,
+                               "census_receipt": args.census_receipt}
                     if args.command == "guided-plan":
                         result = plan_guided(catalog, design, request, **options)
                     elif args.command == "guided-export":

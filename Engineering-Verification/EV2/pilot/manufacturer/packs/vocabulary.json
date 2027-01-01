@@ -729,6 +729,258 @@
         }
       ],
       "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "initial_state": "fully charged, note 1",
+          "interval_basis": "conservative 365-day projection of one year for exact pack",
+          "storage_temperature": "verified 25 degC storage"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "not_applicable",
+        "variant": "EOM-V-400013@1"
+      },
+      "dimension": "time",
+      "label": "Victron LFP-Smart 12.8 V 100 Ah storage duration demand",
+      "pin": "EOM-Q-800026@1",
+      "semantic_role": "pack_storage_duration.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p39, §7 Other, maximum storage time at 25 °C and note 1",
+          "method": "manual",
+          "native_id": "pack_storage_duration:EOM-Q-800026@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 exact 12.8 V 100 Ah LFP-Smart model column",
+          "method": "manual",
+          "native_id": "pack_storage_duration:support",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        }
+      ],
+      "unit": "s"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "initial_state": "fully charged, note 1",
+          "interval_basis": "conservative 365-day projection of one year for exact pack",
+          "storage_temperature": "verified 25 degC storage"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "not_applicable",
+        "variant": "EOM-V-400013@1"
+      },
+      "dimension": "time",
+      "label": "Victron LFP-Smart 12.8 V 100 Ah storage duration limit",
+      "pin": "EOM-Q-800027@1",
+      "semantic_role": "pack_storage_duration.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p39, §7 Other, maximum storage time at 25 °C and note 1",
+          "method": "manual",
+          "native_id": "pack_storage_duration:EOM-Q-800027@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 exact 12.8 V 100 Ah LFP-Smart model column",
+          "method": "manual",
+          "native_id": "pack_storage_duration:support",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        }
+      ],
+      "unit": "s"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "endpoint": "single exact pack terminals, verified BMS and charger configuration",
+          "mode": "actual regulated charge mode, excluding float or storage"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400013@1"
+      },
+      "dimension": "voltage",
+      "label": "Victron LFP-Smart 12.8 V 100 Ah configured pack-terminal charge voltage demand",
+      "pin": "EOM-Q-800028@1",
+      "semantic_role": "pack_charge_terminal_voltage.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Charge, 12.8 V model charge voltage",
+          "method": "manual",
+          "native_id": "pack_charge_terminal_voltage:EOM-Q-800028@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "endpoint": "single exact pack terminals, verified BMS and charger configuration",
+          "mode": "actual regulated charge mode, excluding float or storage"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400013@1"
+      },
+      "dimension": "voltage",
+      "label": "Victron LFP-Smart 12.8 V 100 Ah configured pack-terminal charge voltage limit",
+      "pin": "EOM-Q-800029@1",
+      "semantic_role": "pack_charge_terminal_voltage.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Charge, 12.8 V model charge voltage",
+          "method": "manual",
+          "native_id": "pack_charge_terminal_voltage:EOM-Q-800029@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "measurement": "reviewed manufacturer-applicable pack operating temperature",
+          "mode": "verified active charging on exact pack"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400013@1"
+      },
+      "dimension": "temperature",
+      "label": "Victron LFP-Smart 12.8 V 100 Ah charging temperature demand",
+      "pin": "EOM-Q-800030@1",
+      "semantic_role": "pack_charging_temperature.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Operating conditions, Charge temperature",
+          "method": "manual",
+          "native_id": "pack_charging_temperature:EOM-Q-800030@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        }
+      ],
+      "unit": "K"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "measurement": "reviewed manufacturer-applicable pack operating temperature",
+          "mode": "verified active charging on exact pack"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400013@1"
+      },
+      "dimension": "temperature",
+      "label": "Victron LFP-Smart 12.8 V 100 Ah charging temperature limit",
+      "pin": "EOM-Q-800031@1",
+      "semantic_role": "pack_charging_temperature.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Operating conditions, Charge temperature",
+          "method": "manual",
+          "native_id": "pack_charging_temperature:EOM-Q-800031@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        }
+      ],
+      "unit": "K"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "declared PWM current regulation using the linear relation, with separately verified VREF lower limit; not a winding current or thermal check",
+          "endpoint": "VREF at the exact DRV8256P relative to its local GND"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400016@1"
+      },
+      "dimension": "voltage",
+      "label": "DRV8256P VREF linear current-regulation domain demand",
+      "pin": "EOM-Q-800032@1",
+      "semantic_role": "drv8256p_linear_trip_vref.demand",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p15, §7.3.2 current regulation, VREF linear relation boundary",
+          "method": "manual",
+          "native_id": "drv8256p_linear_trip_vref:EOM-Q-800032@1",
+          "revision": "SLOSE50A; Rev A, June 2021",
+          "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f",
+          "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "basis": "declared PWM current regulation using the linear relation, with separately verified VREF lower limit; not a winding current or thermal check",
+          "endpoint": "VREF at the exact DRV8256P relative to its local GND"
+        },
+        "kind": "absolute",
+        "rating": "recommended",
+        "time_basis": "steady_state",
+        "variant": "EOM-V-400016@1"
+      },
+      "dimension": "voltage",
+      "label": "DRV8256P VREF linear current-regulation domain limit",
+      "pin": "EOM-Q-800033@1",
+      "semantic_role": "drv8256p_linear_trip_vref.limit",
+      "sources": [
+        {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p15, §7.3.2 current regulation, VREF linear relation boundary",
+          "method": "manual",
+          "native_id": "drv8256p_linear_trip_vref:EOM-Q-800033@1",
+          "revision": "SLOSE50A; Rev A, June 2021",
+          "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f",
+          "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf"
+        }
+      ],
+      "unit": "V"
     }
   ],
   "import": {
@@ -1070,6 +1322,118 @@
           "uri": "https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf"
         },
         "target": "EOM-Q-800025@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p39, §7 Other, maximum storage time at 25 °C and note 1",
+          "method": "manual",
+          "native_id": "pack_storage_duration:EOM-Q-800026@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        "target": "EOM-Q-800026@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p39, §7 Other, maximum storage time at 25 °C and note 1",
+          "method": "manual",
+          "native_id": "pack_storage_duration:EOM-Q-800027@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        "target": "EOM-Q-800027@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Charge, 12.8 V model charge voltage",
+          "method": "manual",
+          "native_id": "pack_charge_terminal_voltage:EOM-Q-800028@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        "target": "EOM-Q-800028@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Charge, 12.8 V model charge voltage",
+          "method": "manual",
+          "native_id": "pack_charge_terminal_voltage:EOM-Q-800029@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        "target": "EOM-Q-800029@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Operating conditions, Charge temperature",
+          "method": "manual",
+          "native_id": "pack_charging_temperature:EOM-Q-800030@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        "target": "EOM-Q-800030@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p38, §7 Operating conditions, Charge temperature",
+          "method": "manual",
+          "native_id": "pack_charging_temperature:EOM-Q-800031@1",
+          "revision": "Lithium Smart Battery Manual Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        "target": "EOM-Q-800031@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p15, §7.3.2 current regulation, VREF linear relation boundary",
+          "method": "manual",
+          "native_id": "drv8256p_linear_trip_vref:EOM-Q-800032@1",
+          "revision": "SLOSE50A; Rev A, June 2021",
+          "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f",
+          "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf"
+        },
+        "target": "EOM-Q-800032@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Auditable candidate projection",
+        "source": {
+          "license": "Manufacturer reference only. Original PDF withheld.",
+          "locator": "PDF p15, §7.3.2 current regulation, VREF linear relation boundary",
+          "method": "manual",
+          "native_id": "drv8256p_linear_trip_vref:EOM-Q-800033@1",
+          "revision": "SLOSE50A; Rev A, June 2021",
+          "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f",
+          "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf"
+        },
+        "target": "EOM-Q-800033@1"
       }
     ]
   },

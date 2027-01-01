@@ -43,7 +43,7 @@ def fixture(name, rails):
     return catalog, design, artifacts, overlay, request, trusted
 
 
-def prepare_demo(path, data):
+def prepare_demo(path, data, census=None, census_receipt=None):
     catalog, design, artifacts, overlay, request, trusted = data
     path.mkdir(parents=True, exist_ok=True)
     pack_args = []
@@ -60,6 +60,10 @@ def prepare_demo(path, data):
     for name, payload in (("design", design), ("overlay", overlay), ("application", request)):
         (path / f"{name}.json").write_text(json.dumps(payload), encoding="utf-8")
     options = [*pack_args, *source_args, "--overlay", str(path / "overlay.json")]
+    if census is not None:
+        census_path = path / "census.json"
+        census_path.write_text(json.dumps(census), encoding="utf-8")
+        options += ["--census", str(census_path), "--census-receipt", census_receipt]
     command = [sys.executable, "-B", str(EV2 / "ev2.py")]
     inputs = [str(path / "design.json"), str(path / "application.json"), *options]
     review = subprocess.run([*command, "guided-plan", *inputs], capture_output=True, check=True)
@@ -184,9 +188,57 @@ def main():
                                     "trusted_receipts": trusted | {prepared["approval_subject"]}}))
                     assert disclosed["evaluations"][0]["outcome"] == "PASS" and disclosed["status"] == "blocked"
                     assert [row["family"] for row in disclosed["guided"]["open_critical_families"]] == ["battery_bms"]
+                    expected = {"version": "ev2.census@1", "rows": [
+                        {key: row[key] for key in ("family", "scope", "subject", "scenario", "critical")}
+                        for row in with_inventory["coverage"]
+                    ]}
+                    independent = plan(catalog, design, with_inventory, artifacts=artifacts, overlay=overlay,
+                                       expected_census=expected)["expected_census_subject"]
+                    census_args = {"expected_census": expected, "census_receipt": independent}
+                    for mutation in ("matched", "deleted", "demoted", "relabeled", "excluded", "reordered"):
+                        changed = deepcopy(with_inventory)
+                        if mutation == "deleted":
+                            changed["coverage"].pop()
+                        elif mutation == "demoted":
+                            changed["coverage"][1]["critical"] = False
+                        elif mutation == "relabeled":
+                            changed["coverage"][1]["family"] = "invented"
+                        elif mutation == "excluded":
+                            changed["coverage"][1].update(state="excluded", reason="Unapproved exclusion")
+                        elif mutation == "reordered":
+                            changed["coverage"].reverse()
+                        fresh = plan(catalog, design, changed, artifacts=artifacts, overlay=overlay, **census_args)
+                        tested = run(catalog, design, **(options | census_args | {
+                            "application": changed, "trusted_receipts": trusted | {fresh["approval_subject"]}}))
+                        guide = tested["guided"]
+                        assert guide["approval_verified"] and guide["census_verified"]
+                        assert [row["family"] for row in guide["open_critical_families"]] == ["battery_bms"]
+                        if mutation == "matched":
+                            matched = tested
+                        elif mutation == "reordered":
+                            assert matched == tested
+                        else:
+                            expected_key = {"deleted": "missing", "demoted": "criticality_mismatch",
+                                            "relabeled": "unexpected", "excluded": "exclusion_unreviewed"}[mutation]
+                            assert guide["coverage_status"] == "mismatch" and guide["census_diagnostics"][expected_key]
+                            assert tested["status"] == "blocked"
+                    assert disclosed["guided"]["coverage_status"] == "unassessed"
                     with TemporaryDirectory() as directory:
                         demo = args.demo if args.demo is not None else Path(directory)
                         cli, inputs, sources = prepare_demo(demo, data)
+                        if args.demo is None:
+                            cli_packs = Catalog(path.read_bytes() for path in sorted(demo.glob("TEST-P-*.json")))
+                            census_pin = plan(cli_packs, design, with_inventory, artifacts=artifacts, overlay=overlay,
+                                              expected_census=expected)["expected_census_subject"]
+                            cli, inputs, sources = prepare_demo(
+                                demo, (catalog, design, artifacts, overlay, with_inventory, trusted),
+                                expected, census_pin)
+                            cli_result = subprocess.run([*cli, "guided-run", *inputs], capture_output=True)
+                            assert cli_result.returncode == 1, cli_result.stderr
+                            state = json.loads(cli_result.stdout)["guided"]
+                            assert state["coverage_status"] == "reconciled_census_scope"
+                            assert [row["family"] for row in state["open_critical_families"]] == ["battery_bms"]
+                            cli, inputs, sources = prepare_demo(demo, data)
                         execution = subprocess.run([*cli, "guided-run", *inputs], capture_output=True)
                         assert execution.returncode == 1, execution.stderr
                         assert json.loads(execution.stdout)["evaluations"][0]["outcome"] == "PASS"
