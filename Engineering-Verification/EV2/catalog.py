@@ -8,6 +8,8 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator
 
+from catalog_text import canonical as _canonical
+
 ROOT = Path(__file__).resolve().parent
 SCHEMA_VERSION = "ev2.catalog@1"
 MAX_PACK_BYTES = 4 * 1024 * 1024
@@ -61,10 +63,6 @@ def load_pack(blob: bytes) -> dict:
     # Reject lone surrogate escapes before serialization or term indexing.
     _canonical(pack).encode("utf-8")
     return pack
-
-
-def _canonical(value):
-    return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
 
 
 def _normalized(value):

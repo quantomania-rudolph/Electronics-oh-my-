@@ -2,23 +2,14 @@
 from collections import defaultdict
 from contextlib import closing
 from fractions import Fraction
-from hashlib import sha256
 import json
 from pathlib import Path
 import re
 import sqlite3
 from tempfile import NamedTemporaryFile
-import unicodedata
 
 from catalog import TABLES, _canonical, _normalized, import_packs, load_pack
-
-
-def token_key(token):
-    return " ".join(unicodedata.normalize("NFC", token).casefold().split())
-
-
-def digest(payload):
-    return sha256(_canonical(payload).encode("utf-8")).hexdigest()
+from catalog_text import digest, token_key
 
 
 def semantic_rule(record):

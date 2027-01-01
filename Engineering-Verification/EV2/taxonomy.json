@@ -1,0 +1,537 @@
+{
+  "version": "ev2.taxonomy@1",
+  "categories": {
+    "battery": {
+      "title": "Battery systems",
+      "parents": [],
+      "aliases": [
+        "battery pack",
+        "cells",
+        "accumulator"
+      ],
+      "coverage": "missing"
+    },
+    "battery.chemistry": {
+      "title": "Battery chemistry and cell selection",
+      "parents": [
+        "battery"
+      ],
+      "aliases": [
+        "Li-ion",
+        "LFP",
+        "LiFePO4",
+        "LiPo",
+        "NiMH",
+        "lead acid"
+      ],
+      "coverage": "missing"
+    },
+    "battery.charge": {
+      "title": "Battery charging",
+      "parents": [
+        "battery"
+      ],
+      "aliases": [
+        "charger",
+        "CC-CV",
+        "recharge"
+      ],
+      "coverage": "missing"
+    },
+    "battery.discharge": {
+      "title": "Battery discharge and available current",
+      "parents": [
+        "battery"
+      ],
+      "aliases": [
+        "C-rate",
+        "discharge current"
+      ],
+      "coverage": "candidate"
+    },
+    "battery.bms": {
+      "title": "BMS, balancing and battery protection",
+      "parents": [
+        "battery",
+        "protection"
+      ],
+      "aliases": [
+        "BMS",
+        "battery management",
+        "cell balancing",
+        "cutoff"
+      ],
+      "coverage": "missing"
+    },
+    "battery.voltage": {
+      "title": "Battery pack voltage and reference",
+      "parents": [
+        "battery"
+      ],
+      "aliases": [
+        "cell voltage",
+        "series cells"
+      ],
+      "coverage": "candidate"
+    },
+    "battery.thermal": {
+      "title": "Battery thermal operating conditions",
+      "parents": [
+        "battery",
+        "thermal"
+      ],
+      "aliases": [
+        "battery temperature",
+        "derating"
+      ],
+      "coverage": "missing"
+    },
+    "battery.wiring": {
+      "title": "Battery wiring and interconnect",
+      "parents": [
+        "battery",
+        "wiring"
+      ],
+      "aliases": [
+        "battery cable",
+        "connector",
+        "harness"
+      ],
+      "coverage": "missing"
+    },
+    "battery.storage": {
+      "title": "Battery storage and handling",
+      "parents": [
+        "battery"
+      ],
+      "aliases": [
+        "shelf life",
+        "storage charge"
+      ],
+      "coverage": "missing"
+    },
+    "protection": {
+      "title": "Protection",
+      "parents": [],
+      "aliases": [
+        "overcurrent",
+        "protection devices"
+      ],
+      "coverage": "candidate"
+    },
+    "protection.fuse": {
+      "title": "Fuse coordination and ratings",
+      "parents": [
+        "protection"
+      ],
+      "aliases": [
+        "fusing",
+        "trip current"
+      ],
+      "coverage": "candidate"
+    },
+    "thermal": {
+      "title": "Thermal operating conditions",
+      "parents": [],
+      "aliases": [
+        "ambient",
+        "temperature"
+      ],
+      "coverage": "missing"
+    },
+    "wiring": {
+      "title": "Wiring and electrical reference",
+      "parents": [],
+      "aliases": [
+        "cables",
+        "grounding"
+      ],
+      "coverage": "missing"
+    },
+    "power": {
+      "title": "Power distribution",
+      "parents": [],
+      "aliases": [
+        "supply",
+        "bus power"
+      ],
+      "coverage": "candidate"
+    },
+    "power.rail": {
+      "title": "Rail voltage and current envelopes",
+      "parents": [
+        "power"
+      ],
+      "aliases": [
+        "power rail",
+        "rail load"
+      ],
+      "coverage": "candidate"
+    },
+    "power.reverse": {
+      "title": "Reverse current and backfeed",
+      "parents": [
+        "power.rail",
+        "protection"
+      ],
+      "aliases": [
+        "regeneration",
+        "backfeed"
+      ],
+      "coverage": "candidate"
+    },
+    "power.merge": {
+      "title": "Redundant supply and power path",
+      "parents": [
+        "power",
+        "conversion"
+      ],
+      "aliases": [
+        "power OR",
+        "power merge"
+      ],
+      "coverage": "candidate"
+    },
+    "conversion": {
+      "title": "Regulation and conversion",
+      "parents": [],
+      "aliases": [
+        "DC-DC",
+        "converter",
+        "buck",
+        "boost"
+      ],
+      "coverage": "candidate"
+    },
+    "conversion.regulator": {
+      "title": "Regulator operating envelope",
+      "parents": [
+        "conversion"
+      ],
+      "aliases": [
+        "voltage regulator"
+      ],
+      "coverage": "candidate"
+    },
+    "motor": {
+      "title": "Motors and motor drives",
+      "parents": [],
+      "aliases": [
+        "actuator",
+        "stepper",
+        "H-bridge",
+        "brushed motor"
+      ],
+      "coverage": "missing"
+    },
+    "motor.load": {
+      "title": "Motor current and startup",
+      "parents": [
+        "motor"
+      ],
+      "aliases": [
+        "stall",
+        "inrush",
+        "motor winding"
+      ],
+      "coverage": "missing"
+    },
+    "motor.regeneration": {
+      "title": "Motor regenerative operating mode",
+      "parents": [
+        "motor"
+      ],
+      "aliases": [
+        "regenerative braking"
+      ],
+      "coverage": "missing"
+    },
+    "sensing": {
+      "title": "Sensors and signal acquisition",
+      "parents": [],
+      "aliases": [
+        "sensor",
+        "transducer",
+        "ADC"
+      ],
+      "coverage": "missing"
+    },
+    "signals": {
+      "title": "Signal interfaces",
+      "parents": [],
+      "aliases": [],
+      "coverage": "candidate"
+    },
+    "signals.analog": {
+      "title": "Analog signal and input envelopes",
+      "parents": [
+        "signals"
+      ],
+      "aliases": [
+        "analog link",
+        "signal level"
+      ],
+      "coverage": "candidate"
+    },
+    "signals.digital": {
+      "title": "Digital interface voltages and thresholds",
+      "parents": [
+        "signals"
+      ],
+      "aliases": [
+        "GPIO",
+        "digital link",
+        "logic level"
+      ],
+      "coverage": "candidate"
+    },
+    "communications": {
+      "title": "Communications and buses",
+      "parents": [],
+      "aliases": [
+        "CAN",
+        "SPI",
+        "UART",
+        "I2C",
+        "bus interface"
+      ],
+      "coverage": "missing"
+    },
+    "communications.protocol": {
+      "title": "Protocol-specific limits and termination",
+      "parents": [
+        "communications"
+      ],
+      "aliases": [
+        "CAN termination",
+        "bus timing"
+      ],
+      "coverage": "missing"
+    },
+    "clock": {
+      "title": "Clock and crystal interfaces",
+      "parents": [],
+      "aliases": [
+        "crystal",
+        "oscillator"
+      ],
+      "coverage": "candidate"
+    },
+    "reference": {
+      "title": "Ground and reference voltage",
+      "parents": [
+        "wiring",
+        "power"
+      ],
+      "aliases": [
+        "ground link",
+        "return path"
+      ],
+      "coverage": "candidate"
+    },
+    "passives": {
+      "title": "Passives and indicators",
+      "parents": [],
+      "aliases": [],
+      "coverage": "candidate"
+    },
+    "passives.resistor": {
+      "title": "Resistor dissipation",
+      "parents": [
+        "passives",
+        "thermal"
+      ],
+      "aliases": [
+        "series resistor",
+        "I squared R"
+      ],
+      "coverage": "candidate"
+    },
+    "passives.led": {
+      "title": "LED indicator current",
+      "parents": [
+        "passives"
+      ],
+      "aliases": [
+        "indicator LED"
+      ],
+      "coverage": "candidate"
+    },
+    "thermal.dissipation": {
+      "title": "DC loss and applicable power rating",
+      "parents": [
+        "thermal"
+      ],
+      "aliases": [
+        "power stress",
+        "dissipation"
+      ],
+      "coverage": "candidate"
+    },
+    "dependency": {
+      "title": "Dependency and derivation templates",
+      "parents": [],
+      "aliases": [
+        "relationship",
+        "lineage",
+        "dependency"
+      ],
+      "coverage": "missing"
+    },
+    "variant": {
+      "title": "Part variants and conditions",
+      "parents": [],
+      "aliases": [
+        "device variant",
+        "operating conditions",
+        "part number"
+      ],
+      "coverage": "missing"
+    }
+  },
+  "classification": {
+    "EOM-R-200001@1": [
+      "power.rail"
+    ],
+    "EOM-R-200002@1": [
+      "power.rail"
+    ],
+    "EOM-R-200003@1": [
+      "power.reverse"
+    ],
+    "EOM-R-200004@1": [
+      "power.reverse"
+    ],
+    "EOM-R-200005@1": [
+      "power.reverse"
+    ],
+    "EOM-R-200006@1": [
+      "power.reverse"
+    ],
+    "EOM-R-200007@1": [
+      "power.merge"
+    ],
+    "EOM-R-200008@1": [
+      "power.merge"
+    ],
+    "EOM-R-200009@1": [
+      "battery.voltage"
+    ],
+    "EOM-R-200010@1": [
+      "battery.discharge"
+    ],
+    "EOM-R-200011@1": [
+      "protection.fuse"
+    ],
+    "EOM-R-200012@1": [
+      "protection.fuse"
+    ],
+    "EOM-R-200013@1": [
+      "protection.fuse"
+    ],
+    "EOM-R-200014@1": [
+      "conversion.regulator"
+    ],
+    "EOM-R-200015@1": [
+      "thermal.dissipation"
+    ],
+    "EOM-R-300001@1": [
+      "signals.analog"
+    ],
+    "EOM-R-300002@1": [
+      "signals.analog"
+    ],
+    "EOM-R-300003@1": [
+      "signals.analog"
+    ],
+    "EOM-R-300004@1": [
+      "signals.analog"
+    ],
+    "EOM-R-300005@1": [
+      "signals.digital"
+    ],
+    "EOM-R-300006@1": [
+      "signals.digital"
+    ],
+    "EOM-R-300007@1": [
+      "signals.digital"
+    ],
+    "EOM-R-300008@1": [
+      "clock"
+    ],
+    "EOM-R-300009@1": [
+      "reference"
+    ],
+    "EOM-R-300010@1": [
+      "passives.resistor"
+    ],
+    "EOM-R-300011@1": [
+      "passives.led"
+    ]
+  },
+  "related_rules": [
+    [
+      "EOM-R-200001@1",
+      "EOM-R-200002@1"
+    ],
+    [
+      "EOM-R-200001@1",
+      "EOM-R-200003@1"
+    ],
+    [
+      "EOM-R-200002@1",
+      "EOM-R-200006@1"
+    ],
+    [
+      "EOM-R-200009@1",
+      "EOM-R-200010@1"
+    ],
+    [
+      "EOM-R-200007@1",
+      "EOM-R-200008@1"
+    ],
+    [
+      "EOM-R-200009@1",
+      "EOM-R-300009@1"
+    ],
+    [
+      "EOM-R-200015@1",
+      "EOM-R-300010@1"
+    ],
+    [
+      "EOM-R-300001@1",
+      "EOM-R-300005@1"
+    ],
+    [
+      "EOM-R-300004@1",
+      "EOM-R-300006@1"
+    ]
+  ],
+  "category_hints": {
+    "battery": [
+      "protection",
+      "power.rail"
+    ],
+    "battery.bms": [
+      "protection.fuse"
+    ],
+    "battery.wiring": [
+      "reference"
+    ],
+    "motor": [
+      "power.rail",
+      "thermal.dissipation"
+    ],
+    "motor.regeneration": [
+      "power.reverse"
+    ],
+    "sensing": [
+      "signals.analog",
+      "signals.digital"
+    ],
+    "communications": [
+      "signals.digital",
+      "clock"
+    ]
+  }
+}

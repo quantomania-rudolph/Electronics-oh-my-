@@ -13,6 +13,7 @@ if __name__ == "__main__":
 from catalog import _canonical, _read
 from cli import read, supplied
 from index import Catalog, rebuild, search
+from guided import export as export_guided, plan as plan_guided
 from interchange import MAX_ARTIFACT, MAX_INPUT
 from runtime import run
 from translation import translate
@@ -64,6 +65,16 @@ def main(argv=None):
     execute.add_argument("--source", action="append", default=[], metavar="ID=PATH")
     _catalog_options(execute)
     _review_options(execute)
+    for name in ("guided-plan", "guided-run", "guided-export"):
+        guided = sub.add_parser(name)
+        guided.add_argument("design")
+        guided.add_argument("application")
+        guided.add_argument("--overlay")
+        guided.add_argument("--source", action="append", default=[], metavar="ID=PATH")
+        _catalog_options(guided)
+        _review_options(guided)
+        if name == "guided-export":
+            guided.add_argument("--design-only", action="store_true")
     args = parser.parse_args(argv)
     try:
         if args.command == "search":
@@ -80,6 +91,19 @@ def main(argv=None):
                 trust = _trust(args.trust)
                 if args.command == "translate":
                     result = translate(catalog, read(args.observation), artifacts=evidence, trusted_observations=trust)
+                elif args.command.startswith("guided-"):
+                    design, request = read(args.design), read(args.application)
+                    options = {"artifacts": supplied(args.source, MAX_ARTIFACT),
+                               "overlay": read(args.overlay) if args.overlay else None}
+                    if args.command == "guided-plan":
+                        result = plan_guided(catalog, design, request, **options)
+                    elif args.command == "guided-export":
+                        result = export_guided(catalog, design, request, trusted_receipts=trust, **options)
+                        if args.design_only:
+                            result = result["design"]
+                    else:
+                        result = run(catalog, design, application=request, catalog_artifacts=evidence,
+                                     trusted_receipts=trust, **options)
                 else:
                     result = run(catalog, read(args.design), artifacts=supplied(args.source, MAX_ARTIFACT),
                                  catalog_artifacts=evidence, overlay=read(args.overlay) if args.overlay else None,

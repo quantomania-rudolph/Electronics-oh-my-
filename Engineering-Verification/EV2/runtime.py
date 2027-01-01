@@ -13,7 +13,7 @@ from translation import artifact_verified, encloses_context, exact, translate
 @lru_cache(maxsize=1)
 def engine_pin():
     root = Path(__file__).resolve().parent
-    sources = ("catalog.py", "catalog.schema.json", "index.py", "review.py", "runtime.py", "translation.py")
+    sources = ("catalog.py", "catalog_text.py", "catalog.schema.json", "index.py", "review.py", "runtime.py", "translation.py", "guided.py")
     return digest({name: sha256((root / name).read_bytes()).hexdigest() for name in sources})
 
 
@@ -378,15 +378,21 @@ def compare_bound_intervals(record, demand_bounds, limit_bounds):
     return _compare(demand, limit, expression["op"], expression["equality"], expression["overlap"])
 
 
-def _compute(catalog, design, trace, facts, record, scope, subject, subjects, rule, translations):
+def _compute(catalog, design, trace, facts, record, scope, subject, subjects, rule, translations, explicit=None):
     relation = design["dependency_graph"]["relations"].get(subject) if scope == "relation" else None
     role_values = relation["bindings"] if not rule and relation is not None else {}
     if not rule and (relation is None or role_values.keys() != (record["bindings"].keys() | record["outputs"].keys())):
         return "UNKNOWN", "dependency_role_inventory_mismatch", {}, {}
 
+    if not rule and explicit is not None and all(value is not None for value in explicit.values()) and explicit != role_values:
+        return "UNKNOWN", "explicit_dependency_binding_mismatch", {}, {}
+    chosen = role_values if explicit is None else explicit
+
     def resolve(slots):
-        return {key: _bind(catalog, design, trace, facts, slot, scope, subject, subjects,
-                           translations, role_values.get(key)) for key, slot in sorted(slots.items())}
+        return {key: ({"state": "missing", "reason": "explicit_operand_missing"}
+                      if explicit is not None and chosen[key] is None else
+                      _bind(catalog, design, trace, facts, slot, scope, subject, subjects,
+                            translations, chosen.get(key))) for key, slot in sorted(slots.items())}
 
     bindings = resolve(record["bindings"])
     if not rule:
@@ -431,7 +437,7 @@ def _compute(catalog, design, trace, facts, record, scope, subject, subjects, ru
 
 
 def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None,
-        trusted_receipts=(), cache=None, expected_lock=None, workflow=None, submissions=None):
+        trusted_receipts=(), cache=None, expected_lock=None, workflow=None, submissions=None, application=None):
     """Execute a validated B6 design and then evaluate pinned catalog records."""
     from verification import run as run_ev1
 
@@ -441,6 +447,14 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
     lock = {"schema_version": "ev2.application@1", "engine_sha256": engine_pin(),
             "ev1_lock_sha256": upstream["lock_sha256"], "catalog_semantic_sha256": catalog.summary["semantic_sha256"],
             "pack_sha256": {pin: item["sha256"] for pin, item in catalog.summary["packs"].items()}}
+    if application is not None:
+        from guided import approval_subject, selections
+
+        explicit = selections(catalog, design, application)
+        selection_pin = approval_subject(catalog, upstream["lock_sha256"], application, overlay or {})
+        lock["guided_application_sha256"] = selection_pin
+    else:
+        explicit, selection_pin = None, None
     lock_sha256 = digest(lock)
     if expected_lock is not None and expected_lock != lock_sha256:
         raise ValueError("EV2 application lock mismatch")
@@ -453,12 +467,17 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
     overlay = {} if overlay is None else overlay
     validate_overlay(overlay)
     overlay_subject = overlay_receipt(catalog, upstream["lock_sha256"], overlay)
+    selection_verified = selection_pin is None or selection_pin in trusted
     review_ok = not overlay or overlay_subject in trusted
     facts = overlay if review_ok else {}
     unknown_policies = set(facts.get("policies", ())) - catalog.records["policies"].keys()
     if unknown_policies:
         raise ValueError(f"unknown policy pins: {sorted(unknown_policies)}")
     subjects = _subjects(design, catalog, facts)
+    if explicit is not None:
+        for _, scope, key in explicit:
+            if (scope, key) not in subjects:
+                raise ValueError(f"selection requires an active graph subject: {scope}/{key}")
     translations = {}
     translated = []
     for assertion in sorted(facts.get("bindings", ()), key=digest):
@@ -489,6 +508,15 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
     consumed = Counter()
     groups = [(groups, True) for groups in catalog.duplicate_groups.values()]
     groups.extend(((pin,), False) for pin in sorted(records["dependencies"]))
+    if explicit is not None:
+        group_by_pin = {pin: pins for pins, _ in groups for pin in pins}
+        requested = {}
+        for pin, scope, subject in sorted(explicit):
+            identity = group_by_pin[pin], scope, subject
+            if identity in requested:
+                raise ValueError(f"duplicate equivalent selection for {subject}")
+            requested[identity] = pin
+        groups = [((pin,), pin in records["rules"]) for pin in sorted({key[0] for key in explicit})]
     for pins, rule in groups:
         table = records["rules" if rule else "dependencies"]
         admissions = {pin: _admission(catalog, table[pin], by_hash, trusted) for pin in pins}
@@ -498,6 +526,11 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
         for (scope, key), details in sorted(subjects.items()):
             if scope != selector["scope"]:
                 continue
+            chosen = None
+            if explicit is not None:
+                chosen = explicit.get((usable, scope, key))
+                if chosen is None:
+                    continue
             applies, reason = _applies(record, details, mode)
             if applies and any("reverse_link" in slot.get("conditions", {}) for slot in record["bindings"].values()):
                 applies, reason = _reverse_flow(design, upstream["trace"], key, details.get("reverse_flow"))
@@ -510,24 +543,28 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
                 outcome = "N/A"
             elif applies is True:
                 blocker = admissions[usable]
-                if any(pin in ambiguous_versions for pin in pins):
+                if explicit is None and any(pin in ambiguous_versions for pin in pins):
                     blocker = "record_revision_selection_required"
                 if usable in soft:
                     blocker = "soft_duplicate_review_required"
                 if policy and not all(artifact_verified(s, by_hash) for s in records["policies"][policy]["sources"]):
                     blocker = "policy_source_unverified"
+                if not selection_verified:
+                    blocker = "guided_application_approval_missing_or_stale"
                 if blocker:
                     reason = blocker
                     # Keep discovery diagnostic. Candidate checks do not reach the comparator.
                     if rule:
                         inputs = {
-                            slot: _bind(catalog, design, upstream["trace"], facts, spec, scope, key,
-                                        subjects, translations)
+                            slot: ({"state": "missing", "reason": "explicit_operand_missing"}
+                                   if chosen is not None and chosen[slot] is None else
+                                   _bind(catalog, design, upstream["trace"], facts, spec, scope, key,
+                                         subjects, translations, chosen[slot] if chosen is not None else None))
                             for slot, spec in sorted(record["bindings"].items())
                         }
                 else:
                     outcome, reason, inputs, outputs = _compute(catalog, design, upstream["trace"],
-                                                                facts, record, scope, key, subjects, rule, translations)
+                                                                facts, record, scope, key, subjects, rule, translations, chosen)
             if outcome == "PASS":
                 consumed.update(item["value"] for item in inputs.values())
             required = not rule or record["severity"] == "blocking"
@@ -546,9 +583,11 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
         if design["scenario"] in requirement["scenario_ids"]
         and coverage.get("requirements", {}).get(key, {}).get("status") != "CONSUMED_BY_CHECK"
     )
-    if upstream["status"] == "blocked" or not review_ok or requests or unconsumed or any(
+    open_requirements = sorted(set(application["open_requirements"])) if application is not None else []
+    if (upstream["status"] == "blocked" or not review_ok or not selection_verified
+            or open_requirements or requests or unconsumed or any(
         item["required"] and item["outcome"] == "FAIL" for item in evaluations
-    ):
+    )):
         status = "blocked"
     else:
         status = "declared_checks_satisfied"
@@ -563,4 +602,7 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
                   "shared_value_reads": {value: count for value, count in sorted(consumed.items()) if count > 1},
               },
               "term_dispositions": {pin: records["terms"][pin]["state"] for pin in sorted(records["terms"])}}
+    if explicit is not None:
+        result["guided"] = {"approval_subject": selection_pin, "approval_verified": selection_verified,
+                            "open_requirements": open_requirements}
     return dict(result, report_sha256=digest(result))

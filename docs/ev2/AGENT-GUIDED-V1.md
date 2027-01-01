@@ -30,3 +30,6 @@ HOLD. Preserve that candidate, the source cross-reviews, and the frozen
 
 Implementation ships on `ev2/agent-guided-v1` against main. The existing
 automatic-binding results remain historical evidence for the earlier gate.
+
+See [Discovery and explicit application](AGENT-GUIDED-CLI.md) for the shipped
+commands, review protocol and builder evidence.
