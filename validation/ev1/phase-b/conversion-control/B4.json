@@ -1,0 +1,433 @@
+{
+  "b6": {
+    "expected": "Lossless semantic round trip; reject unknown version and changed source/adapter lock.",
+    "input_revision": 1,
+    "prepared_input": "gold and poison declarative sections; B6 wire mapping pending",
+    "status": "API_UNAVAILABLE"
+  },
+  "design_id": "cp.conversion.4",
+  "evidence_class": "authentic_component_backed",
+  "family": "B4",
+  "gold": {
+    "checks": {
+      "bus_input": {
+        "component": "sense",
+        "demand": "bus",
+        "limit": "bus_limit",
+        "predicate": "within",
+        "revision": 1
+      },
+      "supply": {
+        "component": "sense",
+        "demand": "supply",
+        "limit": "supply_limit",
+        "predicate": "within",
+        "revision": 1
+      }
+    },
+    "description": "Kelvin taps refer to corresponding shunt endpoints, approximate ideal model, 25 \u00b0C. Distinct load/sensing/supply roles. Shared circuit reference, no galvanic isolation claim, I2C pullups out of scope.",
+    "facts": {
+      "bus_limit": {
+        "bounds": [
+          "0",
+          "36"
+        ],
+        "component": "sense",
+        "conditions": "VBUS measurement window, not logic supply or ADC scaling ceiling",
+        "document": "ina226.pdf",
+        "locator": "Printed p5 \u00a75.5 bus voltage input range and footnote 1",
+        "property": "VBUS",
+        "unit": "V",
+        "variant": "INA226AIDGSR"
+      },
+      "supply_limit": {
+        "bounds": [
+          "2.7",
+          "5.5"
+        ],
+        "component": "sense",
+        "conditions": "Supply to common GND, not high-side sense range",
+        "document": "ina226.pdf",
+        "locator": "Printed p6 \u00a75.5 Operating supply range; p3 VS pin",
+        "property": "VS",
+        "unit": "V",
+        "variant": "INA226AIDGSR"
+      }
+    },
+    "label": "High-side INA226 shunt monitor",
+    "missing_information": {
+      "acs724": "Flagged original skipped. Obtain authorized exact 05AB sensitivity, offset, supply and isolation context before modeling.",
+      "ads1115": "Prior seed download pin mismatch. No ADS1115 fact admitted."
+    },
+    "nets": {
+      "clk": {
+        "domain": "signal",
+        "endpoints": [
+          "host.scl:bidirectional",
+          "sense.scl:bidirectional"
+        ]
+      },
+      "common": {
+        "domain": "power",
+        "endpoints": [
+          "src.g:return",
+          "load.g:return",
+          "sense.g:return",
+          "host.g:return"
+        ]
+      },
+      "data": {
+        "domain": "signal",
+        "endpoints": [
+          "host.sda:bidirectional",
+          "sense.sda:bidirectional"
+        ]
+      },
+      "downstream": {
+        "domain": "power",
+        "endpoints": [
+          "shunt.down:passive",
+          "load.v:load:g"
+        ]
+      },
+      "logic": {
+        "domain": "power",
+        "endpoints": [
+          "src.vlogic:source:g",
+          "sense.vs:load:g",
+          "host.v:load:g"
+        ]
+      },
+      "sense_n": {
+        "domain": "signal",
+        "endpoints": [
+          "shunt.sensedown:passive",
+          "sense.inn:load"
+        ]
+      },
+      "sense_p": {
+        "domain": "signal",
+        "endpoints": [
+          "shunt.senseup:passive",
+          "sense.inp:load"
+        ]
+      },
+      "upstream": {
+        "domain": "power",
+        "endpoints": [
+          "src.v:source:g",
+          "shunt.up:passive"
+        ]
+      },
+      "vbus": {
+        "domain": "signal",
+        "endpoints": [
+          "shunt.sensedown2:passive",
+          "sense.vbus:load"
+        ]
+      }
+    },
+    "parts": {
+      "host": "I2C controller",
+      "load": "instrumented load",
+      "sense": "INA226AIDGSR",
+      "shunt": "mock 10 m\u03a9",
+      "src": "ideal 12 V load rail and 3.3 V logic rail"
+    },
+    "relations": {
+      "sense_drop": {
+        "operation": "shunt_drop",
+        "reads": {
+          "amps": "i",
+          "ohms": "r"
+        },
+        "revision": 1,
+        "writes": {
+          "volts": "drop"
+        }
+      }
+    },
+    "required_outputs": [
+      "drop"
+    ],
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions."
+    },
+    "unbound_evidence": {},
+    "values": {
+      "bus": {
+        "bounds": [
+          "12",
+          "12"
+        ],
+        "component": "sense",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "drop": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "i": {
+        "bounds": [
+          "1",
+          "2"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "r": {
+        "bounds": [
+          "0.01",
+          "0.01"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "Ohm"
+      },
+      "supply": {
+        "bounds": [
+          "3.3",
+          "3.3"
+        ],
+        "component": "sense",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "observed": null,
+  "oracle_basis": "Independent hand arithmetic and document applicability",
+  "poison": {
+    "checks": {
+      "bus_input": {
+        "component": "sense",
+        "demand": "bus",
+        "limit": "bus_limit",
+        "predicate": "within",
+        "revision": 1
+      },
+      "supply": {
+        "component": "sense",
+        "demand": "supply",
+        "limit": "supply_limit",
+        "predicate": "within",
+        "revision": 1
+      }
+    },
+    "description": "Kelvin taps refer to corresponding shunt endpoints, approximate ideal model, 25 \u00b0C. Distinct load/sensing/supply roles. Shared circuit reference, no galvanic isolation claim, I2C pullups out of scope.",
+    "facts": {
+      "bus_limit": {
+        "bounds": [
+          "0",
+          "36"
+        ],
+        "component": "sense",
+        "conditions": "VBUS measurement window, not logic supply or ADC scaling ceiling",
+        "document": "ina226.pdf",
+        "locator": "Printed p5 \u00a75.5 bus voltage input range and footnote 1",
+        "property": "VBUS",
+        "unit": "V",
+        "variant": "INA226AIDGSR"
+      },
+      "supply_limit": {
+        "bounds": [
+          "2.7",
+          "5.5"
+        ],
+        "component": "sense",
+        "conditions": "Supply to common GND, not high-side sense range",
+        "document": "ina226.pdf",
+        "locator": "Printed p6 \u00a75.5 Operating supply range; p3 VS pin",
+        "property": "VS",
+        "unit": "V",
+        "variant": "INA226AIDGSR"
+      }
+    },
+    "label": "High-side INA226 shunt monitor",
+    "missing_information": {
+      "acs724": "Flagged original skipped. Obtain authorized exact 05AB sensitivity, offset, supply and isolation context before modeling.",
+      "ads1115": "Prior seed download pin mismatch. No ADS1115 fact admitted.",
+      "shunt": "Supply exact shunt resistance, temperature applicability and tolerance."
+    },
+    "nets": {
+      "clk": {
+        "domain": "signal",
+        "endpoints": [
+          "host.scl:bidirectional",
+          "sense.scl:bidirectional"
+        ]
+      },
+      "common": {
+        "domain": "power",
+        "endpoints": [
+          "src.g:return",
+          "load.g:return",
+          "sense.g:return",
+          "host.g:return"
+        ]
+      },
+      "data": {
+        "domain": "signal",
+        "endpoints": [
+          "host.sda:bidirectional",
+          "sense.sda:bidirectional"
+        ]
+      },
+      "downstream": {
+        "domain": "power",
+        "endpoints": [
+          "shunt.down:passive",
+          "load.v:load:g"
+        ]
+      },
+      "logic": {
+        "domain": "power",
+        "endpoints": [
+          "src.vlogic:source:g",
+          "sense.vs:load:g",
+          "host.v:load:g"
+        ]
+      },
+      "sense_n": {
+        "domain": "signal",
+        "endpoints": [
+          "shunt.sensedown:passive",
+          "sense.inn:load"
+        ]
+      },
+      "sense_p": {
+        "domain": "signal",
+        "endpoints": [
+          "shunt.senseup:passive",
+          "sense.inp:load"
+        ]
+      },
+      "upstream": {
+        "domain": "power",
+        "endpoints": [
+          "src.v:source:g",
+          "shunt.up:passive"
+        ]
+      },
+      "vbus": {
+        "domain": "signal",
+        "endpoints": [
+          "shunt.sensedown2:passive",
+          "sense.vbus:load"
+        ]
+      }
+    },
+    "parts": {
+      "host": "I2C controller",
+      "load": "instrumented load",
+      "sense": "INA226AIDGSR",
+      "shunt": "mock 10 m\u03a9",
+      "src": "ideal 12 V load rail and 3.3 V logic rail"
+    },
+    "relations": {
+      "sense_drop": {
+        "operation": "shunt_drop",
+        "reads": {
+          "amps": "i",
+          "ohms": "r"
+        },
+        "revision": 1,
+        "writes": {
+          "volts": "drop"
+        }
+      }
+    },
+    "required_outputs": [
+      "drop"
+    ],
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions."
+    },
+    "unbound_evidence": {},
+    "values": {
+      "bus": {
+        "bounds": [
+          "12",
+          "12"
+        ],
+        "component": "sense",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "drop": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "i": {
+        "bounds": [
+          "1",
+          "2"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "r": {
+        "bounds": null,
+        "component": null,
+        "kind": "absolute",
+        "request": "shunt",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "Ohm"
+      },
+      "supply": {
+        "bounds": [
+          "3.3",
+          "3.3"
+        ],
+        "component": "sense",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "poison_change": "Remove shunt resistance and request missing value.",
+  "schema_version": 1,
+  "title": "Current path and independent INA226 measurement"
+}

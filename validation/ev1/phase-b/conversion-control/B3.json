@@ -1,0 +1,384 @@
+{
+  "b6": {
+    "expected": "Lossless semantic round trip; reject unknown version and changed source/adapter lock.",
+    "input_revision": 1,
+    "prepared_input": "gold and poison declarative sections; B6 wire mapping pending",
+    "status": "API_UNAVAILABLE"
+  },
+  "design_id": "cp.conversion.3",
+  "evidence_class": "authentic_component_backed",
+  "family": "B3",
+  "gold": {
+    "checks": {
+      "vcc": {
+        "component": "can",
+        "demand": "vcc_v",
+        "limit": "vcc_limit",
+        "predicate": "within",
+        "revision": 1
+      },
+      "vio": {
+        "component": "can",
+        "demand": "vio_v",
+        "limit": "vio_limit",
+        "predicate": "within",
+        "revision": 1
+      }
+    },
+    "description": "Normal (S low), same reference, two 120 \u03a9 end terminations across CANH/CANL, 5 V bus supply and 3.3 V logic. No timing, physical-layer EMC or receiver qualification.",
+    "facts": {
+      "vcc_limit": {
+        "bounds": [
+          "4.5",
+          "5.5"
+        ],
+        "component": "can",
+        "conditions": "Supply relative to GND",
+        "document": "tcan1051hgv.pdf",
+        "locator": "Printed p8 \u00a76.4 VCC row",
+        "property": "VCC",
+        "unit": "V",
+        "variant": "TCAN1051HGV"
+      },
+      "vio_limit": {
+        "bounds": [
+          "2.8",
+          "5.5"
+        ],
+        "component": "can",
+        "conditions": "V suffix supply relative to GND",
+        "document": "tcan1051hgv.pdf",
+        "locator": "Printed p8 \u00a76.4 VIO row",
+        "property": "VIO",
+        "unit": "V",
+        "variant": "TCAN1051HGV"
+      }
+    },
+    "label": "CAN dual rails in normal mode",
+    "missing_information": {},
+    "nets": {
+      "h": {
+        "domain": "signal",
+        "endpoints": [
+          "can.h:bidirectional",
+          "peer.h:bidirectional",
+          "term1.h:passive",
+          "term2.h:passive"
+        ]
+      },
+      "l": {
+        "domain": "signal",
+        "endpoints": [
+          "can.l:bidirectional",
+          "peer.l:bidirectional",
+          "term1.l:passive",
+          "term2.l:passive"
+        ]
+      },
+      "mode": {
+        "directed": true,
+        "domain": "signal",
+        "endpoints": [
+          "mcu.mode:source",
+          "can.s:load"
+        ]
+      },
+      "ref": {
+        "domain": "power",
+        "endpoints": [
+          "supply.g:return",
+          "can.g:return",
+          "mcu.g:return",
+          "peer.g:return"
+        ]
+      },
+      "rx": {
+        "directed": true,
+        "domain": "signal",
+        "endpoints": [
+          "can.rxd:source",
+          "mcu.rx:load"
+        ]
+      },
+      "tx": {
+        "directed": true,
+        "domain": "signal",
+        "endpoints": [
+          "mcu.tx:source",
+          "can.txd:load"
+        ]
+      },
+      "vcc": {
+        "domain": "power",
+        "endpoints": [
+          "supply.v5:source:g",
+          "can.vcc:load:g"
+        ]
+      },
+      "vio": {
+        "domain": "power",
+        "endpoints": [
+          "supply.v33:source:g",
+          "can.vio:load:g",
+          "mcu.v:load:g"
+        ]
+      }
+    },
+    "parts": {
+      "can": "TCAN1051HGV",
+      "mcu": "3.3 V controller",
+      "peer": "remote CAN node",
+      "supply": "ideal dual rail",
+      "term1": "120 ohm",
+      "term2": "120 ohm"
+    },
+    "relations": {
+      "vcc_trace": {
+        "operation": "identity",
+        "reads": {
+          "input": "vcc_v"
+        },
+        "revision": 1,
+        "writes": {
+          "output": "observed_vcc"
+        }
+      }
+    },
+    "required_outputs": [
+      "observed_vcc"
+    ],
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions."
+    },
+    "unbound_evidence": {
+      "can.cm": "Receiver normal-mode common mode \u00b130 V; never a rail limit."
+    },
+    "values": {
+      "observed_vcc": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "vcc_v": {
+        "bounds": [
+          "5",
+          "5"
+        ],
+        "component": "can",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "vio_v": {
+        "bounds": [
+          "3.3",
+          "3.3"
+        ],
+        "component": "can",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "observed": null,
+  "oracle_basis": "Independent hand arithmetic and document applicability",
+  "poison": {
+    "checks": {
+      "vcc": {
+        "component": "can",
+        "demand": "vcc_v",
+        "limit": "vcc_limit",
+        "predicate": "within",
+        "revision": 1
+      },
+      "vio": {
+        "component": "can",
+        "demand": "vio_v",
+        "limit": "vio_limit",
+        "predicate": "within",
+        "revision": 1
+      }
+    },
+    "description": "Normal (S low), same reference, two 120 \u03a9 end terminations across CANH/CANL, 5 V bus supply and 3.3 V logic. No timing, physical-layer EMC or receiver qualification.",
+    "facts": {
+      "vcc_limit": {
+        "bounds": [
+          "4.5",
+          "5.5"
+        ],
+        "component": "can",
+        "conditions": "Supply relative to GND",
+        "document": "tcan1051hgv.pdf",
+        "locator": "Printed p8 \u00a76.4 VCC row",
+        "property": "VCC",
+        "unit": "V",
+        "variant": "TCAN1051HGV"
+      },
+      "vio_limit": {
+        "bounds": [
+          "2.8",
+          "5.5"
+        ],
+        "component": "can",
+        "conditions": "V suffix supply relative to GND",
+        "document": "tcan1051hgv.pdf",
+        "locator": "Printed p8 \u00a76.4 VIO row",
+        "property": "VIO",
+        "unit": "V",
+        "variant": "TCAN1051HGV"
+      }
+    },
+    "label": "CAN dual rails in normal mode",
+    "missing_information": {},
+    "nets": {
+      "h": {
+        "domain": "signal",
+        "endpoints": [
+          "can.h:bidirectional",
+          "peer.h:bidirectional",
+          "term1.h:passive",
+          "term2.h:passive"
+        ]
+      },
+      "l": {
+        "domain": "signal",
+        "endpoints": [
+          "can.l:bidirectional",
+          "peer.l:bidirectional",
+          "term1.l:passive",
+          "term2.l:passive"
+        ]
+      },
+      "mode": {
+        "directed": true,
+        "domain": "signal",
+        "endpoints": [
+          "mcu.mode:source",
+          "can.s:load"
+        ]
+      },
+      "ref": {
+        "domain": "power",
+        "endpoints": [
+          "supply.g:return",
+          "can.g:return",
+          "mcu.g:return",
+          "peer.g:return"
+        ]
+      },
+      "rx": {
+        "directed": true,
+        "domain": "signal",
+        "endpoints": [
+          "can.rxd:source",
+          "mcu.rx:load"
+        ]
+      },
+      "tx": {
+        "directed": true,
+        "domain": "signal",
+        "endpoints": [
+          "mcu.tx:source",
+          "can.txd:load"
+        ]
+      },
+      "vcc": {
+        "domain": "power",
+        "endpoints": [
+          "supply.v5:source:g",
+          "can.vio:load:g"
+        ]
+      },
+      "vio": {
+        "domain": "power",
+        "endpoints": [
+          "supply.v33:source:g",
+          "can.vcc:load:g",
+          "mcu.v:load:g"
+        ]
+      }
+    },
+    "parts": {
+      "can": "TCAN1051HGV",
+      "mcu": "3.3 V controller",
+      "peer": "remote CAN node",
+      "supply": "ideal dual rail",
+      "term1": "120 ohm",
+      "term2": "120 ohm"
+    },
+    "relations": {
+      "vcc_trace": {
+        "operation": "identity",
+        "reads": {
+          "input": "vcc_v"
+        },
+        "revision": 1,
+        "writes": {
+          "output": "observed_vcc"
+        }
+      }
+    },
+    "required_outputs": [
+      "observed_vcc"
+    ],
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions."
+    },
+    "unbound_evidence": {
+      "can.cm": "Receiver normal-mode common mode \u00b130 V; never a rail limit."
+    },
+    "values": {
+      "observed_vcc": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "vcc_v": {
+        "bounds": [
+          "3.3",
+          "3.3"
+        ],
+        "component": "can",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "vio_v": {
+        "bounds": [
+          "5",
+          "5"
+        ],
+        "component": "can",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "poison_change": "Swap only the two CAN supply connections and corresponding rail assumptions.",
+  "schema_version": 1,
+  "title": "CAN signaling separate from both supplies"
+}

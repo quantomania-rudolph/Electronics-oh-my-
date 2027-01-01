@@ -1,0 +1,351 @@
+{
+  "b6": {
+    "expected": "Lossless semantic round trip; reject unknown version and changed source/adapter lock.",
+    "input_revision": 1,
+    "prepared_input": "gold and poison declarative sections; B6 wire mapping pending",
+    "status": "API_UNAVAILABLE"
+  },
+  "design_id": "cp.conversion.6",
+  "evidence_class": "realistic_mock",
+  "family": "B6",
+  "gold": {
+    "checks": {},
+    "description": "No drop between two taps of the same ideal supply realization. Two separately modeled supplies can have the same bounds and differ. Service scope edit is also evaluated as an independent review-identity perturbation.",
+    "facts": {},
+    "label": "Two taps on one bus",
+    "missing_information": {},
+    "nets": {
+      "a": {
+        "directed": true,
+        "domain": "signal",
+        "endpoints": [
+          "left.tap:source",
+          "evaluator.a:load"
+        ]
+      },
+      "b": {
+        "directed": true,
+        "domain": "signal",
+        "endpoints": [
+          "right.tap:source",
+          "evaluator.b:load"
+        ]
+      },
+      "bus": {
+        "domain": "power",
+        "endpoints": [
+          "source.v:source:g",
+          "left.in:load:g",
+          "right.in:load:g"
+        ]
+      },
+      "parked": {
+        "domain": "signal",
+        "endpoints": [
+          "spare.probe:passive",
+          "evaluator.spare:passive"
+        ],
+        "scenarios": [
+          "service"
+        ]
+      },
+      "ref": {
+        "domain": "power",
+        "endpoints": [
+          "source.g:return",
+          "left.g:return",
+          "right.g:return"
+        ]
+      }
+    },
+    "parts": {
+      "evaluator": "differential observation",
+      "left": "left measurement",
+      "right": "right measurement",
+      "source": "uncertain ideal bus",
+      "spare": "separate supply held dormant"
+    },
+    "relations": {
+      "diff": {
+        "operation": "difference",
+        "reads": {
+          "a": "left_obs",
+          "b": "right_obs"
+        },
+        "revision": 1,
+        "writes": {
+          "out": "difference"
+        }
+      },
+      "left": {
+        "operation": "identity",
+        "reads": {
+          "input": "a_bus"
+        },
+        "revision": 1,
+        "writes": {
+          "output": "left_obs"
+        }
+      },
+      "right": {
+        "operation": "identity",
+        "reads": {
+          "input": "a_bus"
+        },
+        "revision": 1,
+        "writes": {
+          "output": "right_obs"
+        }
+      }
+    },
+    "required_outputs": [
+      "left_obs",
+      "right_obs",
+      "difference"
+    ],
+    "review_scope_edit": "Change service-only subsystem membership for evaluator; previously approved synthetic coverage note becomes STALE.",
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions.",
+      "service": "Service-only spare observation is an intentional coverage stub."
+    },
+    "unbound_evidence": {},
+    "values": {
+      "a_bus": {
+        "bounds": [
+          "10",
+          "12"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "b_bus": {
+        "bounds": [
+          "10",
+          "12"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "difference": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "signed",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "left_obs": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "right_obs": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "observed": null,
+  "oracle_basis": "Independent hand arithmetic and document applicability",
+  "poison": {
+    "checks": {},
+    "description": "No drop between two taps of the same ideal supply realization. Two separately modeled supplies can have the same bounds and differ. Service scope edit is also evaluated as an independent review-identity perturbation.",
+    "facts": {},
+    "label": "Two taps on one bus",
+    "missing_information": {},
+    "nets": {
+      "a": {
+        "directed": true,
+        "domain": "signal",
+        "endpoints": [
+          "left.tap:source",
+          "evaluator.a:load"
+        ]
+      },
+      "b": {
+        "directed": true,
+        "domain": "signal",
+        "endpoints": [
+          "right.tap:source",
+          "evaluator.b:load"
+        ]
+      },
+      "bus": {
+        "domain": "power",
+        "endpoints": [
+          "source.v:source:g",
+          "left.in:load:g"
+        ]
+      },
+      "independent": {
+        "domain": "power",
+        "endpoints": [
+          "spare.v:source:g",
+          "right.in:load:g"
+        ]
+      },
+      "parked": {
+        "domain": "signal",
+        "endpoints": [
+          "spare.probe:passive",
+          "evaluator.spare:passive"
+        ],
+        "scenarios": [
+          "service"
+        ]
+      },
+      "ref": {
+        "domain": "power",
+        "endpoints": [
+          "source.g:return",
+          "left.g:return",
+          "right.g:return",
+          "spare.g:return"
+        ]
+      }
+    },
+    "parts": {
+      "evaluator": "differential observation",
+      "left": "left measurement",
+      "right": "right measurement",
+      "source": "uncertain ideal bus",
+      "spare": "separate supply held dormant"
+    },
+    "relations": {
+      "diff": {
+        "operation": "difference",
+        "reads": {
+          "a": "left_obs",
+          "b": "right_obs"
+        },
+        "revision": 1,
+        "writes": {
+          "out": "difference"
+        }
+      },
+      "left": {
+        "operation": "identity",
+        "reads": {
+          "input": "a_bus"
+        },
+        "revision": 1,
+        "writes": {
+          "output": "left_obs"
+        }
+      },
+      "right": {
+        "operation": "identity",
+        "reads": {
+          "input": "b_bus"
+        },
+        "revision": 1,
+        "writes": {
+          "output": "right_obs"
+        }
+      }
+    },
+    "required_outputs": [
+      "left_obs",
+      "right_obs",
+      "difference"
+    ],
+    "review_scope_edit": "Change service-only subsystem membership for evaluator; previously approved synthetic coverage note becomes STALE.",
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions.",
+      "service": "Service-only spare observation is an intentional coverage stub."
+    },
+    "unbound_evidence": {},
+    "values": {
+      "a_bus": {
+        "bounds": [
+          "10",
+          "12"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "b_bus": {
+        "bounds": [
+          "10",
+          "12"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "difference": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "signed",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "left_obs": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "right_obs": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "poison_change": "Separate equal-bounds supply realization on the right measurement.",
+  "schema_version": 1,
+  "title": "Reconvergent, correlated versus independent supply taps"
+}

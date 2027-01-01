@@ -1,0 +1,44 @@
+{
+  "gold": {
+    "bounds": {
+      "modeled_power": [
+        "10",
+        "10"
+      ]
+    },
+    "calculation": "24 in [9,36]; 5 in [4.5,5.5]; 5\u00d72=10",
+    "checks": {
+      "adjustment": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ],
+      "input": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ]
+    },
+    "gate": "BLOCKED",
+    "qualification": "not_evaluated"
+  },
+  "poison": {
+    "bounds": {
+      "modeled_power": [
+        "10",
+        "10"
+      ]
+    },
+    "calculation": "24 still within input range; 5 below 9 V adjustment floor; 10 W remains only a target",
+    "checks": {
+      "adjustment": [
+        "FAIL",
+        "VIOLATION_PROVED"
+      ],
+      "input": [
+        "PASS",
+        "INCLUSION_PROVED"
+      ]
+    },
+    "gate": "BLOCKED",
+    "qualification": "not_evaluated"
+  }
+}

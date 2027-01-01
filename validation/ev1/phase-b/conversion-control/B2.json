@@ -1,0 +1,318 @@
+{
+  "b6": {
+    "expected": "Lossless semantic round trip; reject unknown version and changed source/adapter lock.",
+    "input_revision": 1,
+    "prepared_input": "gold and poison declarative sections; B6 wire mapping pending",
+    "status": "API_UNAVAILABLE"
+  },
+  "design_id": "cp.conversion.2",
+  "evidence_class": "authentic_component_backed",
+  "family": "B2",
+  "gold": {
+    "checks": {
+      "input": {
+        "component": "regulator",
+        "demand": "vin",
+        "limit": "vin_limit",
+        "predicate": "within",
+        "revision": 1
+      },
+      "sum_limit": {
+        "component": "regulator",
+        "demand": "total",
+        "limit": "max_i",
+        "predicate": "at_most",
+        "revision": 1
+      }
+    },
+    "description": "Shared return. 12 V input and natural convection at 25 \u00b0C. Simultaneous 5 V logic loads. Static currents only; startup and application capacitors outside the check.",
+    "facts": {
+      "max_i": {
+        "bounds": [
+          "0.5",
+          "0.5"
+        ],
+        "component": "regulator",
+        "conditions": "25 \u00b0C model; no startup margin claim",
+        "document": "R-78E-0.5.pdf",
+        "locator": "PDF p1 5 V row, p3 derating",
+        "property": "IOUT",
+        "unit": "A",
+        "variant": "R-78E5.0-0.5"
+      },
+      "vin_limit": {
+        "bounds": [
+          "7",
+          "28"
+        ],
+        "component": "regulator",
+        "conditions": "Variant-specific selection range",
+        "document": "R-78E-0.5.pdf",
+        "locator": "PDF p1 Selection Guide 5 V row",
+        "property": "VIN",
+        "unit": "V",
+        "variant": "R-78E5.0-0.5"
+      }
+    },
+    "label": "R-78E simultaneous logic loads",
+    "missing_information": {},
+    "nets": {
+      "common": {
+        "domain": "power",
+        "endpoints": [
+          "src.g:return",
+          "regulator.g:return",
+          "cpu.g:return",
+          "io.g:return"
+        ]
+      },
+      "vin": {
+        "domain": "power",
+        "endpoints": [
+          "src.v:source:g",
+          "regulator.vin:load:g"
+        ]
+      },
+      "vout": {
+        "domain": "power",
+        "endpoints": [
+          "regulator.vout:source:g",
+          "cpu.v:load:g",
+          "io.v:load:g"
+        ]
+      }
+    },
+    "parts": {
+      "cpu": "logic CPU",
+      "io": "logic peripheral",
+      "regulator": "R-78E5.0-0.5",
+      "src": "ideal 12 V input"
+    },
+    "relations": {
+      "sum": {
+        "operation": "current_sum",
+        "reads": {
+          "a": "cpu",
+          "b": "io"
+        },
+        "revision": 1,
+        "writes": {
+          "total": "total"
+        }
+      }
+    },
+    "required_outputs": [
+      "total"
+    ],
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions."
+    },
+    "unbound_evidence": {},
+    "values": {
+      "cpu": {
+        "bounds": [
+          "0.18",
+          "0.18"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "io": {
+        "bounds": [
+          "0.12",
+          "0.12"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "total": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": "regulator",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "vin": {
+        "bounds": [
+          "12",
+          "12"
+        ],
+        "component": "regulator",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "observed": null,
+  "oracle_basis": "Independent hand arithmetic and document applicability",
+  "poison": {
+    "checks": {
+      "input": {
+        "component": "regulator",
+        "demand": "vin",
+        "limit": "vin_limit",
+        "predicate": "within",
+        "revision": 1
+      },
+      "sum_limit": {
+        "component": "regulator",
+        "demand": "total",
+        "limit": "max_i",
+        "predicate": "at_most",
+        "revision": 1
+      }
+    },
+    "description": "Shared return. 12 V input and natural convection at 25 \u00b0C. Simultaneous 5 V logic loads. Static currents only; startup and application capacitors outside the check.",
+    "facts": {
+      "max_i": {
+        "bounds": [
+          "0.5",
+          "0.5"
+        ],
+        "component": "regulator",
+        "conditions": "25 \u00b0C model; no startup margin claim",
+        "document": "R-78E-0.5.pdf",
+        "locator": "PDF p1 5 V row, p3 derating",
+        "property": "IOUT",
+        "unit": "A",
+        "variant": "R-78E5.0-0.5"
+      },
+      "vin_limit": {
+        "bounds": [
+          "7",
+          "28"
+        ],
+        "component": "regulator",
+        "conditions": "Variant-specific selection range",
+        "document": "R-78E-0.5.pdf",
+        "locator": "PDF p1 Selection Guide 5 V row",
+        "property": "VIN",
+        "unit": "V",
+        "variant": "R-78E5.0-0.5"
+      }
+    },
+    "label": "R-78E simultaneous logic loads",
+    "missing_information": {},
+    "nets": {
+      "common": {
+        "domain": "power",
+        "endpoints": [
+          "src.g:return",
+          "regulator.g:return",
+          "cpu.g:return",
+          "io.g:return"
+        ]
+      },
+      "vin": {
+        "domain": "power",
+        "endpoints": [
+          "src.v:source:g",
+          "regulator.vin:load:g"
+        ]
+      },
+      "vout": {
+        "domain": "power",
+        "endpoints": [
+          "regulator.vout:source:g",
+          "cpu.v:load:g",
+          "io.v:load:g"
+        ]
+      }
+    },
+    "parts": {
+      "cpu": "logic CPU",
+      "io": "logic peripheral",
+      "regulator": "R-78E5.0-0.5",
+      "src": "ideal 12 V input"
+    },
+    "relations": {
+      "sum": {
+        "operation": "current_sum",
+        "reads": {
+          "a": "cpu",
+          "b": "io"
+        },
+        "revision": 1,
+        "writes": {
+          "total": "total"
+        }
+      }
+    },
+    "required_outputs": [
+      "total"
+    ],
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions."
+    },
+    "unbound_evidence": {},
+    "values": {
+      "cpu": {
+        "bounds": [
+          "0.18",
+          "0.18"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "io": {
+        "bounds": [
+          "0.37",
+          "0.37"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "total": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": "regulator",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "vin": {
+        "bounds": [
+          "12",
+          "12"
+        ],
+        "component": "regulator",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "poison_change": "Peripheral demand rises to 370 mA.",
+  "schema_version": 1,
+  "title": "Nonisolated parallel logic loads"
+}

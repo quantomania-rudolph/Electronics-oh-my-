@@ -1,0 +1,606 @@
+{
+  "b6": {
+    "expected": "Lossless semantic round trip; reject unknown version and changed source/adapter lock.",
+    "input_revision": 1,
+    "prepared_input": "gold and poison declarative sections; B6 wire mapping pending",
+    "status": "API_UNAVAILABLE"
+  },
+  "design_id": "cp.conversion.5",
+  "evidence_class": "authentic_component_backed",
+  "family": "B5",
+  "gold": {
+    "checks": {
+      "buck_vin_check": {
+        "component": "buck",
+        "demand": "vin",
+        "limit": "buck_vin",
+        "predicate": "within",
+        "revision": 1
+      },
+      "driver_vm_check": {
+        "component": "driver",
+        "demand": "vm",
+        "limit": "driver_vm",
+        "predicate": "within",
+        "revision": 1
+      }
+    },
+    "description": "Fixed 12 V bus, mock simultaneous motor supply demand and 5 V/0.24 A logic at ideal 80% buck efficiency. No switching model, startup or peak-to-continuous substitution.",
+    "facts": {
+      "buck_vin": {
+        "bounds": [
+          "4.5",
+          "28"
+        ],
+        "component": "buck",
+        "conditions": "Bare IC recommended VIN; no EVM claim",
+        "document": "tps54302.pdf",
+        "locator": "Printed p4 \u00a75.3 VIN row",
+        "property": "VIN",
+        "unit": "V",
+        "variant": "TPS54302DDCR"
+      },
+      "driver_vm": {
+        "bounds": [
+          "4.5",
+          "37"
+        ],
+        "component": "driver",
+        "conditions": "Bare IC recommended VM; no current capability claim",
+        "document": "drv8876.pdf",
+        "locator": "Printed p4 \u00a76.3 VM row",
+        "property": "VM",
+        "unit": "V",
+        "variant": "DRV8876PWPR"
+      }
+    },
+    "label": "Driver branch plus regulated logic",
+    "missing_information": {},
+    "nets": {
+      "aux": {
+        "domain": "power",
+        "endpoints": [
+          "buck.out:source:g",
+          "logic.v:load:g"
+        ]
+      },
+      "gnd": {
+        "domain": "power",
+        "endpoints": [
+          "src.g:return",
+          "driver.g:return",
+          "buck.g:return",
+          "logic.g:return"
+        ]
+      },
+      "main": {
+        "domain": "power",
+        "endpoints": [
+          "src.v:source:g",
+          "driver.vm:load:g",
+          "buck.vin:load:g"
+        ]
+      },
+      "motor_a": {
+        "domain": "power",
+        "endpoints": [
+          "driver.a:passive",
+          "motor.a:passive"
+        ]
+      },
+      "motor_b": {
+        "domain": "power",
+        "endpoints": [
+          "driver.b:passive",
+          "motor.b:passive"
+        ]
+      }
+    },
+    "parts": {
+      "buck": "TPS54302DDCR",
+      "driver": "DRV8876PWPR",
+      "logic": "logic load",
+      "motor": "idealized motor terminals",
+      "src": "ideal 12 V main"
+    },
+    "relations": {
+      "backward_buck": {
+        "operation": "input_current",
+        "reads": {
+          "eta": "eta",
+          "vin": "vin",
+          "watts": "logic_p"
+        },
+        "revision": 1,
+        "writes": {
+          "amps": "buck_i"
+        }
+      },
+      "forward_input": {
+        "operation": "power_vi",
+        "reads": {
+          "current": "total_i",
+          "voltage": "vin"
+        },
+        "revision": 1,
+        "writes": {
+          "power": "source_p"
+        }
+      },
+      "forward_logic": {
+        "operation": "power_vi",
+        "reads": {
+          "current": "logic_i",
+          "voltage": "logic_v"
+        },
+        "revision": 1,
+        "writes": {
+          "power": "logic_p"
+        }
+      },
+      "standby_probe": {
+        "guard": false,
+        "operation": "identity",
+        "reads": {
+          "input": "vm"
+        },
+        "revision": 1,
+        "writes": {
+          "output": "standby_vm"
+        }
+      },
+      "total": {
+        "operation": "current_sum",
+        "reads": {
+          "a": "motor_i",
+          "b": "buck_i"
+        },
+        "revision": 1,
+        "writes": {
+          "total": "total_i"
+        }
+      }
+    },
+    "required_outputs": [
+      "logic_p",
+      "buck_i",
+      "total_i",
+      "source_p"
+    ],
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions."
+    },
+    "unbound_evidence": {
+      "buck.abs_vin": "Printed p4 \u00a75.1 stress row deliberately unused",
+      "driver.peak": "3.5 A peak, printed p4 \u00a76.3, thermal limitation; deliberately unused"
+    },
+    "values": {
+      "buck_i": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "eta": {
+        "bounds": [
+          "0.8",
+          "0.8"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "1"
+      },
+      "logic_i": {
+        "bounds": [
+          "0.24",
+          "0.24"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "logic_p": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "W"
+      },
+      "logic_v": {
+        "bounds": [
+          "5",
+          "5"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "motor_i": {
+        "bounds": [
+          "1.2",
+          "1.2"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "source_p": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "W"
+      },
+      "standby_vm": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "total_i": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "vin": {
+        "bounds": [
+          "12",
+          "12"
+        ],
+        "component": "buck",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "vm": {
+        "bounds": [
+          "12",
+          "12"
+        ],
+        "component": "driver",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "observed": null,
+  "oracle_basis": "Independent hand arithmetic and document applicability",
+  "poison": {
+    "checks": {
+      "buck_vin_check": {
+        "component": "buck",
+        "demand": "vin",
+        "limit": "buck_vin",
+        "predicate": "within",
+        "revision": 1
+      },
+      "driver_vm_check": {
+        "component": "driver",
+        "demand": "vm",
+        "limit": "driver_vm",
+        "predicate": "within",
+        "revision": 1
+      }
+    },
+    "description": "Fixed 12 V bus, mock simultaneous motor supply demand and 5 V/0.24 A logic at ideal 80% buck efficiency. No switching model, startup or peak-to-continuous substitution.",
+    "facts": {
+      "buck_vin": {
+        "bounds": [
+          "4.5",
+          "28"
+        ],
+        "component": "buck",
+        "conditions": "Bare IC recommended VIN; no EVM claim",
+        "document": "tps54302.pdf",
+        "locator": "Printed p4 \u00a75.3 VIN row",
+        "property": "VIN",
+        "unit": "V",
+        "variant": "TPS54302DDCR"
+      },
+      "driver_vm": {
+        "bounds": [
+          "4.5",
+          "37"
+        ],
+        "component": "driver",
+        "conditions": "Bare IC recommended VM; no current capability claim",
+        "document": "drv8876.pdf",
+        "locator": "Printed p4 \u00a76.3 VM row",
+        "property": "VM",
+        "unit": "V",
+        "variant": "DRV8876PWPR"
+      }
+    },
+    "label": "Driver branch plus regulated logic",
+    "missing_information": {},
+    "nets": {
+      "aux": {
+        "domain": "power",
+        "endpoints": [
+          "buck.out:source:g",
+          "logic.v:load:g"
+        ]
+      },
+      "gnd": {
+        "domain": "power",
+        "endpoints": [
+          "src.g:return",
+          "driver.g:return",
+          "buck.g:return",
+          "logic.g:return"
+        ]
+      },
+      "main": {
+        "domain": "power",
+        "endpoints": [
+          "src.v:source:g",
+          "driver.vm:load:g",
+          "buck.vin:load:g"
+        ]
+      },
+      "motor_a": {
+        "domain": "power",
+        "endpoints": [
+          "driver.a:passive",
+          "motor.a:passive"
+        ]
+      },
+      "motor_b": {
+        "domain": "power",
+        "endpoints": [
+          "driver.b:passive",
+          "motor.b:passive"
+        ]
+      }
+    },
+    "parts": {
+      "buck": "TPS54302DDCR",
+      "driver": "DRV8876PWPR",
+      "logic": "logic load",
+      "motor": "idealized motor terminals",
+      "src": "ideal 12 V main"
+    },
+    "relations": {
+      "forward_input": {
+        "operation": "power_vi",
+        "reads": {
+          "current": "total_i",
+          "voltage": "vin"
+        },
+        "revision": 1,
+        "writes": {
+          "power": "source_p"
+        }
+      },
+      "forward_logic": {
+        "operation": "power_vi",
+        "reads": {
+          "current": "logic_i",
+          "voltage": "logic_v"
+        },
+        "revision": 1,
+        "writes": {
+          "power": "logic_p"
+        }
+      },
+      "standby_probe": {
+        "guard": false,
+        "operation": "identity",
+        "reads": {
+          "input": "vm"
+        },
+        "revision": 1,
+        "writes": {
+          "output": "standby_vm"
+        }
+      },
+      "total": {
+        "operation": "current_sum",
+        "reads": {
+          "a": "motor_i",
+          "b": "buck_i"
+        },
+        "revision": 1,
+        "writes": {
+          "total": "total_i"
+        }
+      }
+    },
+    "required_outputs": [
+      "logic_p",
+      "buck_i",
+      "total_i",
+      "source_p"
+    ],
+    "scenarios": {
+      "normal": "Steady authored bench case at 25 \u00b0C, labeled mock assumptions."
+    },
+    "unbound_evidence": {
+      "buck.abs_vin": "Printed p4 \u00a75.1 stress row deliberately unused",
+      "driver.peak": "3.5 A peak, printed p4 \u00a76.3, thermal limitation; deliberately unused"
+    },
+    "values": {
+      "buck_i": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "eta": {
+        "bounds": [
+          "0.8",
+          "0.8"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "1"
+      },
+      "logic_i": {
+        "bounds": [
+          "0.24",
+          "0.24"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "logic_p": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "W"
+      },
+      "logic_v": {
+        "bounds": [
+          "5",
+          "5"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "motor_i": {
+        "bounds": [
+          "1.2",
+          "1.2"
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "source_p": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "W"
+      },
+      "standby_vm": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "total_i": {
+        "bounds": [
+          null,
+          null
+        ],
+        "component": null,
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "A"
+      },
+      "vin": {
+        "bounds": [
+          "12",
+          "12"
+        ],
+        "component": "buck",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      },
+      "vm": {
+        "bounds": [
+          "12",
+          "12"
+        ],
+        "component": "driver",
+        "kind": "absolute",
+        "scenarios": [
+          "normal"
+        ],
+        "unit": "V"
+      }
+    }
+  },
+  "poison_change": "Remove backward buck-current producer; preserve required outputs.",
+  "schema_version": 1,
+  "title": "Reconciling backward and forward branch demand"
+}
