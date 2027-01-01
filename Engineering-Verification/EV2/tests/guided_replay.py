@@ -223,6 +223,21 @@ def main():
                             assert guide["coverage_status"] == "mismatch" and guide["census_diagnostics"][expected_key]
                             assert tested["status"] == "blocked"
                     assert disclosed["guided"]["coverage_status"] == "unassessed"
+                    untrusted_census = run(catalog, design, **(options | {
+                        "application": with_inventory, "expected_census": expected,
+                        "trusted_receipts": trusted | {prepared["approval_subject"], independent}}))
+                    assert untrusted_census["guided"]["coverage_status"] == "unassessed"
+                    for corrupt_row in (with_inventory["coverage"][1],
+                                        with_inventory["coverage"][1] | {"scenario": "other"},
+                                        with_inventory["coverage"][1] | {"scope": "port", "subject": "absent"}):
+                        invalid = deepcopy(with_inventory)
+                        invalid["coverage"].append(corrupt_row)
+                        try:
+                            plan(catalog, design, invalid, artifacts=artifacts, overlay=overlay, **census_args)
+                        except ValueError:
+                            pass
+                        else:
+                            raise AssertionError("invalid submitted census key accepted")
                     with TemporaryDirectory() as directory:
                         demo = args.demo if args.demo is not None else Path(directory)
                         cli, inputs, sources = prepare_demo(demo, data)
