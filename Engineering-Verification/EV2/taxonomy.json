@@ -675,6 +675,54 @@
         "Pololu 2312"
       ],
       "coverage": "candidate"
+    },
+    "mechanical.a.dynamics": {
+      "aliases": [
+        "inertia",
+        "friction",
+        "energy"
+      ],
+      "description": "Track A mechanical relationships.",
+      "parents": [
+        "mechanical.dynamics"
+      ],
+      "title": "Inertial, contact and energy loads"
+    },
+    "mechanical.a.joints": {
+      "aliases": [
+        "pin joint",
+        "lever",
+        "linkage"
+      ],
+      "description": "Track A mechanical relationships.",
+      "parents": [
+        "mechanical.geometry"
+      ],
+      "title": "Joint and linkage kinematics"
+    },
+    "mechanical.a.mounts": {
+      "aliases": [
+        "mount",
+        "stiffness",
+        "shear"
+      ],
+      "description": "Track A mechanical relationships.",
+      "parents": [
+        "mechanical.strength"
+      ],
+      "title": "Mounting and section deformation"
+    },
+    "mechanical.a.statics": {
+      "aliases": [
+        "statics",
+        "reaction",
+        "load path"
+      ],
+      "description": "Track A mechanical relationships.",
+      "parents": [
+        "mechanical.strength"
+      ],
+      "title": "Mechanical statics and load paths"
     }
   },
   "classification": {
@@ -1115,6 +1163,9 @@
       "study.retrospective",
       "mechanical.actuation",
       "thermal.module"
+    ],
+    "EOM-R-620001@1": [
+      "protection.fuse"
     ]
   },
   "related_rules": [
@@ -1275,6 +1326,180 @@
     ],
     "EOM-T-510012@1": [
       "power.budget"
+    ],
+    "EOM-D-520003@1": [
+      "mechanical.a.statics"
+    ],
+    "EOM-D-520012@1": [
+      "mechanical.a.joints"
+    ],
+    "EOM-T-520001@1": [
+      "mechanical.a.statics"
+    ],
+    "EOM-T-520002@1": [
+      "mechanical.a.statics"
+    ],
+    "EOM-T-520004@1": [
+      "mechanical.a.statics"
+    ],
+    "EOM-T-520005@1": [
+      "mechanical.a.statics"
+    ],
+    "EOM-T-520006@1": [
+      "mechanical.a.statics"
+    ],
+    "EOM-T-520007@1": [
+      "mechanical.a.statics"
+    ],
+    "EOM-T-520008@1": [
+      "mechanical.a.statics"
+    ],
+    "EOM-T-520009@1": [
+      "mechanical.a.statics"
+    ],
+    "EOM-T-520010@1": [
+      "mechanical.a.statics"
+    ],
+    "EOM-T-520011@1": [
+      "mechanical.a.statics"
+    ],
+    "EOM-T-520013@1": [
+      "mechanical.a.joints"
+    ],
+    "EOM-T-520014@1": [
+      "mechanical.a.joints"
+    ],
+    "EOM-T-520015@1": [
+      "mechanical.a.joints"
+    ],
+    "EOM-T-520016@1": [
+      "mechanical.a.mounts"
+    ],
+    "EOM-T-520017@1": [
+      "mechanical.a.mounts"
+    ],
+    "EOM-T-520018@1": [
+      "mechanical.a.mounts"
+    ],
+    "EOM-T-520019@1": [
+      "mechanical.a.mounts"
+    ],
+    "EOM-T-520020@1": [
+      "mechanical.a.mounts"
+    ],
+    "EOM-T-520021@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520022@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520023@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520024@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520025@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520026@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520027@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520028@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520029@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520030@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520031@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520032@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520033@1": [
+      "mechanical.a.dynamics"
+    ],
+    "EOM-T-520034@1": [
+      "mechanical.a.mounts"
+    ],
+    "EOM-T-520035@1": [
+      "mechanical.a.mounts"
+    ],
+    "EOM-T-520036@1": [
+      "mechanical.a.mounts"
+    ],
+    "EOM-T-520037@1": [
+      "mechanical.a.mounts"
+    ],
+    "EOM-T-520038@1": [
+      "mechanical.a.mounts"
+    ],
+    "EOM-T-520039@1": [
+      "mechanical.a.mounts"
+    ],
+    "EOM-D-620001@1": [
+      "power.rail"
+    ],
+    "EOM-D-620002@1": [
+      "power.rail"
+    ],
+    "EOM-D-620003@1": [
+      "conversion.regulator"
+    ],
+    "EOM-D-620004@1": [
+      "thermal.module"
+    ],
+    "EOM-T-620001@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620002@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620003@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620004@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620005@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620006@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620007@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620008@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620009@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620010@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620011@1": [
+      "protection.fuse"
+    ],
+    "EOM-T-620012@1": [
+      "protection.fuse"
+    ],
+    "EOM-T-620013@1": [
+      "protection.fuse"
+    ],
+    "EOM-T-620014@1": [
+      "protection.fuse"
+    ],
+    "EOM-V-620001@1": [
+      "protection.fuse"
     ]
   },
   "entrypoints": [

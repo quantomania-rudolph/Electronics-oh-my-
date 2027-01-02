@@ -1,0 +1,26 @@
+{
+  "thomson": {
+    "source": {
+      "file": "ElectrakHD.pdf",
+      "cache": "manufacturer",
+      "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf",
+      "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+      "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+      "bytes": 3126641
+    },
+    "part": "HD24-B017",
+    "page": 19,
+    "dynamic_axial_force_N": "1700",
+    "conditions": "Exact ordered configuration, dynamic axial thrust only; mount, duty, alignment and temperature separate."
+  },
+  "nsk": {
+    "source": "nsk-e1103d",
+    "part": "6204 (open type, no suffix)",
+    "page": 177,
+    "dynamic_radial_rating_N": "14100",
+    "static_radial_rating_N": "6600",
+    "outer_diameter_m": "0.047",
+    "width_m": "0.014",
+    "conditions": "Basic radial ratings, exact no-suffix bearing row. Combined load and life factors, preload, lubrication, shaft/housing fits and speed conditions separate."
+  }
+}

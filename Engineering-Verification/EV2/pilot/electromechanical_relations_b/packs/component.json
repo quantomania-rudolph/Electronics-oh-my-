@@ -1,0 +1,106 @@
+{
+  "import": {
+    "adapter": "EOM-A-620001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Current and voltage extracted together from the pinned rating row",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p1 Specifications, Interrupting Rating; p2 Part Number 0297010._",
+          "method": "adapted",
+          "native_id": "297-0297010-interrupting",
+          "revision": "MINI 32 V series, revised 09/27/2024",
+          "sha256": "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee",
+          "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
+        },
+        "target": "EOM-R-620001@1"
+      }
+    ]
+  },
+  "library": "component",
+  "pack": "EOM-P-620003@1",
+  "policies": [],
+  "purpose": "catalog",
+  "rules": [
+    {
+      "activation": "automatic",
+      "bindings": {
+        "demand": {
+          "concept": "EOM-Q-620001@1",
+          "conditions": {
+            "applicability": "Prospective DC interruption under supplier 32 V test basis and verified severity, source, enclosure and circuit conditions; continuous duty and clearing time separate",
+            "hardware": "Verified exact 0297010.WXNV MINI 297 fuse and rated holder/termination"
+          },
+          "origin": "reviewed_derived",
+          "scope": "component",
+          "subject_role": "prospective_dc_fault_current",
+          "variant": "EOM-V-620001@1"
+        }
+      },
+      "cases": {
+        "boundary": [
+          "track-b:interrupt:boundary"
+        ],
+        "gold": [
+          "track-b:interrupt:gold"
+        ],
+        "missing": [
+          "track-b:interrupt:missing"
+        ],
+        "poison": [
+          "track-b:interrupt:poison"
+        ]
+      },
+      "expression": {
+        "demand": "demand",
+        "equality": "inclusive",
+        "limit": {
+          "concept": "EOM-Q-620002@1",
+          "hi": "1000",
+          "lo": "0"
+        },
+        "op": "within",
+        "overlap": "unknown"
+      },
+      "missing": "unknown",
+      "pin": "EOM-R-620001@1",
+      "quantifier": "each_matching_subject_scenario",
+      "rationale": "Compare prospective fault magnitude with the authorized interrupting ceiling under the supplier test basis.",
+      "review": {
+        "reason": "Independent source and installed fault-case review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "component",
+        "variants": [
+          "EOM-V-620001@1"
+        ]
+      },
+      "severity": "blocking",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p1 Specifications, Interrupting Rating; p2 Part Number 0297010._",
+          "method": "adapted",
+          "native_id": "297-0297010-interrupting",
+          "revision": "MINI 32 V series, revised 09/27/2024",
+          "sha256": "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee",
+          "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
+        },
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "Product title and exact SKU description",
+          "method": "adapted",
+          "native_id": "0297010.WXNV",
+          "revision": "Undated product page, privately pinned snapshot",
+          "sha256": "6495a21968edafa1d15142b2863582d68cb818b1e4486dede846bb8a7a32e32d",
+          "uri": "https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/297/0297010-wxnv"
+        }
+      ],
+      "title": "MINI 297 DC interrupting capability"
+    }
+  ],
+  "schema_version": "ev2.catalog@1"
+}

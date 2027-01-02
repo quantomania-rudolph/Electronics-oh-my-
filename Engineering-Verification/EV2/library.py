@@ -24,6 +24,8 @@ CREATE TABLE category_alias(term TEXT, id TEXT, PRIMARY KEY(term,id));
 CREATE TABLE membership(category TEXT, pin TEXT, direct INTEGER, PRIMARY KEY(category,pin));
 CREATE INDEX direct_members ON membership(category, direct, pin);
 CREATE TABLE aliases(token TEXT, language TEXT, pin TEXT, PRIMARY KEY(token,language,pin));
+CREATE TABLE variant_keys(term TEXT, variant TEXT, PRIMARY KEY(term,variant));
+CREATE TABLE variant_rules(variant TEXT, pin TEXT, PRIMARY KEY(variant,pin));
 CREATE TABLE relationships(pin TEXT, related TEXT, PRIMARY KEY(pin,related));
 CREATE TABLE metadata(key TEXT PRIMARY KEY, value TEXT);
 CREATE VIRTUAL TABLE words USING fts5(pin UNINDEXED, body, tokenize='unicode61');
@@ -74,6 +76,10 @@ def _card(kind, record, category_ids):
             ]}
 
 
+def sku_words(value):
+    return re.findall(r"\w+", token_key(value))
+
+
 def write_index(path, cards, data, closure, *, dataset, pin):
     """Write a derived database. Synthetic benchmarks call this without pack ingestion."""
     path = Path(path)
@@ -96,6 +102,16 @@ def write_index(path, cards, data, closure, *, dataset, pin):
             for card, detail, aliases in cards:
                 record_pin = card["pin"]
                 present.add(record_pin)
+                if card["view"] == "variant":
+                    keys = {tuple(sku_words(detail[field])) for field in ("part", "variant")}
+                    db.executemany("INSERT INTO variant_keys VALUES (?,?)", [
+                        (" ".join(parts), record_pin) for parts in sorted(keys)
+                        if 1 <= len(parts) <= 8 and any(char.isdigit() for part in parts for char in part)
+                    ])
+                elif card["view"] == "invariant":
+                    db.executemany("INSERT INTO variant_rules VALUES (?,?)", [
+                        (variant, record_pin) for variant in card["context"].get("variants", ())
+                    ])
                 memberships = set().union(*(closure[key] for key in card["categories"]))
                 db.execute("INSERT INTO cards VALUES (?,?,?,?,?,?)",
                            (record_pin, card["view"], card["scope"], card["maturity"], _canonical(card), _canonical(detail)))
@@ -119,7 +135,7 @@ def write_index(path, cards, data, closure, *, dataset, pin):
 
 def build(path, catalog, taxonomy_path=TAXONOMY):
     data, closure = taxonomy(taxonomy_path)
-    snapshot = digest(["ev2.library@2", catalog.summary, data])
+    snapshot = digest(["ev2.library@3", catalog.summary, data])
     rules = catalog.records["rules"]
     if any(pin in catalog.owners and pin not in rules for pin in data["classification"]):
         raise ValueError("taxonomy classifications must point to exact invariant pins")

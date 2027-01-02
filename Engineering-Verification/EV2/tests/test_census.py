@@ -38,3 +38,24 @@ class ExpectedCensusTest(TestCase):
         self.assertEqual(len(diagnostics["exclusion_unreviewed"]), 1)
         self.assertEqual(critical, [original])
         self.assertEqual(reconcile([original], [authored | {"reason": original["exclusion_reason"]}], True)[1], [])
+
+    def test_semantic_census_reorder_and_stale_binding(self):
+        first = {"pin": "rule-a@1", "bindings": {"demand": "input-a"}}
+        second = {"pin": "rule-b@1", "bindings": {"demand": "input-b"}}
+        alternate = {"pin": "rule-c@1", "bindings": {"demand": "input-c"}}
+        record = {"selector": {"scope": "design"}, "bindings": {"demand": {}}}
+        self.catalog.records = {"rules": {item["pin"]: record for item in (first, second, alternate)},
+                                "dependencies": {}}
+        def auth(clauses, receipt=None):
+            document = {"version": "ev2.census@2", "rows": [self.row | {"any_of": clauses}]}
+            return prepare(self.catalog, "lock", "normal", self.subjects, document, receipt)
+
+        original = [[first, second], [alternate]]
+        pin, _, _ = auth(original)
+        self.assertTrue(auth([[alternate], [second, first]], pin)[1])
+        with self.assertRaisesRegex(ValueError, "stale"):
+            auth([[first | {"bindings": {"demand": "different"}}, second], [alternate]], pin)
+        for bad in ([[first, first]], [[first], [first]], [[]],
+                    [[first | {"bindings": {"demand": None}}]]):
+            with self.assertRaises(ValueError):
+                auth(bad)

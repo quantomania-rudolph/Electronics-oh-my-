@@ -1,0 +1,72 @@
+[
+  {
+    "component_sku": "DRV8256P",
+    "manufacturer": "Texas Instruments",
+    "missing_field": "Winding current regulation threshold bounds in A at exact VREF, VM, junction temperature, TOFF and current band",
+    "existing_citation_or_gap": "SLOSE50A p15 §7.3.2; nominal linear relation is available and accuracy conditions need exact applicability",
+    "blocks_decision": "A nominal threshold cannot prove motor current or modulation limits",
+    "public_support_link": "https://www.ti.com/support-quality/additional-information/contact-technical-support.html",
+    "draft_question": "Which min/max winding trip current bounds apply for this part at the stated VREF, VM, TOFF and junction temperature?",
+    "status": "not_contacted"
+  },
+  {
+    "component_sku": "HD24-B017 (complete order code required)",
+    "manufacturer": "Thomson",
+    "missing_field": "Loaded speed in mm/s and DC input current in A versus axial force in N, both travel directions at exact terminal voltage, temperature and duty",
+    "existing_citation_or_gap": "Electrak HD p19 lists endpoints and options",
+    "blocks_decision": "Endpoint interpolation cannot establish timing, drive current or duty",
+    "public_support_link": "https://www.thomsonlinear.com/en/support",
+    "draft_question": "Can you supply load–speed and input-current envelopes for the ordered option and stated conditions in both directions?",
+    "status": "not_contacted"
+  },
+  {
+    "component_sku": "Pololu-4039",
+    "manufacturer": "Pololu",
+    "missing_field": "Sustained channel current in A and short peak repetitions in seconds at exact enclosure, supply voltage and ambient temperature",
+    "existing_citation_or_gap": "Exact 4039 specifications contain headline current ratings with thermal limitations",
+    "blocks_decision": "A headline or short peak cannot size continuous winding demand or shared source capability",
+    "public_support_link": "https://www.pololu.com/contact",
+    "draft_question": "What continuous and repeated-peak operating envelopes apply to item 4039 in the stated mounting, enclosure, ambient and supply conditions?",
+    "status": "not_contacted"
+  },
+  {
+    "component_sku": "XM430-W350-T",
+    "manufacturer": "ROBOTIS",
+    "missing_field": "Continuous torque N·m, speed rad/s and terminal current A as a joint envelope with duty, voltage, ambient and allowed operating mode",
+    "existing_citation_or_gap": "Exact e-Manual gives stall/no-load endpoints and nominal operating range",
+    "blocks_decision": "Stall torque and free speed cannot establish loaded continuous performance",
+    "public_support_link": "https://emanual.robotis.com/docs/en/faq/",
+    "draft_question": "Can you provide continuous loaded torque–speed/current limits and thermal conditions for this exact -T module?",
+    "status": "not_contacted"
+  },
+  {
+    "component_sku": "LFP-Smart 12.8 V 100 Ah with exact BMS",
+    "manufacturer": "Victron Energy",
+    "missing_field": "Dynamic accepted charge current in A versus SOC, temperature and duration, and BMS disconnect latency in ms for regenerative pulses",
+    "existing_citation_or_gap": "Lithium Smart Battery Manual Rev 21 §7 lists rated charge behavior but installed BMS/pack pair and transient support are unknown",
+    "blocks_decision": "Without confirmed acceptance and disconnect behavior, negative DC port power cannot be credited as safe battery absorption",
+    "public_support_link": "https://www.victronenergy.com/support-and-downloads",
+    "draft_question": "What charge absorption and disconnect limits apply to the specified pack/BMS with the proposed braking pulse profile?",
+    "status": "not_contacted"
+  },
+  {
+    "component_sku": "0297010.WXNV with exact holder",
+    "manufacturer": "Littelfuse",
+    "missing_field": "Tolerance-bounded clearing time in s versus prospective DC current in A and voltage, and repeated pulse I²t in A²·s with ambient and holder",
+    "existing_citation_or_gap": "MINI 297 Rev 09/27/2024 pp1–3, reference rows only for clearing and thermal coordination",
+    "blocks_decision": "Interrupting rating does not establish selective trip or conductor protection",
+    "public_support_link": "https://www.littelfuse.com/contact-us",
+    "draft_question": "Which clearing tolerance and repetitive-pulse limits apply to the exact ordered fuse with the stated ambient, holder and DC circuit?",
+    "status": "not_contacted"
+  },
+  {
+    "component_sku": "Unspecified harness assembly",
+    "manufacturer": "Unknown; obtain installed supplier",
+    "missing_field": "Continuous allowable current in A and fault thermal withstand in A²·s for exact conductor, gauge, insulation, terminals, loaded conductors, bundle and ambient",
+    "existing_citation_or_gap": "No exact installed harness evidence in fixtures; separate fuse and connector references exist",
+    "blocks_decision": "Fuse or connector limits cannot establish safe conductor characteristics",
+    "public_support_link": "https://www.southwire.com/contact-us",
+    "draft_question": "Once the exact conductor is selected, can you confirm allowable continuous current and short-time thermal withstand for these installation conditions?",
+    "status": "not_contacted"
+  }
+]

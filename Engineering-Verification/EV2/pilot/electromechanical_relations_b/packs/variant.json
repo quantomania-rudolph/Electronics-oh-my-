@@ -1,0 +1,54 @@
+{
+  "import": {
+    "adapter": "EOM-A-620001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Exact selected series row",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p1 Specifications, Interrupting Rating; p2 Part Number 0297010._",
+          "method": "adapted",
+          "native_id": "297-0297010-interrupting.variant",
+          "revision": "MINI 32 V series, revised 09/27/2024",
+          "sha256": "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee",
+          "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
+        },
+        "target": "EOM-V-620001@1"
+      }
+    ]
+  },
+  "library": "variant",
+  "pack": "EOM-P-620004@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1",
+  "variants": [
+    {
+      "manufacturer": "Littelfuse",
+      "part": "MINI-297",
+      "pin": "EOM-V-620001@1",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p1 Specifications, Interrupting Rating; p2 Part Number 0297010._",
+          "method": "adapted",
+          "native_id": "297-0297010-interrupting.variant",
+          "revision": "MINI 32 V series, revised 09/27/2024",
+          "sha256": "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee",
+          "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
+        },
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "Product title and exact SKU description",
+          "method": "adapted",
+          "native_id": "0297010.WXNV",
+          "revision": "Undated product page, privately pinned snapshot",
+          "sha256": "6495a21968edafa1d15142b2863582d68cb818b1e4486dede846bb8a7a32e32d",
+          "uri": "https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/297/0297010-wxnv"
+        }
+      ],
+      "variant": "LF-0297010.WXNV"
+    }
+  ]
+}

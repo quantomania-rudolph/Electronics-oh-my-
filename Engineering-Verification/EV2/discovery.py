@@ -100,7 +100,34 @@ def _named(library, families, words, size, offset):
     return ranked, summaries
 
 
-def _result(library, shortlist, families, selected, subject, scenario):
+def _exact_variants(db, intent):
+    from library import sku_words
+
+    words = sku_words(intent)[:16]
+    phrases = sorted({" ".join(words[start:end])
+                      for start in range(len(words))
+                      for end in range(start + 1, min(start + 8, len(words)) + 1)
+                      if any(char.isdigit() for word in words[start:end] for char in word)})
+    if not phrases:
+        return []
+    placeholders = ",".join("?" for _ in phrases)
+    match = " OR ".join(f'"{term}"' for term in dict.fromkeys(words))
+    rows = db.execute(
+        f"""WITH matched AS (
+             SELECT r.pin, max(length(k.term)) AS specificity
+             FROM variant_keys k JOIN variant_rules r ON r.variant=k.variant
+             WHERE k.term IN ({placeholders}) GROUP BY r.pin
+        ), hits AS (SELECT pin, rank AS score FROM words WHERE words MATCH ?)
+        SELECT c.summary FROM matched m JOIN cards c ON c.pin=m.pin
+        LEFT JOIN hits h ON h.pin=m.pin
+        ORDER BY m.specificity DESC, h.score IS NULL, h.score, m.pin LIMIT 4""",
+        [*phrases, match],
+    )
+    return [dict(json.loads(summary), match="exact_variant") for (summary,) in rows]
+
+
+def _result(library, shortlist, families, selected, subject, scenario, intent):
+    exact = _exact_variants(library.db, intent)
     return library.metadata | {
         "cards": [dict(card, description=card["description"][:110], source=card["source"][:1])
                   for card in shortlist.values()],
@@ -108,7 +135,7 @@ def _result(library, shortlist, families, selected, subject, scenario):
         "scaffolds": [_scaffold(library, pin, subject, scenario) for pin in dict.fromkeys(selected)],
         "unclassified_pins": [pin for pin, card in shortlist.items() if not card["categories"]],
         "admission": "advisory_discovery",
-    }
+    } | ({"exact_variant_cards": exact} if exact else {})
 
 
 def discover(library, intent, *, families=(), selected=(), subject=None, scenario=None, limit=12,
@@ -124,7 +151,7 @@ def discover(library, intent, *, families=(), selected=(), subject=None, scenari
                 or type(family_offset) is not int or not 0 <= family_offset <= 1000):
             raise ValueError("named discovery requires families, per-family size 1–4 and offset 0–1000")
         cards, summaries = _named(library, families, words, per_family, family_offset)
-        return _result(library, cards, summaries, selected, subject, scenario)
+        return _result(library, cards, summaries, selected, subject, scenario, intent)
     detected = _category_hits(db, words)[:12]
     aliases = []
     if intent.strip():
@@ -168,4 +195,4 @@ def discover(library, intent, *, families=(), selected=(), subject=None, scenari
     ranked = exact_aliases | preferred | {pin: item for pin, item in cards.items() if pin not in preferred}
     shortlist = dict(list(ranked.items())[:limit])
     covered = list(dict.fromkeys((*families, *detected, *(key for card in shortlist.values() for key in card["categories"]))))
-    return _result(library, shortlist, [_family(db, key, shortlist) for key in covered], selected, subject, scenario)
+    return _result(library, shortlist, [_family(db, key, shortlist) for key in covered], selected, subject, scenario, intent)

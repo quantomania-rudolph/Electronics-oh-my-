@@ -20,6 +20,7 @@ for stage in ("B1", "B2", "B3", "B4", "B5", "B6"):
 from b6_fixtures import repin
 from fixtures import approve, locks_for, q, state
 from guided import plan
+from projection import subject as projection_subject
 from runtime import compare_bound_intervals, lineage_pin, overlay_receipt, record_receipt, run
 from test_b6 import identity_bundle
 from verification import run as run_ev1
@@ -154,7 +155,21 @@ class ExpansionTest(TestCase):
                 approval = plan(reviewed, design, request, artifacts=artifacts, overlay=overlay)["approval_subject"]
                 receipts = {approval, record_receipt(reviewed.records["rules"][pin]),
                             overlay_receipt(reviewed, base["lock_sha256"], overlay)}
-                result = run(reviewed, design, artifacts=artifacts, overlay=overlay, application=request, trusted_receipts=receipts)
+                claim = {"source_sha256": doc["sha256"], "row": "PDF p19, HDxx-B017",
+                         "column": "Maximum dynamic axial load", "original_value": "1.7", "original_unit": "kN",
+                         "transform": "kN to N factor 1000; lower endpoint is a demand magnitude domain",
+                         "conditions": "Dynamic axial thrust in the declared exact configuration."}
+                options = dict(artifacts=artifacts, overlay=overlay, application=request,
+                               projection_claims={pin: claim})
+                record = reviewed.records["rules"][pin]
+                independent = projection_subject(reviewed, record, claim)
+                withheld = run(reviewed, design, **options, trusted_receipts=receipts)
+                self.assertEqual(withheld["evaluations"][0]["reason"], "numeric_projection_review_unverified")
+                for field, value in (("original_unit", "N"), ("conditions", "Static and eccentric load")):
+                    poisoned = options | {"projection_claims": {pin: claim | {field: value}}}
+                    refused = run(reviewed, design, **poisoned, trusted_receipts=receipts | {independent})
+                    self.assertEqual(refused["evaluations"][0]["reason"], "numeric_projection_review_unverified")
+                result = run(reviewed, design, **options, trusted_receipts=receipts | {independent})
                 self.assertEqual(result["evaluations"][0]["outcome"], outcome, result["evaluations"])
                 self.assertEqual(result["status"], "blocked")
 

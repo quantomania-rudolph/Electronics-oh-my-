@@ -1,0 +1,336 @@
+{
+  "sources": {
+    "ev1": {
+      "path": "Engineering-Verification/EV1/B4/propagation.py",
+      "base": "repo",
+      "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py",
+      "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+      "license": "MIT",
+      "bytes": 44848,
+      "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559"
+    },
+    "wpilib": {
+      "path": "DCMotor.java",
+      "base": "private",
+      "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/wpimath/src/main/java/org/wpilib/math/system/DCMotor.java",
+      "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+      "license": "BSD-3-Clause",
+      "bytes": 12472,
+      "sha256": "b7bee6307e95d7cdc3f6b35ae5672c2927404b2526a0fa7a7ed53d20e08a74ec"
+    },
+    "wpilib-license": {
+      "path": "LICENSE.md",
+      "base": "private",
+      "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/LICENSE.md",
+      "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+      "license": "BSD-3-Clause",
+      "bytes": 1539,
+      "sha256": "fb89d94504564dc7c78694c5f4291e23cda05ecfe45a003ca4911d493009115d"
+    },
+    "oriental": {
+      "path": "oriental.html",
+      "base": "private",
+      "uri": "https://www.orientalmotor.com/technology/motor-sizing-calculations.html",
+      "revision": "Undated web specification snapshot",
+      "license": "Manufacturer reference only; original withheld",
+      "bytes": 40573,
+      "sha256": "ba4c8c64079d9f806466a85fd06d0ed1869512c890c8329f11becba7c025a2f9"
+    },
+    "fuseology": {
+      "path": "fuseology.pdf",
+      "base": "private",
+      "uri": "https://www.littelfuse.com/assetdocs/fuseology-selection-guide?assetguid=e0a12d55-c89a-4e06-94e0-9fe3281f889f",
+      "revision": "Pinned Fuseology Selection Guide snapshot",
+      "license": "Manufacturer reference only; original withheld",
+      "bytes": 2401536,
+      "sha256": "8817a495e8da74a566e6a710de6a722364b87f86135dcb88ae859294dcdede6a"
+    },
+    "mini": {
+      "path": "mini297.pdf",
+      "base": "private",
+      "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1",
+      "revision": "MINI 32 V series, revised 09/27/2024",
+      "license": "Manufacturer reference only; original withheld",
+      "bytes": 366235,
+      "sha256": "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee"
+    },
+    "ti": {
+      "path": "drv8256.pdf",
+      "base": "private",
+      "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf",
+      "revision": "SLOSE50A, revised June 2021",
+      "license": "Manufacturer reference only; original withheld",
+      "bytes": 3454857,
+      "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f"
+    },
+    "hd": {
+      "path": "ElectrakHD.pdf",
+      "base": "private",
+      "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf",
+      "revision": "Exact Electrak HD catalog revision pinned by expansion hd",
+      "license": "Manufacturer reference only; original withheld",
+      "bytes": 3126641,
+      "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a"
+    },
+    "victron": {
+      "path": "Victron-Lithium-Smart.pdf",
+      "base": "private",
+      "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf",
+      "revision": "Rev 21, 01/2026",
+      "license": "Manufacturer reference only; original withheld",
+      "bytes": 6401735,
+      "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0"
+    },
+    "mini-sku": {
+      "path": "0297010.WXNV.html",
+      "base": "private",
+      "uri": "https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/297/0297010-wxnv",
+      "revision": "Undated product page, privately pinned snapshot",
+      "license": "Manufacturer reference only; original withheld",
+      "bytes": 176027,
+      "sha256": "6495a21968edafa1d15142b2863582d68cb818b1e4486dede846bb8a7a32e32d"
+    }
+  },
+  "dependencies": [
+    [
+      1,
+      "Signed DC drive port electrical power",
+      "power_vi",
+      "power.rail",
+      "Simultaneous terminal DC voltage and current as reviewed signed quantities, with positive current into the drive. Negative power denotes net export at that port only. Requires a separate receiving-path review; no PWM averaging or pack charge authorization.",
+      [
+        [
+          "v",
+          "drive_port_voltage",
+          "V",
+          "signed"
+        ],
+        [
+          "i",
+          "drive_port_current",
+          "A",
+          "signed"
+        ]
+      ],
+      [
+        [
+          "p",
+          "drive_port_power",
+          "W",
+          "signed"
+        ]
+      ]
+    ],
+    [
+      2,
+      "DC source current from drive electrical demand",
+      "reverse_pv",
+      "power.rail",
+      "Positive DC terminal voltage bounded away from zero and simultaneous nonnegative measured or reviewed electrical demand on the same boundary. No use of shaft power or motor phase current as source input.",
+      [
+        [
+          "p",
+          "drive_electrical_demand",
+          "W",
+          "absolute"
+        ],
+        [
+          "v",
+          "drive_supply_voltage",
+          "V",
+          "absolute"
+        ]
+      ],
+      [
+        [
+          "i",
+          "drive_supply_draw",
+          "A",
+          "absolute"
+        ]
+      ]
+    ],
+    [
+      3,
+      "Forward converter output and dissipative loss",
+      "converter",
+      "conversion.regulator",
+      "Explicit forward direction and independent applicable efficiency enclosure for the same load, input and temperature. Standby consumption and reverse regeneration require separate models.",
+      [
+        [
+          "pin",
+          "converter_input_power",
+          "W",
+          "absolute"
+        ],
+        [
+          "eta",
+          "forward_efficiency",
+          "1",
+          "absolute"
+        ]
+      ],
+      [
+        [
+          "pout",
+          "converter_output_power",
+          "W",
+          "absolute"
+        ],
+        [
+          "loss",
+          "converter_loss",
+          "W",
+          "absolute"
+        ]
+      ]
+    ],
+    [
+      4,
+      "Drive component temperature from local rise",
+      "thermal_add",
+      "thermal.module",
+      "Absolute local ambient plus an independently reviewed temperature difference at the same thermal node and operating point. Does not derive rise from power or assume enclosure thermal resistance.",
+      [
+        [
+          "ambient",
+          "local_ambient",
+          "K",
+          "absolute"
+        ],
+        [
+          "rise",
+          "drive_node_temperature_rise",
+          "K",
+          "delta"
+        ]
+      ],
+      [
+        [
+          "hot",
+          "drive_node_temperature",
+          "K",
+          "absolute"
+        ]
+      ]
+    ]
+  ],
+  "references": [
+    [
+      "wpilib",
+      "getCurrent(double velocity, double voltageInput)",
+      "DC armature current from voltage and speed",
+      "Ideal DC model with R, back-EMF and terminal voltage. Needs measured constants and thermal/quadrant scope; dimensional product/division unsupported."
+    ],
+    [
+      "wpilib",
+      "getTorque(double current)",
+      "Motor torque from armature current",
+      "Ideal torque constant relation. Separate friction, current command, bus draw and usable continuous torque."
+    ],
+    [
+      "wpilib",
+      "getVoltage(double torque, double velocity)",
+      "Voltage required for demanded torque and speed",
+      "Demand voltage needs speed and torque at the motor shaft and actual winding temperature. Current regulation and controller limits are separate."
+    ],
+    [
+      "wpilib",
+      "withReduction(double gearboxReduction)",
+      "Ideal gear reduction speed and torque mapping",
+      "Ideal reduction changes speed and torque oppositely; no evidence for efficiency, backdrive or actual gearhead rating."
+    ],
+    [
+      "oriental",
+      "Moment of Inertia",
+      "Reflected inertia through a gear ratio",
+      "Reference lead for shaft-referred inertia. Require ratio convention and inertia geometry. No engine squares or mixed-dimensional mechanical adapter."
+    ],
+    [
+      "oriental",
+      "ball screw",
+      "Ball screw linear feed and torque demand",
+      "Requires pitch, preload, direction, speed, efficiency and load. Verify published equations and exact screw variant before adoption."
+    ],
+    [
+      "oriental",
+      "belt and pulley",
+      "Belt linear motion from pulley geometry",
+      "Requires pitch radius, positive transmission and operating tension. No slip, strength or bearing qualification follows."
+    ],
+    [
+      "ti",
+      "7.3.2 Current Regulation",
+      "DRV8256P VREF to winding trip threshold",
+      "Linear region only; obtain exact VREF and applicable current-band accuracy. Does not produce bus current or continuous thermal capability."
+    ],
+    [
+      "hd",
+      "Speed @ no load/max. load",
+      "Electrak HD matched load-speed and current endpoints",
+      "Endpoints only. No interpolation or guaranteed continuous behavior without actual option and load/thermal evidence."
+    ],
+    [
+      "victron",
+      "Technical data",
+      "Exact pack reverse absorption during braking",
+      "Acquire verified BMS state, charge acceptance, fault protections and topology. Positive charge recommendation does not guarantee braking acceptance."
+    ],
+    [
+      "fuseology",
+      "TIME-CURRENT CURVE",
+      "Fuse time-current and conductor protection coordination",
+      "Needs exact fuse and prospective fault current trajectory. No curve interpolation or conductor ampacity inferred."
+    ],
+    [
+      "fuseology",
+      "INTERRUPTING RATING",
+      "Fuse voltage and safe interrupt coordination",
+      "Interrupt capability differs from continuous current and trip time. Exact DC source and prospective fault conditions required."
+    ],
+    [
+      "fuseology",
+      "ambient temperature",
+      "Fuse overload and ambient derating",
+      "Acquire rated assembly-specific ambient and duty limits. No generic derating number transferred."
+    ],
+    [
+      "mini",
+      "Time-Current Characteristic",
+      "MINI 297 pulse withstand and thermal life",
+      "Time-current endpoints and typical derating table are reference only. Exact environment, conductor, repeated pulse and tolerance evidence needed."
+    ]
+  ],
+  "fuse": {
+    "part": "MINI-297",
+    "variant": "LF-0297010.WXNV",
+    "projection_page": 1,
+    "variant_page": 2,
+    "expected_current": "1000",
+    "voltage": "32",
+    "conditions": {
+      "hardware": "Verified exact 0297010.WXNV MINI 297 fuse and rated holder/termination",
+      "applicability": "Prospective DC interruption under supplier 32 V test basis and verified severity, source, enclosure and circuit conditions; continuous duty and clearing time separate"
+    },
+    "source_sku": "0297010.WXNV"
+  },
+  "reference_pages": {
+    "fuseology": {
+      "TIME-CURRENT CURVE": 5,
+      "INTERRUPTING RATING": 5,
+      "ambient temperature": 6
+    },
+    "mini": {
+      "Time-Current Characteristic": 3
+    },
+    "ti": {
+      "7.3.2 Current Regulation": 15
+    },
+    "hd": {
+      "Speed @ no load/max. load": 19
+    },
+    "victron": {
+      "Technical data": 39
+    }
+  }
+}

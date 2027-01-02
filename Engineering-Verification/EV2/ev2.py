@@ -26,6 +26,7 @@ def _catalog_options(command):
 
 def _review_options(command):
     command.add_argument("--catalog-source", action="append", default=[], metavar="SHA256=PATH")
+    command.add_argument("--projection-claims", metavar="JSON", help="Exact source projection claims for independent review")
     command.add_argument("--trust", metavar="JSON", help="Independent operator-controlled array of approved digests")
 
 
@@ -99,7 +100,8 @@ def main(argv=None):
                     options = {"artifacts": supplied(args.source, MAX_ARTIFACT),
                                "overlay": read(args.overlay) if args.overlay else None,
                                "expected_census": read(args.census) if args.census else None,
-                               "census_receipt": args.census_receipt}
+                               "census_receipt": args.census_receipt,
+                               "projection_claims": read(args.projection_claims) if args.projection_claims else None}
                     if args.command == "guided-plan":
                         result = plan_guided(catalog, design, request, **options)
                     elif args.command == "guided-export":
@@ -111,7 +113,9 @@ def main(argv=None):
                                      trusted_receipts=trust, **options)
                 else:
                     result = run(catalog, read(args.design), artifacts=supplied(args.source, MAX_ARTIFACT),
-                                 catalog_artifacts=evidence, overlay=read(args.overlay) if args.overlay else None,
+                                 catalog_artifacts=evidence,
+                                 projection_claims=read(args.projection_claims) if args.projection_claims else None,
+                                 overlay=read(args.overlay) if args.overlay else None,
                                  trusted_receipts=trust, expected_lock=args.lock,
                                  workflow=read(args.workflow) if args.workflow else None,
                                  submissions=supplied(args.result, MAX_INPUT, result=True))

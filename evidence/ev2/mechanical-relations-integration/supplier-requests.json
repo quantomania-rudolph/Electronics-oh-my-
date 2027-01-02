@@ -1,0 +1,144 @@
+{
+  "requests": [
+    {
+      "blocked_decision": "Interrupting rating does not establish selective trip or conductor protection",
+      "citation_or_gap": "MINI 297 Rev 09/27/2024 pp1–3, reference rows only for clearing and thermal coordination",
+      "conditions": "Tolerance-bounded clearing time in s versus prospective DC current in A and voltage, and repeated pulse I²t in A²·s with ambient and holder",
+      "draft_question": "Which clearing tolerance and repetitive-pulse limits apply to the exact ordered fuse with the stated ambient, holder and DC circuit?",
+      "manufacturer": "Littelfuse",
+      "missing_field": "Tolerance-bounded clearing time in s versus prospective DC current in A and voltage, and repeated pulse I²t in A²·s with ambient and holder",
+      "sku": "0297010.WXNV with exact holder",
+      "status": "not_contacted",
+      "support_url": "https://www.littelfuse.com/contact-us",
+      "track": "B",
+      "units": null
+    },
+    {
+      "blocked_decision": "Cannot qualify seat interference, retention or operating clearance from the envelope dimensions and load ratings alone.",
+      "citation_or_gap": "CAT. No. E1103d 2025 B-10 physical page 177 supplies geometry and basic load ratings. Assembly-specific fits and post-mounting clearance need declared service conditions.",
+      "conditions": "20-mm nominal shaft size, exact tolerance grade, rotating inner ring, radial/thrust load history, lubrication, shaft/housing material and temperature delta to be supplied.",
+      "draft_question": "What shaft and housing fit and residual running-clearance limits apply to open 6204 for the supplied load history, rotating inner ring, housing material and temperatures?",
+      "manufacturer": "NSK",
+      "missing_field": "Supplier-recommended shaft and housing fits and operating radial clearance for the design load direction and housing material",
+      "sku": "6204 (open type, no suffix)",
+      "status": "not_contacted",
+      "support_url": "https://www.nsk.com/contact-us/",
+      "track": "A",
+      "units": [
+        "mm",
+        "µm"
+      ]
+    },
+    {
+      "blocked_decision": "A nominal threshold cannot prove motor current or modulation limits",
+      "citation_or_gap": "SLOSE50A p15 §7.3.2; nominal linear relation is available and accuracy conditions need exact applicability",
+      "conditions": "Winding current regulation threshold bounds in A at exact VREF, VM, junction temperature, TOFF and current band",
+      "draft_question": "Which min/max winding trip current bounds apply for this part at the stated VREF, VM, TOFF and junction temperature?",
+      "manufacturer": "Texas Instruments",
+      "missing_field": "Winding current regulation threshold bounds in A at exact VREF, VM, junction temperature, TOFF and current band",
+      "sku": "DRV8256P",
+      "status": "not_contacted",
+      "support_url": "https://www.ti.com/support-quality/additional-information/contact-technical-support.html",
+      "track": "B",
+      "units": null
+    },
+    {
+      "blocked_decision": "Cannot use actuator axial thrust as pin, clevis, shaft or bracket load capacity.",
+      "citation_or_gap": "Electrak HD brochure physical page 19 lists dynamic axial force, with mount interface capacity unresolved.",
+      "conditions": "Exact ordered clevis and pin, full travel, tension and compression, aligned versus eccentric loading, relevant operating duty and ambient.",
+      "draft_question": "For HD24-B017 with the exact chosen clevis and stroke suffixes, what transverse force and eccentric moment limits apply continuously and at peak throughout travel, and what drawing, pin, duty and temperature assumptions govern them?",
+      "manufacturer": "Thomson",
+      "missing_field": "Allowable continuous and peak clevis transverse load and eccentric moment",
+      "sku": "Electrak HD HD24-B017 (mount and stroke suffix pending design owner)",
+      "status": "not_contacted",
+      "support_url": "https://www.thomsonlinear.com/en/support",
+      "track": "A",
+      "units": [
+        "N",
+        "N*m"
+      ]
+    },
+    {
+      "blocked_decision": "Endpoint interpolation cannot establish timing, drive current or duty",
+      "citation_or_gap": "Electrak HD p19 lists endpoints and options",
+      "conditions": "Loaded speed in mm/s and DC input current in A versus axial force in N, both travel directions at exact terminal voltage, temperature and duty",
+      "draft_question": "Can you supply load–speed and input-current envelopes for the ordered option and stated conditions in both directions?",
+      "manufacturer": "Thomson",
+      "missing_field": "Loaded speed in mm/s and DC input current in A versus axial force in N, both travel directions at exact terminal voltage, temperature and duty",
+      "sku": "HD24-B017 (complete order code required)",
+      "status": "not_contacted",
+      "support_url": "https://www.thomsonlinear.com/en/support",
+      "track": "B",
+      "units": null
+    },
+    {
+      "blocked_decision": "Without confirmed acceptance and disconnect behavior, negative DC port power cannot be credited as safe battery absorption",
+      "citation_or_gap": "Lithium Smart Battery Manual Rev 21 §7 lists rated charge behavior but installed BMS/pack pair and transient support are unknown",
+      "conditions": "Dynamic accepted charge current in A versus SOC, temperature and duration, and BMS disconnect latency in ms for regenerative pulses",
+      "draft_question": "What charge absorption and disconnect limits apply to the specified pack/BMS with the proposed braking pulse profile?",
+      "manufacturer": "Victron Energy",
+      "missing_field": "Dynamic accepted charge current in A versus SOC, temperature and duration, and BMS disconnect latency in ms for regenerative pulses",
+      "sku": "LFP-Smart 12.8 V 100 Ah with exact BMS",
+      "status": "not_contacted",
+      "support_url": "https://www.victronenergy.com/support-and-downloads",
+      "track": "B",
+      "units": null
+    },
+    {
+      "blocked_decision": "Clevis fit and lateral loading remain open even when axial and travel screens pass.",
+      "citation_or_gap": "Expansion manifest pololu-2312.html; product specifications provide axial force and travel but no verified installed mount envelope.",
+      "conditions": "Specified stroke position, extension/retraction, joint misalignment, rated operating duty, and original manufacturer revision.",
+      "draft_question": "Can you provide an exact LACT12-12V-20 clevis and rod-end drawing plus allowable side load versus stroke, with the pin material and installation conditions?",
+      "manufacturer": "Pololu / Glideforce",
+      "missing_field": "Maximum allowable side load at the rod end and clevis/pin interface dimensions and load envelope",
+      "sku": "Pololu 2312 / LACT12-12V-20",
+      "status": "not_contacted",
+      "support_url": "https://www.pololu.com/contact",
+      "track": "A",
+      "units": [
+        "N",
+        "mm"
+      ]
+    },
+    {
+      "blocked_decision": "A headline or short peak cannot size continuous winding demand or shared source capability",
+      "citation_or_gap": "Exact 4039 specifications contain headline current ratings with thermal limitations",
+      "conditions": "Sustained channel current in A and short peak repetitions in seconds at exact enclosure, supply voltage and ambient temperature",
+      "draft_question": "What continuous and repeated-peak operating envelopes apply to item 4039 in the stated mounting, enclosure, ambient and supply conditions?",
+      "manufacturer": "Pololu",
+      "missing_field": "Sustained channel current in A and short peak repetitions in seconds at exact enclosure, supply voltage and ambient temperature",
+      "sku": "Pololu-4039",
+      "status": "not_contacted",
+      "support_url": "https://www.pololu.com/contact",
+      "track": "B",
+      "units": null
+    },
+    {
+      "blocked_decision": "Fuse or connector limits cannot establish safe conductor characteristics",
+      "citation_or_gap": "No exact installed harness evidence in fixtures; separate fuse and connector references exist",
+      "conditions": "Continuous allowable current in A and fault thermal withstand in A²·s for exact conductor, gauge, insulation, terminals, loaded conductors, bundle and ambient",
+      "draft_question": "Once the exact conductor is selected, can you confirm allowable continuous current and short-time thermal withstand for these installation conditions?",
+      "manufacturer": "Unknown; obtain installed supplier",
+      "missing_field": "Continuous allowable current in A and fault thermal withstand in A²·s for exact conductor, gauge, insulation, terminals, loaded conductors, bundle and ambient",
+      "sku": "Unspecified harness assembly",
+      "status": "not_contacted",
+      "support_url": "https://www.southwire.com/contact-us",
+      "track": "B",
+      "units": null
+    },
+    {
+      "blocked_decision": "Stall torque and free speed cannot establish loaded continuous performance",
+      "citation_or_gap": "Exact e-Manual gives stall/no-load endpoints and nominal operating range",
+      "conditions": "Continuous torque N·m, speed rad/s and terminal current A as a joint envelope with duty, voltage, ambient and allowed operating mode",
+      "draft_question": "Can you provide continuous loaded torque–speed/current limits and thermal conditions for this exact -T module?",
+      "manufacturer": "ROBOTIS",
+      "missing_field": "Continuous torque N·m, speed rad/s and terminal current A as a joint envelope with duty, voltage, ambient and allowed operating mode",
+      "sku": "XM430-W350-T",
+      "status": "not_contacted",
+      "support_url": "https://emanual.robotis.com/docs/en/faq/",
+      "track": "B",
+      "units": null
+    }
+  ],
+  "version": "ev2.integrated.supplier-requests@1"
+}
