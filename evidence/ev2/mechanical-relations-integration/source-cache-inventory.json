@@ -1,0 +1,261 @@
+{
+  "086469c415cd54323f58510fbc6f2b19e4923fc6770f2cf44f7e6499509013d9": {
+    "bytes": 397916,
+    "uses": [
+      {
+        "filename": "7-1-work.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/7-1-work",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work"
+      }
+    ]
+  },
+  "0bb104f8408c9bcccba9eb63cd70ec711085c822e8324a27611c619caad37be2": {
+    "bytes": 353502,
+    "uses": [
+      {
+        "filename": "10-4-moment-of-inertia-and-rotational-kinetic-energy.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+      }
+    ]
+  },
+  "13d4ca765ae8876322cb1af5ea12fcecb6d23c38aff2d4af7212e9fc7e173a7f": {
+    "bytes": 467341,
+    "uses": [
+      {
+        "filename": "9-6-center-of-mass.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/9-6-center-of-mass",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass"
+      }
+    ]
+  },
+  "14666f42958842c6b744ae9963cfb7209fd9d490d4bda475e31186086765bfd6": {
+    "bytes": 354014,
+    "uses": [
+      {
+        "filename": "10-8-work-and-power-for-rotational-motion.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/10-8-work-and-power-for-rotational-motion",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion"
+      }
+    ]
+  },
+  "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0": {
+    "bytes": 6401735,
+    "uses": [
+      {
+        "filename": "Victron-Lithium-Smart.pdf",
+        "revision": "Rev 21, 01/2026",
+        "slot": "track-b/victron",
+        "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+      }
+    ]
+  },
+  "21745a42cb70faee39c71e272520183dee70367bbad81f68ea064e6fac89c13b": {
+    "bytes": 376090,
+    "uses": [
+      {
+        "filename": "11-1-rolling-motion.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/11-1-rolling-motion",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion"
+      }
+    ]
+  },
+  "3d236eadc00ea5d904a123c0fb269fdc00190946451e80f63487f98a06619109": {
+    "bytes": 328435,
+    "uses": [
+      {
+        "filename": "10-7-newtons-second-law-for-rotation.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/10-7-newtons-second-law-for-rotation",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-7-newtons-second-law-for-rotation"
+      }
+    ]
+  },
+  "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c": {
+    "bytes": 313040419,
+    "uses": [
+      {
+        "filename": "NSK-E1103b.pdf",
+        "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+        "slot": "track-a/nsk-e1103d",
+        "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+      }
+    ]
+  },
+  "6495a21968edafa1d15142b2863582d68cb818b1e4486dede846bb8a7a32e32d": {
+    "bytes": 176027,
+    "uses": [
+      {
+        "filename": "0297010.WXNV.html",
+        "revision": "Undated product page, privately pinned snapshot",
+        "slot": "track-b/mini-sku",
+        "uri": "https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/blade-fuses-shunt/mini/297/0297010-wxnv"
+      }
+    ]
+  },
+  "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559": {
+    "bytes": 44848,
+    "uses": [
+      {
+        "filename": "propagation.py",
+        "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+        "slot": "track-b/ev1",
+        "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+      }
+    ]
+  },
+  "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a": {
+    "bytes": 3126641,
+    "uses": [
+      {
+        "filename": "ElectrakHD.pdf",
+        "revision": "Exact Electrak HD catalog revision pinned by expansion hd",
+        "slot": "track-b/hd",
+        "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+      },
+      {
+        "filename": "ElectrakHD.pdf",
+        "revision": "Electrak HD brochure, EN snapshot 2027-01-01 (byte revision)",
+        "slot": "track-a/thomson",
+        "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+      }
+    ]
+  },
+  "8817a495e8da74a566e6a710de6a722364b87f86135dcb88ae859294dcdede6a": {
+    "bytes": 2401536,
+    "uses": [
+      {
+        "filename": "fuseology.pdf",
+        "revision": "Pinned Fuseology Selection Guide snapshot",
+        "slot": "track-b/fuseology",
+        "uri": "https://www.littelfuse.com/assetdocs/fuseology-selection-guide?assetguid=e0a12d55-c89a-4e06-94e0-9fe3281f889f"
+      }
+    ]
+  },
+  "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97": {
+    "bytes": 396598,
+    "uses": [
+      {
+        "filename": "12-1-conditions-for-static-equilibrium.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/12-1-conditions-for-static-equilibrium",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+      }
+    ]
+  },
+  "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc": {
+    "bytes": 390230,
+    "uses": [
+      {
+        "filename": "12-3-stress-strain-and-elastic-modulus.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/12-3-stress-strain-and-elastic-modulus",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+      }
+    ]
+  },
+  "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee": {
+    "bytes": 366235,
+    "uses": [
+      {
+        "filename": "mini297.pdf",
+        "revision": "MINI 32 V series, revised 09/27/2024",
+        "slot": "track-b/mini",
+        "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
+      }
+    ]
+  },
+  "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9": {
+    "bytes": 373814,
+    "uses": [
+      {
+        "filename": "10-5-calculating-moments-of-inertia.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/10-5-calculating-moments-of-inertia",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+      }
+    ]
+  },
+  "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f": {
+    "bytes": 3454857,
+    "uses": [
+      {
+        "filename": "drv8256.pdf",
+        "revision": "SLOSE50A, revised June 2021",
+        "slot": "track-b/ti",
+        "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf"
+      }
+    ]
+  },
+  "b53e6629e50da4e36ba9c8abaff8f29cf7770b624b725f053f11fad10df990c5": {
+    "bytes": 353733,
+    "uses": [
+      {
+        "filename": "10-6-torque.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/10-6-torque",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque"
+      }
+    ]
+  },
+  "b7bee6307e95d7cdc3f6b35ae5672c2927404b2526a0fa7a7ed53d20e08a74ec": {
+    "bytes": 12472,
+    "uses": [
+      {
+        "filename": "DCMotor.java",
+        "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+        "slot": "track-b/wpilib",
+        "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/wpimath/src/main/java/org/wpilib/math/system/DCMotor.java"
+      }
+    ]
+  },
+  "ba4c8c64079d9f806466a85fd06d0ed1869512c890c8329f11becba7c025a2f9": {
+    "bytes": 40573,
+    "uses": [
+      {
+        "filename": "oriental.html",
+        "revision": "Undated web specification snapshot",
+        "slot": "track-b/oriental",
+        "uri": "https://www.orientalmotor.com/technology/motor-sizing-calculations.html"
+      }
+    ]
+  },
+  "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01": {
+    "bytes": 451636,
+    "uses": [
+      {
+        "filename": "12-2-examples-of-static-equilibrium.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/12-2-examples-of-static-equilibrium",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+      }
+    ]
+  },
+  "df653a8526129923ac50036eaf8f3d051e90b36b078a791a834c4b38652298b3": {
+    "bytes": 417260,
+    "uses": [
+      {
+        "filename": "6-2-friction.html",
+        "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+        "slot": "track-a/6-2-friction",
+        "uri": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+      }
+    ]
+  },
+  "fb89d94504564dc7c78694c5f4291e23cda05ecfe45a003ca4911d493009115d": {
+    "bytes": 1539,
+    "uses": [
+      {
+        "filename": "LICENSE.md",
+        "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+        "slot": "track-b/wpilib-license",
+        "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/LICENSE.md"
+      }
+    ]
+  }
+}

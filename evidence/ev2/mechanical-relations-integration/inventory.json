@@ -1,0 +1,35 @@
+{
+  "additions": {
+    "dependencies": 6,
+    "part_facts": {
+      "NSK-6204": 4,
+      "Thomson_HD24-B017_existing_fact_reprojected": 1
+    },
+    "reference_only": 51,
+    "rules": 1,
+    "variant_profiles": 1
+  },
+  "integrated": {
+    "dependencies": 10,
+    "rules": 119
+  },
+  "original": {
+    "dependencies": 4,
+    "rules": 118
+  },
+  "semantic_sha256": "30b8cfe85fe0398fb1066fa2847acfd7e340bdc0b3c911bc70e4276892230533",
+  "source_cache": {
+    "archives": {
+      "large-nsk.tar": {
+        "bytes": 313047040,
+        "sha256": "913a4b13ac6bef447e3fd0b2e52d142ee02cf800fdf009b65f811d44cd75cbd3"
+      },
+      "small-sources.tar": {
+        "bytes": 20715520,
+        "sha256": "07aee378e057ec68b6ee0b31cb0865ef0af7c5667efe4ae3439a5101bc078460"
+      }
+    },
+    "sources": 23,
+    "uses": 24
+  }
+}

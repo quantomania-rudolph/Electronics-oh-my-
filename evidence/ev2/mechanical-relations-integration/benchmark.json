@@ -1,0 +1,940 @@
+{
+  "after": {
+    "mechanical_named": {
+      "bytes": 31082,
+      "calls": 6,
+      "median_ms": 0.4243,
+      "rows": [
+        {
+          "fixture": "glideforce_axis",
+          "milliseconds": 0.4494,
+          "pins": [
+            "EOM-R-500066@1",
+            "EOM-R-500068@1",
+            "EOM-R-500067@1",
+            "EOM-R-500075@1",
+            "EOM-R-500076@1",
+            "EOM-R-500069@1"
+          ],
+          "response_bytes": 5643
+        },
+        {
+          "fixture": "thomson_axis",
+          "milliseconds": 0.3014,
+          "pins": [
+            "EOM-R-500066@1",
+            "EOM-R-500067@1",
+            "EOM-R-500070@1",
+            "EOM-R-500068@1",
+            "EOM-R-500074@1"
+          ],
+          "response_bytes": 4821
+        },
+        {
+          "fixture": "support_reaction",
+          "milliseconds": 0.3556,
+          "pins": [
+            "EOM-R-500067@1",
+            "EOM-R-500069@1",
+            "EOM-R-500061@1",
+            "EOM-R-500066@1",
+            "EOM-R-500073@1"
+          ],
+          "response_bytes": 4783
+        },
+        {
+          "fixture": "actuator_gain",
+          "milliseconds": 0.8209,
+          "pins": [
+            "EOM-R-500073@1",
+            "EOM-R-500066@1",
+            "EOM-R-500067@1",
+            "EOM-R-500062@1",
+            "EOM-R-500075@1",
+            "EOM-R-500076@1"
+          ],
+          "response_bytes": 5553
+        },
+        {
+          "fixture": "signed_drive",
+          "milliseconds": 0.5457,
+          "pins": [
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1",
+            "EOM-R-500061@1",
+            "EOM-R-500063@1"
+          ],
+          "response_bytes": 4714
+        },
+        {
+          "fixture": "interrupt_case",
+          "milliseconds": 0.3992,
+          "pins": [
+            "EOM-R-200013@1",
+            "EOM-R-200011@1",
+            "EOM-R-200012@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 5568
+        }
+      ]
+    },
+    "mechanical_text": {
+      "bytes": 67566,
+      "calls": 6,
+      "median_ms": 0.9203,
+      "rows": [
+        {
+          "fixture": "glideforce_axis",
+          "milliseconds": 0.8677,
+          "pins": [
+            "EOM-R-500066@1",
+            "EOM-R-500067@1",
+            "EOM-R-500068@1",
+            "EOM-R-500070@1",
+            "EOM-R-500073@1",
+            "EOM-R-500074@1",
+            "EOM-R-500075@1",
+            "EOM-R-500076@1",
+            "EOM-R-500069@1"
+          ],
+          "response_bytes": 10379
+        },
+        {
+          "fixture": "thomson_axis",
+          "milliseconds": 0.8599,
+          "pins": [
+            "EOM-R-500066@1",
+            "EOM-R-500067@1",
+            "EOM-R-500068@1",
+            "EOM-R-500070@1",
+            "EOM-R-500073@1",
+            "EOM-R-500072@1",
+            "EOM-R-500071@1",
+            "EOM-R-500069@1"
+          ],
+          "response_bytes": 9416
+        },
+        {
+          "fixture": "support_reaction",
+          "milliseconds": 1.1243,
+          "pins": [
+            "EOM-R-500009@1",
+            "EOM-R-500067@1",
+            "EOM-R-500069@1",
+            "EOM-R-300010@1",
+            "EOM-R-300011@1",
+            "EOM-R-500051@1",
+            "EOM-R-200014@1",
+            "EOM-R-200001@1",
+            "EOM-R-200009@1"
+          ],
+          "response_bytes": 11404
+        },
+        {
+          "fixture": "actuator_gain",
+          "milliseconds": 1.0349,
+          "pins": [
+            "EOM-R-400001@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-500073@1",
+            "EOM-R-500066@1",
+            "EOM-R-500067@1",
+            "EOM-R-500062@1",
+            "EOM-R-500075@1",
+            "EOM-R-500076@1",
+            "EOM-R-500072@1",
+            "EOM-R-500074@1",
+            "EOM-R-500070@1"
+          ],
+          "response_bytes": 12845
+        },
+        {
+          "fixture": "signed_drive",
+          "milliseconds": 0.9729,
+          "pins": [
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-200003@1",
+            "EOM-R-500005@1",
+            "EOM-R-200005@1",
+            "EOM-R-500059@1",
+            "EOM-R-500060@1",
+            "EOM-R-500011@1",
+            "EOM-R-500017@1",
+            "EOM-R-500023@1",
+            "EOM-R-500028@1",
+            "EOM-R-500033@1"
+          ],
+          "response_bytes": 12174
+        },
+        {
+          "fixture": "interrupt_case",
+          "milliseconds": 0.7625,
+          "pins": [
+            "EOM-R-620001@1",
+            "EOM-R-400011@1",
+            "EOM-R-500005@1",
+            "EOM-R-500059@1",
+            "EOM-R-500060@1",
+            "EOM-R-500011@1",
+            "EOM-R-500017@1",
+            "EOM-R-500023@1",
+            "EOM-R-500028@1",
+            "EOM-R-500033@1",
+            "EOM-R-500044@1",
+            "EOM-R-500038@1"
+          ],
+          "response_bytes": 11348
+        }
+      ]
+    },
+    "original_named": {
+      "bytes": 68437,
+      "calls": 7,
+      "median_ms": 0.7326,
+      "rows": [
+        {
+          "fixture": "actuator",
+          "milliseconds": 1.3243,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400007@1",
+            "EOM-R-400001@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-400005@1",
+            "EOM-R-200003@1",
+            "EOM-R-200004@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 10454
+        },
+        {
+          "fixture": "stepper_stage",
+          "milliseconds": 0.7326,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400010@1",
+            "EOM-R-400001@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-200014@1",
+            "EOM-R-400012@1",
+            "EOM-R-500040@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 10334
+        },
+        {
+          "fixture": "motor_aux",
+          "milliseconds": 0.7346,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400010@1",
+            "EOM-R-400001@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-200014@1",
+            "EOM-R-400012@1",
+            "EOM-R-500040@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 10334
+        },
+        {
+          "fixture": "can_node",
+          "milliseconds": 0.6366,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400010@1",
+            "EOM-R-400003@1",
+            "EOM-R-400004@1",
+            "EOM-R-500050@1",
+            "EOM-R-200014@1",
+            "EOM-R-400012@1",
+            "EOM-R-500040@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 10341
+        },
+        {
+          "fixture": "redundant_supply",
+          "milliseconds": 1.045,
+          "pins": [
+            "EOM-R-200007@1",
+            "EOM-R-200008@1",
+            "EOM-R-400006@1",
+            "EOM-R-200002@1",
+            "EOM-R-200001@1",
+            "EOM-R-500071@1",
+            "EOM-R-200014@1",
+            "EOM-R-400012@1",
+            "EOM-R-500001@1"
+          ],
+          "response_bytes": 8096
+        },
+        {
+          "fixture": "protected_can",
+          "milliseconds": 0.6451,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400010@1",
+            "EOM-R-400005@1",
+            "EOM-R-200013@1",
+            "EOM-R-200003@1",
+            "EOM-R-400003@1",
+            "EOM-R-400004@1",
+            "EOM-R-500050@1",
+            "EOM-R-200014@1",
+            "EOM-R-400012@1",
+            "EOM-R-500040@1"
+          ],
+          "response_bytes": 10300
+        },
+        {
+          "fixture": "battery_logger",
+          "milliseconds": 0.556,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400015@1",
+            "EOM-R-400010@1",
+            "EOM-R-400014@1",
+            "EOM-R-400013@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 8578
+        }
+      ]
+    },
+    "original_text": {
+      "bytes": 88069,
+      "calls": 7,
+      "median_ms": 1.3367,
+      "rows": [
+        {
+          "fixture": "actuator",
+          "milliseconds": 2.1237,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-400001@1",
+            "EOM-R-400005@1",
+            "EOM-R-200010@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-400007@1",
+            "EOM-R-400008@1",
+            "EOM-R-400010@1",
+            "EOM-R-500048@1",
+            "EOM-R-500052@1",
+            "EOM-R-500054@1"
+          ],
+          "response_bytes": 12550
+        },
+        {
+          "fixture": "stepper_stage",
+          "milliseconds": 1.1065,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-400001@1",
+            "EOM-R-200010@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-400012@1",
+            "EOM-R-200014@1",
+            "EOM-R-400010@1",
+            "EOM-R-400015@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-400014@1"
+          ],
+          "response_bytes": 12075
+        },
+        {
+          "fixture": "motor_aux",
+          "milliseconds": 1.3251,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200007@1",
+            "EOM-R-400001@1",
+            "EOM-R-200010@1",
+            "EOM-R-200008@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-400010@1",
+            "EOM-R-500048@1",
+            "EOM-R-500052@1",
+            "EOM-R-500054@1",
+            "EOM-R-400015@1"
+          ],
+          "response_bytes": 12834
+        },
+        {
+          "fixture": "can_node",
+          "milliseconds": 1.3626,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-400003@1",
+            "EOM-R-200007@1",
+            "EOM-R-200010@1",
+            "EOM-R-400004@1",
+            "EOM-R-200008@1",
+            "EOM-R-500049@1",
+            "EOM-R-500053@1",
+            "EOM-R-500055@1",
+            "EOM-R-500057@1",
+            "EOM-R-400010@1",
+            "EOM-R-200013@1"
+          ],
+          "response_bytes": 12857
+        },
+        {
+          "fixture": "redundant_supply",
+          "milliseconds": 0.8479,
+          "pins": [
+            "EOM-R-200007@1",
+            "EOM-R-200008@1",
+            "EOM-R-400006@1",
+            "EOM-R-200006@1",
+            "EOM-R-200003@1",
+            "EOM-R-200005@1",
+            "EOM-R-400012@1",
+            "EOM-R-200014@1",
+            "EOM-R-300007@1",
+            "EOM-R-200004@1",
+            "EOM-R-300002@1",
+            "EOM-R-300004@1"
+          ],
+          "response_bytes": 11162
+        },
+        {
+          "fixture": "protected_can",
+          "milliseconds": 1.5642,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-400003@1",
+            "EOM-R-200007@1",
+            "EOM-R-400005@1",
+            "EOM-R-200010@1",
+            "EOM-R-400004@1",
+            "EOM-R-200008@1",
+            "EOM-R-400010@1",
+            "EOM-R-200013@1",
+            "EOM-R-400015@1",
+            "EOM-R-400014@1",
+            "EOM-R-500045@1"
+          ],
+          "response_bytes": 13227
+        },
+        {
+          "fixture": "battery_logger",
+          "milliseconds": 1.3367,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-400007@1",
+            "EOM-R-400009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400008@1",
+            "EOM-R-400010@1",
+            "EOM-R-400014@1",
+            "EOM-R-400015@1",
+            "EOM-R-500045@1",
+            "EOM-R-500046@1",
+            "EOM-R-500040@1",
+            "EOM-R-500047@1"
+          ],
+          "response_bytes": 13364
+        }
+      ]
+    }
+  },
+  "before": {
+    "mechanical_named": {
+      "bytes": 31085,
+      "calls": 6,
+      "median_ms": 0.41145,
+      "rows": [
+        {
+          "fixture": "glideforce_axis",
+          "milliseconds": 0.8612,
+          "pins": [
+            "EOM-R-500066@1",
+            "EOM-R-500068@1",
+            "EOM-R-500067@1",
+            "EOM-R-500075@1",
+            "EOM-R-500076@1",
+            "EOM-R-500069@1"
+          ],
+          "response_bytes": 5643
+        },
+        {
+          "fixture": "thomson_axis",
+          "milliseconds": 0.265,
+          "pins": [
+            "EOM-R-500066@1",
+            "EOM-R-500067@1",
+            "EOM-R-500070@1",
+            "EOM-R-500068@1",
+            "EOM-R-500074@1"
+          ],
+          "response_bytes": 4821
+        },
+        {
+          "fixture": "support_reaction",
+          "milliseconds": 0.3367,
+          "pins": [
+            "EOM-R-500067@1",
+            "EOM-R-500069@1",
+            "EOM-R-500061@1",
+            "EOM-R-500066@1",
+            "EOM-R-500073@1"
+          ],
+          "response_bytes": 4783
+        },
+        {
+          "fixture": "actuator_gain",
+          "milliseconds": 0.372,
+          "pins": [
+            "EOM-R-500073@1",
+            "EOM-R-500066@1",
+            "EOM-R-500067@1",
+            "EOM-R-500062@1",
+            "EOM-R-500075@1",
+            "EOM-R-500076@1"
+          ],
+          "response_bytes": 5553
+        },
+        {
+          "fixture": "signed_drive",
+          "milliseconds": 0.4509,
+          "pins": [
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1",
+            "EOM-R-500061@1",
+            "EOM-R-500063@1"
+          ],
+          "response_bytes": 4714
+        },
+        {
+          "fixture": "interrupt_case",
+          "milliseconds": 0.9522,
+          "pins": [
+            "EOM-R-200013@1",
+            "EOM-R-200011@1",
+            "EOM-R-200012@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 5571
+        }
+      ]
+    },
+    "mechanical_text": {
+      "bytes": 68509,
+      "calls": 6,
+      "median_ms": 0.9217500000000001,
+      "rows": [
+        {
+          "fixture": "glideforce_axis",
+          "milliseconds": 0.8607,
+          "pins": [
+            "EOM-R-500066@1",
+            "EOM-R-500067@1",
+            "EOM-R-500068@1",
+            "EOM-R-500070@1",
+            "EOM-R-500073@1",
+            "EOM-R-500074@1",
+            "EOM-R-500075@1",
+            "EOM-R-500076@1",
+            "EOM-R-500069@1"
+          ],
+          "response_bytes": 10379
+        },
+        {
+          "fixture": "thomson_axis",
+          "milliseconds": 0.9137,
+          "pins": [
+            "EOM-R-500066@1",
+            "EOM-R-500067@1",
+            "EOM-R-500068@1",
+            "EOM-R-500070@1",
+            "EOM-R-500073@1",
+            "EOM-R-500072@1",
+            "EOM-R-500071@1",
+            "EOM-R-500069@1"
+          ],
+          "response_bytes": 9416
+        },
+        {
+          "fixture": "support_reaction",
+          "milliseconds": 1.1627,
+          "pins": [
+            "EOM-R-300010@1",
+            "EOM-R-300011@1",
+            "EOM-R-500009@1",
+            "EOM-R-500067@1",
+            "EOM-R-500069@1",
+            "EOM-R-500051@1",
+            "EOM-R-200014@1",
+            "EOM-R-200001@1",
+            "EOM-R-200009@1"
+          ],
+          "response_bytes": 11138
+        },
+        {
+          "fixture": "actuator_gain",
+          "milliseconds": 0.9173,
+          "pins": [
+            "EOM-R-400001@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-500073@1",
+            "EOM-R-500066@1",
+            "EOM-R-500067@1",
+            "EOM-R-500062@1",
+            "EOM-R-300010@1",
+            "EOM-R-300011@1",
+            "EOM-R-500075@1",
+            "EOM-R-500076@1",
+            "EOM-R-200015@1"
+          ],
+          "response_bytes": 12500
+        },
+        {
+          "fixture": "signed_drive",
+          "milliseconds": 1.2131,
+          "pins": [
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-200003@1",
+            "EOM-R-300005@1",
+            "EOM-R-200005@1",
+            "EOM-R-400011@1",
+            "EOM-R-500005@1",
+            "EOM-R-500059@1",
+            "EOM-R-500060@1",
+            "EOM-R-500011@1",
+            "EOM-R-500017@1",
+            "EOM-R-500023@1"
+          ],
+          "response_bytes": 12922
+        },
+        {
+          "fixture": "interrupt_case",
+          "milliseconds": 0.9262,
+          "pins": [
+            "EOM-R-400011@1",
+            "EOM-R-500005@1",
+            "EOM-R-500059@1",
+            "EOM-R-500060@1",
+            "EOM-R-500011@1",
+            "EOM-R-500017@1",
+            "EOM-R-500023@1",
+            "EOM-R-500028@1",
+            "EOM-R-500033@1",
+            "EOM-R-500044@1",
+            "EOM-R-500038@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 12154
+        }
+      ]
+    },
+    "original_named": {
+      "bytes": 68437,
+      "calls": 7,
+      "median_ms": 0.768,
+      "rows": [
+        {
+          "fixture": "actuator",
+          "milliseconds": 1.3249,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400007@1",
+            "EOM-R-400001@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-400005@1",
+            "EOM-R-200003@1",
+            "EOM-R-200004@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 10454
+        },
+        {
+          "fixture": "stepper_stage",
+          "milliseconds": 0.732,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400010@1",
+            "EOM-R-400001@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-200014@1",
+            "EOM-R-400012@1",
+            "EOM-R-500040@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 10334
+        },
+        {
+          "fixture": "motor_aux",
+          "milliseconds": 1.0446,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400010@1",
+            "EOM-R-400001@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-200014@1",
+            "EOM-R-400012@1",
+            "EOM-R-500040@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 10334
+        },
+        {
+          "fixture": "can_node",
+          "milliseconds": 0.768,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400010@1",
+            "EOM-R-400003@1",
+            "EOM-R-400004@1",
+            "EOM-R-500050@1",
+            "EOM-R-200014@1",
+            "EOM-R-400012@1",
+            "EOM-R-500040@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 10341
+        },
+        {
+          "fixture": "redundant_supply",
+          "milliseconds": 1.0534,
+          "pins": [
+            "EOM-R-200007@1",
+            "EOM-R-200008@1",
+            "EOM-R-400006@1",
+            "EOM-R-200002@1",
+            "EOM-R-200001@1",
+            "EOM-R-500071@1",
+            "EOM-R-200014@1",
+            "EOM-R-400012@1",
+            "EOM-R-500001@1"
+          ],
+          "response_bytes": 8096
+        },
+        {
+          "fixture": "protected_can",
+          "milliseconds": 0.5835,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400010@1",
+            "EOM-R-400005@1",
+            "EOM-R-200013@1",
+            "EOM-R-200003@1",
+            "EOM-R-400003@1",
+            "EOM-R-400004@1",
+            "EOM-R-500050@1",
+            "EOM-R-200014@1",
+            "EOM-R-400012@1",
+            "EOM-R-500040@1"
+          ],
+          "response_bytes": 10300
+        },
+        {
+          "fixture": "battery_logger",
+          "milliseconds": 0.5577,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400015@1",
+            "EOM-R-400010@1",
+            "EOM-R-400014@1",
+            "EOM-R-400013@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-500071@1"
+          ],
+          "response_bytes": 8578
+        }
+      ]
+    },
+    "original_text": {
+      "bytes": 88550,
+      "calls": 7,
+      "median_ms": 1.414,
+      "rows": [
+        {
+          "fixture": "actuator",
+          "milliseconds": 4.3461,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-400001@1",
+            "EOM-R-400005@1",
+            "EOM-R-200010@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-400007@1",
+            "EOM-R-400008@1",
+            "EOM-R-400010@1",
+            "EOM-R-500048@1",
+            "EOM-R-500052@1",
+            "EOM-R-500054@1"
+          ],
+          "response_bytes": 12550
+        },
+        {
+          "fixture": "stepper_stage",
+          "milliseconds": 1.1619,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-400001@1",
+            "EOM-R-200010@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-400012@1",
+            "EOM-R-200014@1",
+            "EOM-R-400010@1",
+            "EOM-R-200001@1",
+            "EOM-R-200002@1",
+            "EOM-R-400015@1",
+            "EOM-R-200008@1"
+          ],
+          "response_bytes": 12249
+        },
+        {
+          "fixture": "motor_aux",
+          "milliseconds": 1.4978,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-200007@1",
+            "EOM-R-400001@1",
+            "EOM-R-200010@1",
+            "EOM-R-200008@1",
+            "EOM-R-400002@1",
+            "EOM-R-400016@1",
+            "EOM-R-400010@1",
+            "EOM-R-500048@1",
+            "EOM-R-500052@1",
+            "EOM-R-500054@1",
+            "EOM-R-200001@1"
+          ],
+          "response_bytes": 13141
+        },
+        {
+          "fixture": "can_node",
+          "milliseconds": 1.4909,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-400003@1",
+            "EOM-R-200007@1",
+            "EOM-R-200010@1",
+            "EOM-R-400004@1",
+            "EOM-R-200008@1",
+            "EOM-R-500049@1",
+            "EOM-R-500053@1",
+            "EOM-R-500055@1",
+            "EOM-R-500057@1",
+            "EOM-R-200013@1",
+            "EOM-R-400010@1"
+          ],
+          "response_bytes": 12857
+        },
+        {
+          "fixture": "redundant_supply",
+          "milliseconds": 1.1737,
+          "pins": [
+            "EOM-R-200007@1",
+            "EOM-R-200008@1",
+            "EOM-R-400006@1",
+            "EOM-R-200006@1",
+            "EOM-R-200003@1",
+            "EOM-R-200005@1",
+            "EOM-R-400012@1",
+            "EOM-R-200014@1",
+            "EOM-R-300007@1",
+            "EOM-R-200004@1",
+            "EOM-R-300002@1",
+            "EOM-R-300004@1"
+          ],
+          "response_bytes": 11162
+        },
+        {
+          "fixture": "protected_can",
+          "milliseconds": 1.414,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-400003@1",
+            "EOM-R-200007@1",
+            "EOM-R-400005@1",
+            "EOM-R-200010@1",
+            "EOM-R-400004@1",
+            "EOM-R-200008@1",
+            "EOM-R-200013@1",
+            "EOM-R-400010@1",
+            "EOM-R-400015@1",
+            "EOM-R-400014@1",
+            "EOM-R-500045@1"
+          ],
+          "response_bytes": 13227
+        },
+        {
+          "fixture": "battery_logger",
+          "milliseconds": 1.4009,
+          "pins": [
+            "EOM-R-200009@1",
+            "EOM-R-400007@1",
+            "EOM-R-400009@1",
+            "EOM-R-200010@1",
+            "EOM-R-400008@1",
+            "EOM-R-400010@1",
+            "EOM-R-400014@1",
+            "EOM-R-400015@1",
+            "EOM-R-500045@1",
+            "EOM-R-500046@1",
+            "EOM-R-500040@1",
+            "EOM-R-500047@1"
+          ],
+          "response_bytes": 13364
+        }
+      ]
+    }
+  }
+}
