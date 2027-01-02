@@ -1,0 +1,16 @@
+design	family	critical	exact_source_or_relation	named_retrieval	text_retrieval	binding	completion	oracle_agreement
+logger	conversion	yes	yes	400012	miss	exact	yes	yes
+logger	storage	yes	yes	400013	400013	unbound	no	untested
+logger	charge	yes	yes	400014	400014	unbound	no	untested
+logger	pack_thermal	yes	yes	400015	400015	unbound	no	untested
+logger	rail_current	yes	declared relation	200002	miss	exact	yes	yes
+logger	wiring	yes	missing	miss	miss	unbound	no	untested
+drive	motor_supply	yes	original exact; expanded pin unavailable	miss	500048	original native	yes native	yes native
+drive	motor_output	yes	conditional original; assembly cooling unknown	miss	miss	unbound	no	untested
+drive	rail_power	no	declared relation	miss	miss	exact	yes	yes
+drive	external_control	yes	original available; expanded pin unavailable	miss	500049	unbound	no	untested
+drive	wiring	yes	missing	miss	miss	unbound	no	untested
+can	conversion	yes	yes	miss	miss	exact native	yes	yes
+can	module_supply	yes	missing	miss	miss	unbound	no	untested
+can	termination	yes	partial only	miss	miss	unbound	no	untested
+can	rail_current	no	declared relation and exact DDR output	200002;500001	miss	exact native and expanded fixture	yes	yes

@@ -1,0 +1,99 @@
+EV1 accumulated summaries
+87:Ran 83 tests in 0.241s
+89:OK
+179:Ran 86 tests in 0.863s
+181:OK
+276:Ran 90 tests in 0.495s
+278:OK
+391:Ran 108 tests in 1.823s
+393:OK
+446:Ran 49 tests in 0.574s
+448:OK
+470:test_pinned_chip_board_and_stress_controls (test_independent_boundary.IndependentBoundary.test_pinned_chip_board_and_stress_controls) ... skipped 'Requires pinned manufacturer PDFs'
+477:Ran 25 tests in 8.072s
+479:OK (skipped=1)
+486:Ran 3 tests in 0.002s
+488:OK
+495:Ran 3 tests in 0.001s
+497:OK
+498:All requested suites passed.
+EV2 accumulated
+test_rebuild_is_independent_of_pack_and_record_order (test_catalog.CatalogContractTest.test_rebuild_is_independent_of_pack_and_record_order) ... ok
+test_rejects_duplicate_keys_and_non_exact_json_numbers (test_catalog.CatalogContractTest.test_rejects_duplicate_keys_and_non_exact_json_numbers) ... ok
+test_rejects_missing_reference_trace_and_reversed_bounds (test_catalog.CatalogContractTest.test_rejects_missing_reference_trace_and_reversed_bounds) ... ok
+test_schema_and_user_cli (test_catalog.CatalogContractTest.test_schema_and_user_cli) ... ok
+test_semantic_mismatches_cannot_be_declared_mapped (test_catalog.CatalogContractTest.test_semantic_mismatches_cannot_be_declared_mapped) ... ok
+test_unknown_and_ambiguous_terms_survive_import (test_catalog.CatalogContractTest.test_unknown_and_ambiguous_terms_survive_import) ... ok
+test_reviewed_exclusion_requires_exact_reason (test_census.ExpectedCensusTest.test_reviewed_exclusion_requires_exact_reason) ... ok
+test_scope_and_independent_receipt (test_census.ExpectedCensusTest.test_scope_and_independent_receipt) ... ok
+test_compound_scaffold_keeps_values_and_review_unfilled (test_library.LibraryTest.test_compound_scaffold_keeps_values_and_review_unfilled) ... ok
+test_exact_broad_views_and_gaps (test_library.LibraryTest.test_exact_broad_views_and_gaps) ... ok
+test_invalid_taxonomy_cycle (test_library.LibraryTest.test_invalid_taxonomy_cycle) ... ok
+test_fitcalc_magnitude_and_rating_domain_are_numeric_preconditions (test_runtime.CrossReviewGuardTest.test_fitcalc_magnitude_and_rating_domain_are_numeric_preconditions) ... ok
+test_reverse_guard_requires_active_unique_driver_on_declared_net_and_matching_trace (test_runtime.CrossReviewGuardTest.test_reverse_guard_requires_active_unique_driver_on_declared_net_and_matching_trace) ... ok
+test_dedup_normalizes_slot_names_and_exact_thresholds_only (test_runtime.DirectoryTest.test_dedup_normalizes_slot_names_and_exact_thresholds_only) ... ok
+test_exact_numeric_conversion_including_affine_offset (test_runtime.DirectoryTest.test_exact_numeric_conversion_including_affine_offset) ... ok
+test_identical_sqlite_rebuild_and_cli_discovery (test_runtime.DirectoryTest.test_identical_sqlite_rebuild_and_cli_discovery) ... ok
+test_similar_alias_has_no_source_authority (test_runtime.DirectoryTest.test_similar_alias_has_no_source_authority) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.659s
+
+OK
+Existing source packs
+test_byte_drift_fails_closed (test_component.ComponentPilot.test_byte_drift_fails_closed) ... ok
+test_committed_expressions_on_frozen_cases (test_component.ComponentPilot.test_committed_expressions_on_frozen_cases) ... ok
+test_exact_committed_packs_use_public_cli (test_component.ComponentPilot.test_exact_committed_packs_use_public_cli) ... ok
+test_reimport_is_byte_exact_and_idempotent (test_component.ComponentPilot.test_reimport_is_byte_exact_and_idempotent) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.577s
+
+OK
+test_exact_comparator_and_source_differential_for_every_rule (test_power.PowerPilot.test_exact_comparator_and_source_differential_for_every_rule) ... ok
+test_fitcalc_table_locators_and_predicate (test_power.PowerPilot.test_fitcalc_table_locators_and_predicate) ... ok
+test_import_and_inventory (test_power.PowerPilot.test_import_and_inventory) ... ok
+test_missing_inputs_and_reverse_applicability (test_power.PowerPilot.test_missing_inputs_and_reverse_applicability) ... ok
+test_reimport_is_byte_identical_to_committed_artifacts (test_power.PowerPilot.test_reimport_is_byte_identical_to_committed_artifacts) ... ok
+test_source_read_rejects_changed_or_extra_bytes (test_power.PowerPilot.test_source_read_rejects_changed_or_extra_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.397s
+
+OK
+test_conditional_numeric_projection_and_missing (test_manufacturer.ManufacturerProjections.test_conditional_numeric_projection_and_missing) ... ok
+test_reimport_from_exact_source_bytes (test_manufacturer.ManufacturerProjections.test_reimport_from_exact_source_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.688s
+
+OK
+Expansion source probe
+test_guided_mechanical_boundary_with_private_manufacturer_bytes (test_expansion.ExpansionTest.test_guided_mechanical_boundary_with_private_manufacturer_bytes) ... ok
+test_rebuild_and_pin_poison (test_expansion.ExpansionTest.test_rebuild_and_pin_poison) ... ERROR
+test_typed_predicates_and_search (test_expansion.ExpansionTest.test_typed_predicates_and_search) ... ok
+
+======================================================================
+ERROR: test_rebuild_and_pin_poison (test_expansion.ExpansionTest.test_rebuild_and_pin_poison)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/guided-expanded-ret/Engineering-Verification/EV2/pilot/expansion/test_expansion.py", line 68, in test_rebuild_and_pin_poison
+    source = generate(self.ev1, self.cache)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/guided-expanded-ret/Engineering-Verification/EV2/pilot/expansion/import_modules.py", line 47, in generate
+    return compile_packs(ev1, cache, INVENTORY, base=500001, read_page=read_page, prior_blobs=(prior,))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/guided-expanded-ret/Engineering-Verification/EV2/pilot/manufacturer/import_sources.py", line 59, in compile_packs
+    verify_bytes(path, doc, key)
+  File "/workspace/guided-expanded-ret/Engineering-Verification/EV2/pilot/manufacturer/import_sources.py", line 20, in verify_bytes
+    with path.open("rb") as stream:
+         ^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/ev2-expanded-private/pololu-4039.html'
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.673s
+
+FAILED (errors=1)

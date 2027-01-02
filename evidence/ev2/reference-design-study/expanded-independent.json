@@ -1,0 +1,1017 @@
+{
+  "actuator": {
+    "named": [
+      "EOM-R-500073@1",
+      "EOM-R-500075@1",
+      "EOM-R-500074@1",
+      "EOM-R-500068@1",
+      "EOM-R-500070@1",
+      "EOM-R-500066@1",
+      "EOM-R-500067@1"
+    ],
+    "text": [
+      "EOM-R-500066@1",
+      "EOM-R-400001@1",
+      "EOM-R-500067@1",
+      "EOM-R-400002@1",
+      "EOM-R-500068@1",
+      "EOM-R-400016@1",
+      "EOM-R-500070@1",
+      "EOM-R-500073@1",
+      "EOM-R-500075@1",
+      "EOM-R-500074@1",
+      "EOM-R-500076@1",
+      "EOM-R-500069@1"
+    ]
+  },
+  "application": {
+    "gold": {
+      "bounds": [
+        "7/100",
+        "7/100"
+      ],
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "missing": {
+      "bounds": [
+        "7/100",
+        "7/100"
+      ],
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    },
+    "poison": {
+      "bounds": [
+        "601/100",
+        "601/100"
+      ],
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "wrong-source": {
+      "bounds": [
+        "7/100",
+        "7/100"
+      ],
+      "outcome": "UNKNOWN",
+      "reason": "record_source_unverified"
+    }
+  },
+  "calls": [
+    {
+      "bytes": 2596,
+      "command": "library.py:build",
+      "ms": 1433.004,
+      "status": 0
+    },
+    {
+      "bytes": 11817,
+      "command": "library.py:discover",
+      "ms": 81.089,
+      "status": 0
+    },
+    {
+      "bytes": 19519,
+      "command": "library.py:discover",
+      "ms": 76.421,
+      "status": 0
+    },
+    {
+      "bytes": 11576,
+      "command": "library.py:discover",
+      "ms": 81.188,
+      "status": 0
+    },
+    {
+      "bytes": 19654,
+      "command": "library.py:discover",
+      "ms": 73.234,
+      "status": 0
+    },
+    {
+      "bytes": 12390,
+      "command": "library.py:discover",
+      "ms": 59.57,
+      "status": 0
+    },
+    {
+      "bytes": 19654,
+      "command": "library.py:discover",
+      "ms": 77.531,
+      "status": 0
+    },
+    {
+      "bytes": 12125,
+      "command": "library.py:discover",
+      "ms": 61.473,
+      "status": 0
+    },
+    {
+      "bytes": 22266,
+      "command": "library.py:discover",
+      "ms": 65.343,
+      "status": 0
+    },
+    {
+      "bytes": 10611,
+      "command": "library.py:discover",
+      "ms": 65.434,
+      "status": 0
+    },
+    {
+      "bytes": 15313,
+      "command": "library.py:discover",
+      "ms": 71.423,
+      "status": 0
+    },
+    {
+      "bytes": 12482,
+      "command": "library.py:discover",
+      "ms": 66.954,
+      "status": 0
+    },
+    {
+      "bytes": 24760,
+      "command": "library.py:discover",
+      "ms": 74.955,
+      "status": 0
+    },
+    {
+      "bytes": 12594,
+      "command": "library.py:discover",
+      "ms": 82.241,
+      "status": 0
+    },
+    {
+      "bytes": 19962,
+      "command": "library.py:discover",
+      "ms": 86.829,
+      "status": 0
+    },
+    {
+      "bytes": 11925,
+      "command": "library.py:discover",
+      "ms": 74.876,
+      "status": 0
+    },
+    {
+      "bytes": 6305,
+      "command": "library.py:discover",
+      "ms": 75.171,
+      "status": 0
+    },
+    {
+      "bytes": 19983,
+      "command": "cli.py:run",
+      "ms": 273.838,
+      "status": 1
+    },
+    {
+      "bytes": 20009,
+      "command": "cli.py:run",
+      "ms": 216.122,
+      "status": 1
+    },
+    {
+      "bytes": 20009,
+      "command": "cli.py:run",
+      "ms": 255.721,
+      "status": 1
+    },
+    {
+      "bytes": 19997,
+      "command": "cli.py:run",
+      "ms": 269.77,
+      "status": 1
+    },
+    {
+      "bytes": 20023,
+      "command": "cli.py:run",
+      "ms": 365.96,
+      "status": 1
+    },
+    {
+      "bytes": 19983,
+      "command": "cli.py:run",
+      "ms": 277.439,
+      "status": 1
+    },
+    {
+      "bytes": 20009,
+      "command": "cli.py:run",
+      "ms": 270.27,
+      "status": 1
+    },
+    {
+      "bytes": 19983,
+      "command": "cli.py:run",
+      "ms": 196.592,
+      "status": 1
+    },
+    {
+      "bytes": 20009,
+      "command": "cli.py:run",
+      "ms": 254.782,
+      "status": 1
+    }
+  ],
+  "inventory": {
+    "distinct": 118,
+    "rules": 118
+  },
+  "numeric": {
+    "EOM-R-500073@1": {
+      "200": "PASS",
+      "485": "PASS",
+      "520": "FAIL",
+      "None": "UNKNOWN"
+    },
+    "EOM-R-500074@1": {
+      "0.25": "PASS",
+      "0.31": "FAIL",
+      "None": "UNKNOWN"
+    },
+    "EOM-R-500075@1": {
+      "60/200": "FAIL",
+      "60/240": "PASS",
+      "61/244": "PASS",
+      "None": "UNKNOWN"
+    },
+    "EOM-R-500076@1": {
+      "60": "PASS",
+      "61": "FAIL",
+      "None": "UNKNOWN"
+    }
+  },
+  "original": {
+    "actuator": {
+      "named": {
+        "cards": {
+          "EOM-R-200001@1": [
+            "rail_voltage"
+          ],
+          "EOM-R-200002@1": [
+            "rail_current"
+          ],
+          "EOM-R-200003@1": [],
+          "EOM-R-200004@1": [],
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-200015@1": [
+            "thermal"
+          ],
+          "EOM-R-400001@1": [],
+          "EOM-R-400002@1": [],
+          "EOM-R-400005@1": [
+            "protection"
+          ],
+          "EOM-R-400007@1": [
+            "bms"
+          ],
+          "EOM-R-400008@1": [
+            "bms"
+          ],
+          "EOM-R-400010@1": [],
+          "EOM-R-400011@1": [],
+          "EOM-R-400013@1": [],
+          "EOM-R-400014@1": [],
+          "EOM-R-400015@1": [],
+          "EOM-R-400016@1": [],
+          "EOM-R-500064@1": [],
+          "EOM-R-500069@1": [],
+          "EOM-R-500071@1": [],
+          "EOM-R-500072@1": []
+        },
+        "critical_missing": [],
+        "missing": [
+          "charge",
+          "chemistry",
+          "motor",
+          "storage",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 19519,
+          "command": "library.py:discover",
+          "ms": 76.421,
+          "status": 0
+        }
+      },
+      "text": {
+        "cards": {
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-400001@1": [],
+          "EOM-R-400002@1": [],
+          "EOM-R-400005@1": [
+            "protection"
+          ],
+          "EOM-R-400007@1": [
+            "bms"
+          ],
+          "EOM-R-400008@1": [
+            "bms"
+          ],
+          "EOM-R-400010@1": [],
+          "EOM-R-400016@1": [],
+          "EOM-R-500048@1": [],
+          "EOM-R-500052@1": [],
+          "EOM-R-500054@1": []
+        },
+        "critical_missing": [
+          "rail_current",
+          "rail_voltage"
+        ],
+        "missing": [
+          "charge",
+          "chemistry",
+          "motor",
+          "rail_current",
+          "rail_voltage",
+          "storage",
+          "thermal",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 11817,
+          "command": "library.py:discover",
+          "ms": 81.089,
+          "status": 0
+        }
+      }
+    },
+    "battery_logger": {
+      "named": {
+        "cards": {
+          "EOM-R-200001@1": [
+            "rail_voltage"
+          ],
+          "EOM-R-200002@1": [
+            "rail_current"
+          ],
+          "EOM-R-200007@1": [],
+          "EOM-R-200008@1": [],
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-200014@1": [
+            "conversion"
+          ],
+          "EOM-R-200015@1": [
+            "thermal"
+          ],
+          "EOM-R-300001@1": [
+            "analog"
+          ],
+          "EOM-R-300002@1": [
+            "analog"
+          ],
+          "EOM-R-300003@1": [
+            "analog"
+          ],
+          "EOM-R-400007@1": [
+            "bms"
+          ],
+          "EOM-R-400008@1": [
+            "bms"
+          ],
+          "EOM-R-400010@1": [
+            "charge",
+            "chemistry",
+            "thermal"
+          ],
+          "EOM-R-400011@1": [
+            "wiring"
+          ],
+          "EOM-R-400013@1": [],
+          "EOM-R-400014@1": [],
+          "EOM-R-400015@1": [],
+          "EOM-R-500064@1": [],
+          "EOM-R-500069@1": [],
+          "EOM-R-500071@1": [],
+          "EOM-R-500072@1": []
+        },
+        "critical_missing": [],
+        "missing": [
+          "storage"
+        ],
+        "transport": {
+          "bytes": 19962,
+          "command": "library.py:discover",
+          "ms": 86.829,
+          "status": 0
+        }
+      },
+      "text": {
+        "cards": {
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-400007@1": [
+            "bms"
+          ],
+          "EOM-R-400008@1": [
+            "bms"
+          ],
+          "EOM-R-400009@1": [
+            "charge"
+          ],
+          "EOM-R-400010@1": [
+            "charge",
+            "chemistry",
+            "thermal"
+          ],
+          "EOM-R-400014@1": [],
+          "EOM-R-400015@1": [],
+          "EOM-R-500040@1": [],
+          "EOM-R-500045@1": [],
+          "EOM-R-500046@1": [],
+          "EOM-R-500047@1": []
+        },
+        "critical_missing": [
+          "rail_current",
+          "rail_voltage",
+          "wiring"
+        ],
+        "missing": [
+          "analog",
+          "conversion",
+          "rail_current",
+          "rail_voltage",
+          "storage",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 12594,
+          "command": "library.py:discover",
+          "ms": 82.241,
+          "status": 0
+        }
+      }
+    },
+    "can_node": {
+      "named": {
+        "cards": {
+          "EOM-R-200001@1": [
+            "rail_voltage"
+          ],
+          "EOM-R-200002@1": [
+            "rail_current"
+          ],
+          "EOM-R-200007@1": [],
+          "EOM-R-200008@1": [],
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-200014@1": [
+            "conversion"
+          ],
+          "EOM-R-200015@1": [
+            "thermal"
+          ],
+          "EOM-R-300005@1": [
+            "digital"
+          ],
+          "EOM-R-300006@1": [
+            "digital"
+          ],
+          "EOM-R-300007@1": [
+            "digital"
+          ],
+          "EOM-R-400003@1": [
+            "communications"
+          ],
+          "EOM-R-400004@1": [
+            "communications"
+          ],
+          "EOM-R-400007@1": [
+            "bms"
+          ],
+          "EOM-R-400008@1": [
+            "bms"
+          ],
+          "EOM-R-400010@1": [],
+          "EOM-R-400011@1": [],
+          "EOM-R-400013@1": [],
+          "EOM-R-400014@1": [],
+          "EOM-R-400015@1": [],
+          "EOM-R-500050@1": [],
+          "EOM-R-500064@1": [],
+          "EOM-R-500069@1": [],
+          "EOM-R-500071@1": [],
+          "EOM-R-500072@1": []
+        },
+        "critical_missing": [],
+        "missing": [
+          "charge",
+          "chemistry",
+          "storage",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 22266,
+          "command": "library.py:discover",
+          "ms": 65.343,
+          "status": 0
+        }
+      },
+      "text": {
+        "cards": {
+          "EOM-R-200007@1": [],
+          "EOM-R-200008@1": [],
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-200013@1": [],
+          "EOM-R-400003@1": [
+            "communications"
+          ],
+          "EOM-R-400004@1": [
+            "communications"
+          ],
+          "EOM-R-400010@1": [],
+          "EOM-R-500049@1": [],
+          "EOM-R-500053@1": [],
+          "EOM-R-500055@1": [],
+          "EOM-R-500057@1": []
+        },
+        "critical_missing": [
+          "bms",
+          "rail_current",
+          "rail_voltage"
+        ],
+        "missing": [
+          "bms",
+          "charge",
+          "chemistry",
+          "conversion",
+          "digital",
+          "rail_current",
+          "rail_voltage",
+          "storage",
+          "thermal",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 12125,
+          "command": "library.py:discover",
+          "ms": 61.473,
+          "status": 0
+        }
+      }
+    },
+    "motor_aux": {
+      "named": {
+        "cards": {
+          "EOM-R-200001@1": [
+            "rail_voltage"
+          ],
+          "EOM-R-200002@1": [
+            "rail_current"
+          ],
+          "EOM-R-200007@1": [],
+          "EOM-R-200008@1": [],
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-200014@1": [
+            "conversion"
+          ],
+          "EOM-R-200015@1": [
+            "thermal"
+          ],
+          "EOM-R-400001@1": [],
+          "EOM-R-400002@1": [
+            "motor"
+          ],
+          "EOM-R-400007@1": [
+            "bms"
+          ],
+          "EOM-R-400008@1": [
+            "bms"
+          ],
+          "EOM-R-400010@1": [],
+          "EOM-R-400011@1": [],
+          "EOM-R-400013@1": [],
+          "EOM-R-400014@1": [],
+          "EOM-R-400015@1": [],
+          "EOM-R-400016@1": [],
+          "EOM-R-500064@1": [],
+          "EOM-R-500069@1": [],
+          "EOM-R-500071@1": [],
+          "EOM-R-500072@1": []
+        },
+        "critical_missing": [],
+        "missing": [
+          "charge",
+          "chemistry",
+          "storage",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 19654,
+          "command": "library.py:discover",
+          "ms": 77.531,
+          "status": 0
+        }
+      },
+      "text": {
+        "cards": {
+          "EOM-R-200001@1": [
+            "rail_voltage"
+          ],
+          "EOM-R-200007@1": [],
+          "EOM-R-200008@1": [],
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-400001@1": [],
+          "EOM-R-400002@1": [
+            "motor"
+          ],
+          "EOM-R-400010@1": [],
+          "EOM-R-400016@1": [],
+          "EOM-R-500048@1": [],
+          "EOM-R-500052@1": [],
+          "EOM-R-500054@1": []
+        },
+        "critical_missing": [
+          "bms",
+          "rail_current"
+        ],
+        "missing": [
+          "bms",
+          "charge",
+          "chemistry",
+          "conversion",
+          "rail_current",
+          "storage",
+          "thermal",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 12390,
+          "command": "library.py:discover",
+          "ms": 59.57,
+          "status": 0
+        }
+      }
+    },
+    "protected_can": {
+      "named": {
+        "cards": {
+          "EOM-R-200001@1": [
+            "rail_voltage"
+          ],
+          "EOM-R-200002@1": [
+            "rail_current"
+          ],
+          "EOM-R-200003@1": [],
+          "EOM-R-200007@1": [],
+          "EOM-R-200008@1": [],
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-200013@1": [],
+          "EOM-R-200014@1": [
+            "conversion"
+          ],
+          "EOM-R-200015@1": [
+            "thermal"
+          ],
+          "EOM-R-300005@1": [
+            "digital"
+          ],
+          "EOM-R-300006@1": [
+            "digital"
+          ],
+          "EOM-R-300007@1": [
+            "digital"
+          ],
+          "EOM-R-400003@1": [
+            "communications"
+          ],
+          "EOM-R-400004@1": [
+            "communications"
+          ],
+          "EOM-R-400005@1": [
+            "protection"
+          ],
+          "EOM-R-400007@1": [
+            "bms"
+          ],
+          "EOM-R-400008@1": [
+            "bms"
+          ],
+          "EOM-R-400010@1": [],
+          "EOM-R-400011@1": [],
+          "EOM-R-400013@1": [],
+          "EOM-R-400014@1": [],
+          "EOM-R-400015@1": [],
+          "EOM-R-500050@1": [],
+          "EOM-R-500064@1": [],
+          "EOM-R-500069@1": [],
+          "EOM-R-500071@1": [],
+          "EOM-R-500072@1": []
+        },
+        "critical_missing": [],
+        "missing": [
+          "charge",
+          "chemistry",
+          "storage",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 24760,
+          "command": "library.py:discover",
+          "ms": 74.955,
+          "status": 0
+        }
+      },
+      "text": {
+        "cards": {
+          "EOM-R-200007@1": [],
+          "EOM-R-200008@1": [],
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-200013@1": [],
+          "EOM-R-400003@1": [
+            "communications"
+          ],
+          "EOM-R-400004@1": [
+            "communications"
+          ],
+          "EOM-R-400005@1": [
+            "protection"
+          ],
+          "EOM-R-400010@1": [],
+          "EOM-R-400014@1": [],
+          "EOM-R-400015@1": [],
+          "EOM-R-500045@1": []
+        },
+        "critical_missing": [
+          "bms",
+          "rail_current",
+          "rail_voltage"
+        ],
+        "missing": [
+          "bms",
+          "charge",
+          "chemistry",
+          "conversion",
+          "digital",
+          "rail_current",
+          "rail_voltage",
+          "storage",
+          "thermal",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 12482,
+          "command": "library.py:discover",
+          "ms": 66.954,
+          "status": 0
+        }
+      }
+    },
+    "redundant_supply": {
+      "named": {
+        "cards": {
+          "EOM-R-200001@1": [
+            "rail_voltage"
+          ],
+          "EOM-R-200002@1": [
+            "rail_current"
+          ],
+          "EOM-R-200003@1": [
+            "reverse"
+          ],
+          "EOM-R-200005@1": [
+            "reverse"
+          ],
+          "EOM-R-200006@1": [
+            "reverse"
+          ],
+          "EOM-R-200007@1": [],
+          "EOM-R-200008@1": [],
+          "EOM-R-200014@1": [
+            "conversion"
+          ],
+          "EOM-R-200015@1": [
+            "thermal"
+          ],
+          "EOM-R-300005@1": [
+            "digital"
+          ],
+          "EOM-R-300006@1": [
+            "digital"
+          ],
+          "EOM-R-300007@1": [
+            "digital"
+          ],
+          "EOM-R-400006@1": [
+            "redundancy"
+          ],
+          "EOM-R-400011@1": [],
+          "EOM-R-500069@1": [],
+          "EOM-R-500071@1": [],
+          "EOM-R-500072@1": []
+        },
+        "critical_missing": [],
+        "missing": [
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 15313,
+          "command": "library.py:discover",
+          "ms": 71.423,
+          "status": 0
+        }
+      },
+      "text": {
+        "cards": {
+          "EOM-R-200003@1": [
+            "reverse"
+          ],
+          "EOM-R-200004@1": [
+            "reverse"
+          ],
+          "EOM-R-200005@1": [
+            "reverse"
+          ],
+          "EOM-R-200006@1": [
+            "reverse"
+          ],
+          "EOM-R-200007@1": [],
+          "EOM-R-200008@1": [],
+          "EOM-R-200014@1": [
+            "conversion"
+          ],
+          "EOM-R-300002@1": [],
+          "EOM-R-300004@1": [],
+          "EOM-R-300007@1": [
+            "digital"
+          ],
+          "EOM-R-400006@1": [
+            "redundancy"
+          ],
+          "EOM-R-400012@1": []
+        },
+        "critical_missing": [
+          "rail_current",
+          "rail_voltage"
+        ],
+        "missing": [
+          "rail_current",
+          "rail_voltage",
+          "thermal",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 10611,
+          "command": "library.py:discover",
+          "ms": 65.434,
+          "status": 0
+        }
+      }
+    },
+    "stepper_stage": {
+      "named": {
+        "cards": {
+          "EOM-R-200001@1": [
+            "rail_voltage"
+          ],
+          "EOM-R-200002@1": [
+            "rail_current"
+          ],
+          "EOM-R-200007@1": [],
+          "EOM-R-200008@1": [],
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-200014@1": [
+            "conversion"
+          ],
+          "EOM-R-200015@1": [
+            "thermal"
+          ],
+          "EOM-R-400001@1": [
+            "motor"
+          ],
+          "EOM-R-400002@1": [],
+          "EOM-R-400007@1": [
+            "bms"
+          ],
+          "EOM-R-400008@1": [
+            "bms"
+          ],
+          "EOM-R-400010@1": [],
+          "EOM-R-400011@1": [],
+          "EOM-R-400013@1": [],
+          "EOM-R-400014@1": [],
+          "EOM-R-400015@1": [],
+          "EOM-R-400016@1": [],
+          "EOM-R-500064@1": [],
+          "EOM-R-500069@1": [],
+          "EOM-R-500071@1": [],
+          "EOM-R-500072@1": []
+        },
+        "critical_missing": [],
+        "missing": [
+          "charge",
+          "chemistry",
+          "storage",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 19654,
+          "command": "library.py:discover",
+          "ms": 73.234,
+          "status": 0
+        }
+      },
+      "text": {
+        "cards": {
+          "EOM-R-200001@1": [
+            "rail_voltage"
+          ],
+          "EOM-R-200002@1": [
+            "rail_current"
+          ],
+          "EOM-R-200008@1": [],
+          "EOM-R-200009@1": [
+            "pack_voltage"
+          ],
+          "EOM-R-200010@1": [
+            "discharge"
+          ],
+          "EOM-R-200014@1": [
+            "conversion"
+          ],
+          "EOM-R-400001@1": [
+            "motor"
+          ],
+          "EOM-R-400002@1": [],
+          "EOM-R-400010@1": [],
+          "EOM-R-400012@1": [],
+          "EOM-R-400015@1": [],
+          "EOM-R-400016@1": []
+        },
+        "critical_missing": [
+          "bms"
+        ],
+        "missing": [
+          "bms",
+          "charge",
+          "chemistry",
+          "storage",
+          "thermal",
+          "wiring"
+        ],
+        "transport": {
+          "bytes": 11576,
+          "command": "library.py:discover",
+          "ms": 81.188,
+          "status": 0
+        }
+      }
+    }
+  }
+}
