@@ -1,0 +1,16 @@
+hd pin match
+21 independent finite vectors and 21 missing-input checks
+Named shortlist hid exact model: Pololu-4039 motor supply returned EOM-R-400001@1
+Named shortlist hid exact model: DDR-30G-5 configured output voltage returned EOM-R-200014@1
+118 structural rule groups, 4 dependency scaffolds, reference view isolated
+Manual-bound mutation compiled with original pin and anchor; admission remains candidate
+500066 1700 valid PASS INCLUSION_PROVED
+500066 1701 valid FAIL VIOLATION_PROVED
+500066 -1 valid FAIL VIOLATION_PROVED
+500066 1700 wrong-role UNKNOWN rule_binding_unresolved
+500066 1700 stale-lineage UNKNOWN rule_binding_unresolved
+500066 1700 altered-source UNKNOWN record_source_unverified
+500066 1700 wrong-variant UNKNOWN rule_binding_unresolved
+500067 5000 valid PASS INCLUSION_PROVED
+500067 5000 absent-context UNKNOWN guard_unknown:applicability
+500067 5000 extended N/A guard_false:applicability
