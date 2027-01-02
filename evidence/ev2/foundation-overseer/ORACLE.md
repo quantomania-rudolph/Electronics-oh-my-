@@ -27,3 +27,13 @@ receipt values exercise the review mechanism only.
   export with the selected catalog source unavailable and with a
   required census omission. Inspect what the API releases and what its
   contract claims before classifying the result.
+
+## Supplemental control frozen before dependency execution
+
+EOM-D-510003 declares A as input voltage and B as forward drop. For
+declared 24 V and 1 V, the nominal signed result is +23 V. Swapping
+the B4 operator-to-definition role map, while preserving the explicit
+B3 port/value bindings, produces -23 V. The EV2 dependency must not
+report the declared source relationship verified for the swapped map
+even with fresh test-only receipts. The two native quantities are
+a deliberately simple idealized arithmetic fixture.
