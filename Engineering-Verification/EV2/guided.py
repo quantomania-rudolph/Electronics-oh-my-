@@ -3,6 +3,7 @@ import re
 
 from index import digest
 import census
+import projection
 from review import validate_overlay
 
 _ID = re.compile(r"[A-Za-z][A-Za-z0-9_.:-]{0,127}")
@@ -100,7 +101,7 @@ def approval_subject(catalog, ev1_lock, request, overlay, census_pin=None):
                    overlay_receipt(catalog, ev1_lock, overlay), census_pin])
 
 
-def plan(catalog, design, request, *, artifacts=None, overlay=None, expected_census=None, census_receipt=None):
+def plan(catalog, design, request, *, artifacts=None, overlay=None, expected_census=None, census_receipt=None, projection_claims=None):
     """Validate through B6 and prepare a review subject for exact authored data."""
     from verification import validate
     from runtime import _subjects, overlay_receipt, record_receipt
@@ -117,12 +118,20 @@ def plan(catalog, design, request, *, artifacts=None, overlay=None, expected_cen
     pin, verified, expected = census.prepare(catalog, manifest["lock_sha256"], design["scenario"],
                                               subjects, expected_census, census_receipt)
     diagnostics, _ = census.reconcile(expected, coverage, verified)
+    evidence = census.evidence_states(expected, coverage, verified, decisions,
+                                      semantic=bool(expected_census and expected_census["version"] == "ev2.census@2"))
     records = catalog.records["rules"] | catalog.records["dependencies"]
+    approval = approval_subject(catalog, manifest["lock_sha256"], request, overlay, pin if verified else None)
+    cycle_policies = [{"policy": projection.POLICY, "pin": rule, "scope": scope, "subject": subject,
+                       "review_sha256": receipt} for rule, scope, subject in sorted(decisions)
+                      if (receipt := projection.policy_subject(approval, rule, scope, subject)) is not None]
     return {"expected_census_subject": pin, "census_verified": verified, "census_diagnostics": diagnostics,
-            "coverage_inventory": coverage,
+            "coverage_inventory": coverage, "family_evidence": evidence,
+            "semantic_coverage_status": census.evidence_status(evidence, verified and expected_census["version"] == "ev2.census@2"),
             "coverage_status": ("unassessed" if not verified else "mismatch" if any(diagnostics.values())
                                 else "reconciled_census_scope"),
-            "approval_subject": approval_subject(catalog, manifest["lock_sha256"], request, overlay, pin if verified else None),
+            "approval_subject": approval, "projection_review_subjects": projection.prepare(catalog, projection_claims),
+            "cycle_policy_review_subjects": cycle_policies,
             "overlay_review_subject": overlay_receipt(catalog, manifest["lock_sha256"], overlay),
             "catalog_packs": {pin: entry["sha256"] for pin, entry in catalog.summary["packs"].items()},
             "review_subjects": {
@@ -135,14 +144,15 @@ def plan(catalog, design, request, *, artifacts=None, overlay=None, expected_cen
 
 
 def export(catalog, design, request, *, artifacts=None, overlay=None, trusted_receipts=(),
-           expected_census=None, census_receipt=None):
+           expected_census=None, census_receipt=None, projection_claims=None):
     """Release the exact B6 design under an independently approved application pin."""
     checked = plan(catalog, design, request, artifacts=artifacts, overlay=overlay,
-                   expected_census=expected_census, census_receipt=census_receipt)
+                   expected_census=expected_census, census_receipt=census_receipt, projection_claims=projection_claims)
     if checked["status"] != "valid" or any(item["state"] != "verified" for item in checked["source_artifacts"].values()):
         raise ValueError("reviewed export requires all declared B6 source bytes verified")
     if checked["approval_subject"] not in trusted_receipts:
         raise ValueError("guided application approval missing or stale")
     if checked["census_verified"] and any(checked["census_diagnostics"].values()):
         raise ValueError("reviewed export has an unreconciled expected census")
-    return {"plan": checked, "design": design, "application": request, "overlay": overlay or {}}
+    return {"export_kind": "native_structural", "guided_outcomes_evaluated": False,
+            "plan": checked, "design": design, "application": request, "overlay": overlay or {}}

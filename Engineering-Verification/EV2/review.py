@@ -40,6 +40,10 @@ _OVERLAY = _object({}, {
         "conditions": {"type": "object", "propertyNames": _id, "additionalProperties": _text},
         "reverse_flow": _REVERSE_FLOW,
     })),
+    "rule_conditions": _list(_object(_subject | {
+        "pin": _pin, "conditions": {"type": "object", "minProperties": 1,
+                                    "propertyNames": _id, "additionalProperties": _text},
+    })),
     "bindings": _list(_object(_subject | {
         "value": _id, "role": _id, "concept": _pin, "context": _ref("context"),
         "origin": {"enum": ["source_fact", "reviewed_derived"]},
