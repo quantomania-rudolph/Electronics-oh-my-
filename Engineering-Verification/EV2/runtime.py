@@ -7,13 +7,14 @@ from pathlib import Path
 from catalog import _normalized
 from index import digest
 from review import validate_overlay
+import projection
 from translation import artifact_verified, encloses_context, exact, translate
 
 
 @lru_cache(maxsize=1)
 def engine_pin():
     root = Path(__file__).resolve().parent
-    sources = ("catalog.py", "catalog_text.py", "catalog.schema.json", "index.py", "review.py", "runtime.py", "translation.py", "guided.py", "census.py")
+    sources = ("catalog.py", "catalog_text.py", "catalog.schema.json", "index.py", "review.py", "runtime.py", "translation.py", "guided.py", "census.py", "projection.py")
     return digest({name: sha256((root / name).read_bytes()).hexdigest() for name in sources})
 
 
@@ -28,13 +29,14 @@ def overlay_receipt(catalog, lock_sha256, overlay):
         normalized["policies"] = sorted(normalized["policies"])
     if "bindings" in normalized:
         normalized["bindings"] = sorted(normalized["bindings"], key=digest)
-    if "classifications" in normalized:
-        normalized["classifications"] = sorted(map(_normalized, normalized["classifications"]), key=digest)
+    for field in ("classifications", "rule_conditions"):
+        if field in normalized:
+            normalized[field] = sorted(map(_normalized, normalized[field]), key=digest)
     return digest(["ev2-design-semantics@1", engine_pin(), catalog.summary["semantic_sha256"],
                    lock_sha256, normalized])
 
 
-def _admission(catalog, record, artifacts, trusted):
+def _admission(catalog, record, artifacts, trusted, projections):
     if catalog.packs[catalog.owners[record["pin"]]]["purpose"] == "synthetic":
         return "synthetic_record"
     review = record["review"]
@@ -45,6 +47,8 @@ def _admission(catalog, record, artifacts, trusted):
         return "record_review_unverified"
     if not all(artifact_verified(source, artifacts) for source in record["sources"]):
         return "record_source_unverified"
+    if projection.required(catalog, record) and projections.get(record["pin"]) not in trusted:
+        return "numeric_projection_review_unverified"
     return None
 
 
@@ -104,6 +108,19 @@ def _subjects(design, catalog, overlay):
             if item["scope"] != "net" or ("reverse_flow" in details and details["reverse_flow"] != item["reverse_flow"]):
                 raise ValueError(f"conflicting or non-net reverse state for {item['subject']}")
             details["reverse_flow"] = item["reverse_flow"]
+    records = catalog.records["rules"] | catalog.records["dependencies"]
+    for item in overlay.get("rule_conditions", ()):
+        record = records.get(item["pin"])
+        details = result.get((item["scope"], item["subject"]))
+        if record is None or details is None or record["selector"]["scope"] != item["scope"]:
+            raise ValueError("rule conditions require an exact pin and its active subject scope")
+        scoped_conditions = details.setdefault("rule_conditions", {})
+        if item["pin"] in scoped_conditions:
+            raise ValueError("duplicate rule conditions for the subject")
+        general = details.get("conditions", {})
+        if any(general[name] != value for name, value in item["conditions"].items() if name in general):
+            raise ValueError("rule conditions conflict with a subject-wide condition")
+        scoped_conditions[item["pin"]] = item["conditions"]
     return result
 
 
@@ -131,7 +148,7 @@ def _applies(record, details, mode):
     input_conditions = [set(slot.get("conditions", {}).items()) for slot in record["bindings"].values()]
     common_conditions = {(key, value) for key, value in set.intersection(*input_conditions)
                          if key != "reverse_link"}
-    observed = details.get("conditions", {})
+    observed = details.get("conditions", {}) | details.get("rule_conditions", {}).get(record["pin"], {})
     for key, required in sorted(common_conditions):
         if key in observed and observed[key] != required:
             return False, "guard_false:" + key
@@ -332,6 +349,13 @@ def _dependency(design, record, key, inputs, outputs):
     if adapter["kind"] != "standard" or adapter["operation"] != record["operator"]:
         return "wrong_relation_operator"
     template = design["registry"]["definitions"][definition["id"]]
+    from propagation import _role_map
+
+    effective = _role_map(template, adapter["operation"], adapter.get("roles"))
+    # Catalog v1 source operands use the preset's named positions. Native
+    # adapters may remap these positions, but that does not change the source.
+    if effective != {name: name for name in inputs.keys() | outputs.keys()}:
+        return "wrong_relation_operand_mapping"
     if any(template["roles"].get(name, {}).get("direction") != direction
            for direction, bound in (("input", inputs), ("output", outputs)) for name in bound):
         return "wrong_relation_role_direction"
@@ -438,7 +462,7 @@ def _compute(catalog, design, trace, facts, record, scope, subject, subjects, ru
 
 def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None,
         trusted_receipts=(), cache=None, expected_lock=None, workflow=None, submissions=None, application=None,
-        expected_census=None, census_receipt=None):
+        expected_census=None, census_receipt=None, projection_claims=None):
     """Execute a validated B6 design and then evaluate pinned catalog records."""
     from verification import run as run_ev1
 
@@ -466,6 +490,9 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
             raise ValueError("expected census requires a guided application")
         explicit, selection_pin = None, None
         census_pin, census_verified, expected = None, False, []
+    projections = projection.prepare(catalog, projection_claims)
+    if projections:
+        lock["numeric_projection_subjects"] = projections
     lock_sha256 = digest(lock)
     if expected_lock is not None and expected_lock != lock_sha256:
         raise ValueError("EV2 application lock mismatch")
@@ -492,7 +519,6 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
     coverage_inventory = inventory(design, application, explicit, subjects) if explicit is not None else []
     diagnostics, census_open = (census.reconcile(expected, coverage_inventory, census_verified)
                                 if explicit is not None else ({}, []))
-    open_critical = [row for row in coverage_inventory if row["critical"] and row["state"] == "unresolved"]
     translations = {}
     translated = []
     for assertion in sorted(facts.get("bindings", ()), key=digest):
@@ -534,7 +560,7 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
         groups = [((pin,), pin in records["rules"]) for pin in sorted({key[0] for key in explicit})]
     for pins, rule in groups:
         table = records["rules" if rule else "dependencies"]
-        admissions = {pin: _admission(catalog, table[pin], by_hash, trusted) for pin in pins}
+        admissions = {pin: _admission(catalog, table[pin], by_hash, trusted, projections) for pin in pins}
         usable = next((pin for pin in pins if admissions[pin] is None), pins[0])
         record = table[usable]
         selector = record["selector"]
@@ -564,6 +590,10 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
                     blocker = "soft_duplicate_review_required"
                 if policy and not all(artifact_verified(s, by_hash) for s in records["policies"][policy]["sources"]):
                     blocker = "policy_source_unverified"
+                cycle_policy = projection.policy_subject(selection_pin, usable, scope, key)
+                if (projection.requires_cycle_policy(usable) and not blocker
+                        and (cycle_policy is None or cycle_policy not in trusted)):
+                    blocker = "named_cycle_policy_unverified"
                 if not selection_verified:
                     blocker = "guided_application_approval_missing_or_stale"
                 if blocker:
@@ -599,14 +629,16 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
         and coverage.get("requirements", {}).get(key, {}).get("status") != "CONSUMED_BY_CHECK"
     )
     selected_results = {(item["pin"], item["scope"], item["subject"]): item["outcome"] for item in evaluations}
-    for row in coverage_inventory:
-        if row["critical"] and row["state"] == "selected" and any(
-            selected_results.get((pin, row["scope"], row["subject"])) != "PASS" for pin in row["pins"]
-        ):
-            open_critical.append(row)
+    semantic = census_verified and expected_census["version"] == "ev2.census@2"
+    family_evidence = (census.evidence_states(expected, coverage_inventory, census_verified, explicit,
+                                             selected_results, semantic=semantic) if explicit is not None else [])
+    semantic_status = census.evidence_status(family_evidence, semantic) if explicit is not None else None
+    unresolved = {census.key(row) for row in coverage_inventory if row["state"] == "unresolved"}
+    open_critical = [row for row in family_evidence if row["critical"] and
+                     (row["state"] not in ("discharged", "excluded") if census_verified else census.key(row) in unresolved)]
     open_requirements = sorted(set(application["open_requirements"])) if application is not None else []
     if (upstream["status"] == "blocked" or not review_ok or not selection_verified
-            or (application is not None and (not census_verified or not coverage_inventory or any(diagnostics.values())))
+            or (application is not None and (semantic_status != "discharged" or any(diagnostics.values())))
             or open_requirements or open_critical or requests or unconsumed or any(
         item["required"] and item["outcome"] == "FAIL" for item in evaluations
     )):
@@ -625,14 +657,17 @@ def run(catalog, design, *, artifacts=None, catalog_artifacts=None, overlay=None
               },
               "term_dispositions": {pin: records["terms"][pin]["state"] for pin in sorted(records["terms"])}}
     if explicit is not None:
-        disclosed = [{**row, "outcomes": {pin: selected_results.get((pin, row["scope"], row["subject"]), "UNKNOWN")
-                                         for pin in row["pins"]}} for row in coverage_inventory]
+        evidence_by_key = {census.key(row): row["state"] for row in family_evidence}
+        disclosed = [{**row, "semantic_state": evidence_by_key[census.key(row)],
+                      "outcomes": {pin: selected_results.get((pin, row["scope"], row["subject"]), "UNKNOWN")
+                                   for pin in row["pins"]}} for row in coverage_inventory]
         expected_keys = {census.key(row) for row in expected}
         opened = {census.key(row): row for row in open_critical
                   if not census_verified or census.key(row) in expected_keys}
         for row in census_open:
             opened[census.key(row)] = row | {"state": "unresolved", "reason": "expected_census_gap"}
-        result["guided"] = {"expected_census_subject": census_pin, "census_verified": census_verified,
+        result["guided"] = {"family_evidence": family_evidence, "semantic_coverage_status": semantic_status,
+                            "expected_census_subject": census_pin, "census_verified": census_verified,
                             "census_diagnostics": diagnostics, "approval_subject": selection_pin, "approval_verified": selection_verified,
                             "open_requirements": open_requirements, "coverage_inventory": disclosed,
                             "open_critical_families": [opened[key] for key in sorted(opened)],

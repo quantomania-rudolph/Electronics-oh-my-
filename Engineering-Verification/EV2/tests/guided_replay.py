@@ -212,7 +212,8 @@ def main():
                             "application": changed, "trusted_receipts": trusted | {fresh["approval_subject"]}}))
                         guide = tested["guided"]
                         assert guide["approval_verified"] and guide["census_verified"]
-                        assert [row["family"] for row in guide["open_critical_families"]] == ["battery_bms"]
+                        assert guide["semantic_coverage_status"] == "unassessed"
+                        assert [row["family"] for row in guide["open_critical_families"]] == ["battery_bms", "input_voltage"]
                         if mutation == "matched":
                             matched = tested
                         elif mutation == "reordered":
@@ -252,7 +253,8 @@ def main():
                             assert cli_result.returncode == 1, cli_result.stderr
                             state = json.loads(cli_result.stdout)["guided"]
                             assert state["coverage_status"] == "reconciled_census_scope"
-                            assert [row["family"] for row in state["open_critical_families"]] == ["battery_bms"]
+                            assert state["semantic_coverage_status"] == "unassessed"
+                            assert [row["family"] for row in state["open_critical_families"]] == ["battery_bms", "input_voltage"]
                             cli, inputs, sources = prepare_demo(demo, data)
                         execution = subprocess.run([*cli, "guided-run", *inputs], capture_output=True)
                         assert execution.returncode == 1, execution.stderr
