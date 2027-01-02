@@ -1,0 +1,303 @@
+{
+  "dependencies": [
+    {
+      "bindings": {
+        "i": {
+          "concept": "EOM-Q-620012@1",
+          "conditions": {
+            "operating_basis": "Simultaneous terminal DC voltage and current as reviewed signed quantities, with positive current into the drive. Negative power denotes net export at that port only. Requires a separate receiving-path review; no PWM averaging or pack charge authorization."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "drive_port_current"
+        },
+        "v": {
+          "concept": "EOM-Q-620011@1",
+          "conditions": {
+            "operating_basis": "Simultaneous terminal DC voltage and current as reviewed signed quantities, with positive current into the drive. Negative power denotes net export at that port only. Requires a separate receiving-path review; no PWM averaging or pack charge authorization."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "drive_port_voltage"
+        }
+      },
+      "definition": "track-b.power_vi@1",
+      "operator": "power_vi",
+      "outputs": {
+        "p": {
+          "concept": "EOM-Q-620013@1",
+          "conditions": {
+            "operating_basis": "Simultaneous terminal DC voltage and current as reviewed signed quantities, with positive current into the drive. Negative power denotes net export at that port only. Requires a separate receiving-path review; no PWM averaging or pack charge authorization."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "drive_port_power"
+        }
+      },
+      "pin": "EOM-D-620001@1",
+      "rationale": "Simultaneous terminal DC voltage and current as reviewed signed quantities, with positive current into the drive. Negative power denotes net export at that port only. Requires a separate receiving-path review; no PWM averaging or pack charge authorization.",
+      "review": {
+        "reason": "Independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "relation"
+      },
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS and standard_adapter / power_vi",
+          "method": "adapted",
+          "native_id": "power_vi",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "title": "Signed DC drive port electrical power"
+    },
+    {
+      "bindings": {
+        "p": {
+          "concept": "EOM-Q-620021@1",
+          "conditions": {
+            "operating_basis": "Positive DC terminal voltage bounded away from zero and simultaneous nonnegative measured or reviewed electrical demand on the same boundary. No use of shaft power or motor phase current as source input."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "drive_electrical_demand"
+        },
+        "v": {
+          "concept": "EOM-Q-620022@1",
+          "conditions": {
+            "operating_basis": "Positive DC terminal voltage bounded away from zero and simultaneous nonnegative measured or reviewed electrical demand on the same boundary. No use of shaft power or motor phase current as source input."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "drive_supply_voltage"
+        }
+      },
+      "definition": "track-b.reverse_pv@1",
+      "operator": "reverse_pv",
+      "outputs": {
+        "i": {
+          "concept": "EOM-Q-620023@1",
+          "conditions": {
+            "operating_basis": "Positive DC terminal voltage bounded away from zero and simultaneous nonnegative measured or reviewed electrical demand on the same boundary. No use of shaft power or motor phase current as source input."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "drive_supply_draw"
+        }
+      },
+      "pin": "EOM-D-620002@1",
+      "rationale": "Positive DC terminal voltage bounded away from zero and simultaneous nonnegative measured or reviewed electrical demand on the same boundary. No use of shaft power or motor phase current as source input.",
+      "review": {
+        "reason": "Independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "relation"
+      },
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS and standard_adapter / reverse_pv",
+          "method": "adapted",
+          "native_id": "reverse_pv",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "title": "DC source current from drive electrical demand"
+    },
+    {
+      "bindings": {
+        "eta": {
+          "concept": "EOM-Q-620032@1",
+          "conditions": {
+            "operating_basis": "Explicit forward direction and independent applicable efficiency enclosure for the same load, input and temperature. Standby consumption and reverse regeneration require separate models."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "forward_efficiency"
+        },
+        "pin": {
+          "concept": "EOM-Q-620031@1",
+          "conditions": {
+            "operating_basis": "Explicit forward direction and independent applicable efficiency enclosure for the same load, input and temperature. Standby consumption and reverse regeneration require separate models."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "converter_input_power"
+        }
+      },
+      "definition": "track-b.converter@1",
+      "operator": "converter",
+      "outputs": {
+        "loss": {
+          "concept": "EOM-Q-620034@1",
+          "conditions": {
+            "operating_basis": "Explicit forward direction and independent applicable efficiency enclosure for the same load, input and temperature. Standby consumption and reverse regeneration require separate models."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "converter_loss"
+        },
+        "pout": {
+          "concept": "EOM-Q-620033@1",
+          "conditions": {
+            "operating_basis": "Explicit forward direction and independent applicable efficiency enclosure for the same load, input and temperature. Standby consumption and reverse regeneration require separate models."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "converter_output_power"
+        }
+      },
+      "pin": "EOM-D-620003@1",
+      "rationale": "Explicit forward direction and independent applicable efficiency enclosure for the same load, input and temperature. Standby consumption and reverse regeneration require separate models.",
+      "review": {
+        "reason": "Independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "relation"
+      },
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS and standard_adapter / converter",
+          "method": "adapted",
+          "native_id": "converter",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "title": "Forward converter output and dissipative loss"
+    },
+    {
+      "bindings": {
+        "ambient": {
+          "concept": "EOM-Q-620041@1",
+          "conditions": {
+            "operating_basis": "Absolute local ambient plus an independently reviewed temperature difference at the same thermal node and operating point. Does not derive rise from power or assume enclosure thermal resistance."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "local_ambient"
+        },
+        "rise": {
+          "concept": "EOM-Q-620042@1",
+          "conditions": {
+            "operating_basis": "Absolute local ambient plus an independently reviewed temperature difference at the same thermal node and operating point. Does not derive rise from power or assume enclosure thermal resistance."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "drive_node_temperature_rise"
+        }
+      },
+      "definition": "track-b.thermal_add@1",
+      "operator": "thermal_add",
+      "outputs": {
+        "hot": {
+          "concept": "EOM-Q-620043@1",
+          "conditions": {
+            "operating_basis": "Absolute local ambient plus an independently reviewed temperature difference at the same thermal node and operating point. Does not derive rise from power or assume enclosure thermal resistance."
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "drive_node_temperature"
+        }
+      },
+      "pin": "EOM-D-620004@1",
+      "rationale": "Absolute local ambient plus an independently reviewed temperature difference at the same thermal node and operating point. Does not derive rise from power or assume enclosure thermal resistance.",
+      "review": {
+        "reason": "Independent review pending",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "relation"
+      },
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS and standard_adapter / thermal_add",
+          "method": "adapted",
+          "native_id": "thermal_add",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "title": "Drive component temperature from local rise"
+    }
+  ],
+  "import": {
+    "adapter": "EOM-A-620001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Source-pinned existing EV1 operator; authored applicability",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS and standard_adapter / power_vi",
+          "method": "adapted",
+          "native_id": "power_vi",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-D-620001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-pinned existing EV1 operator; authored applicability",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS and standard_adapter / reverse_pv",
+          "method": "adapted",
+          "native_id": "reverse_pv",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-D-620002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-pinned existing EV1 operator; authored applicability",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS and standard_adapter / converter",
+          "method": "adapted",
+          "native_id": "converter",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-D-620003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Source-pinned existing EV1 operator; authored applicability",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS and standard_adapter / thermal_add",
+          "method": "adapted",
+          "native_id": "thermal_add",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-D-620004@1"
+      }
+    ]
+  },
+  "library": "dependency",
+  "pack": "EOM-P-620001@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1"
+}
