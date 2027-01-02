@@ -1,21 +1,20 @@
 """Independent review subjects for shipped numeric source projections."""
-import re
-
 from catalog_text import digest
 
-_PACK_IDS = {"EOM-P-400001", "EOM-P-500001"}
-_RULE_ID = re.compile(r"EOM-R-(?:400|500)[0-9]{3}@[1-9][0-9]*")
 _POLICY_RULE = "EOM-R-500076"
 POLICY = "lact_one_minute_on_in_four"
 _FIELDS = ("source_sha256", "row", "column", "original_value", "original_unit", "transform", "conditions")
 
 
 def required(catalog, record):
-    pin = record["pin"]
-    return (("lo" in record.get("expression", {}).get("limit", {})
-             or "hi" in record.get("expression", {}).get("limit", {}))
-            and (catalog.owners[pin].split("@")[0] in _PACK_IDS or _RULE_ID.fullmatch(pin) is not None))
-
+    # EV2 v1 source records do not carry a trustworthy manufacturer type.
+    # Require a separate projection for every catalog literal, regardless of
+    # rule/pack namespace or editable source labels. Bound operands use the
+    # separate binding/evidence path; synthetic records cannot be admitted.
+    limit = record.get("expression", {}).get("limit", {})
+    if "lo" not in limit and "hi" not in limit:
+        return False
+    return catalog.packs[catalog.owners[record["pin"]]]["purpose"] == "catalog"
 
 def subject(catalog, record, claim):
     if type(claim) is not dict or claim.keys() != set(_FIELDS):

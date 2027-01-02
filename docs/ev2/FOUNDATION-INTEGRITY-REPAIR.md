@@ -66,9 +66,10 @@ requirements still apply.
 
 ## Independent numeric projection review
 
-For shipped manufacturer and expansion literal bounds, gate admission
-on a separate exact source-projection receipt after ordinary record and
-source verification. A claim JSON maps each exact rule pin to
+Every catalog literal requires a separate exact source-projection receipt
+after ordinary record and source verification. This includes new manufacturer
+records regardless of pack or rule ID. Bound operands retain their separate
+source observation and lineage requirements. A claim JSON maps each exact rule pin to
 `source_sha256`, `row`, `column`, `original_value`, `original_unit`,
 `transform` and `conditions`. Pass it as `--projection-claims`.
 `guided-plan` returns the per-rule `projection_review_subjects`. The

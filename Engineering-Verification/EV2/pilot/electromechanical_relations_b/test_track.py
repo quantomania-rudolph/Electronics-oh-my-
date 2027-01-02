@@ -200,11 +200,12 @@ class TrackB(unittest.TestCase):
         sku = DATA["sources"]["mini-sku"]
         product = (PRIVATE / sku["path"]).read_bytes()
         artifacts = {"mini.pdf": pdf}
-        for demand, evidence, binding, verdict in (
-            ("1000", {sku["sha256"]: product}, "load", "PASS"),
-            ("1001", {sku["sha256"]: product}, "load", "FAIL"),
-            ("1000", {}, "load", "UNKNOWN"),
-            ("1000", {sku["sha256"]: product}, None, "UNKNOWN"),
+        for demand, evidence, binding, projected, verdict in (
+            ("1000", {sku["sha256"]: product}, "load", True, "PASS"),
+            ("1001", {sku["sha256"]: product}, "load", True, "FAIL"),
+            ("1000", {}, "load", True, "UNKNOWN"),
+            ("1000", {sku["sha256"]: product}, "load", False, "UNKNOWN"),
+            ("1000", {sku["sha256"]: product}, None, True, "UNKNOWN"),
         ):
             with self.subTest(demand=demand, evidence=bool(evidence), binding=binding):
                 design = identity_bundle()
@@ -246,10 +247,22 @@ class TrackB(unittest.TestCase):
                 application = {"version": "ev2.guided@1", "open_requirements": [],
                                "applications": [{"pin": rule["pin"], "scope": "component", "subject": "load",
                                                  "scenario": "normal", "bindings": {"demand": binding}}]}
-                proposed = plan(catalog, design, application, artifacts=artifacts, overlay=overlay)
+                claims = {rule["pin"]: {
+                    "source_sha256": doc["sha256"], "row": "PDF p1 Interrupting Rating",
+                    "column": "Value at 32 V DC", "original_value": "1000", "original_unit": "A",
+                    "transform": "Identity in A; nonnegative magnitude. Use only the 32 V DC test basis.",
+                    "conditions": "Exact 0297010.WXNV with test-only fixture conditions and review.",
+                }}
+                proposed = plan(catalog, design, application, artifacts=artifacts, overlay=overlay,
+                                projection_claims=claims)
                 trust = {proposed["approval_subject"], proposed["overlay_review_subject"], record_receipt(rule)}
+                if projected:
+                    trust.add(proposed["projection_review_subjects"][rule["pin"]])
                 result = run(catalog, design, artifacts=artifacts, catalog_artifacts=evidence,
-                             overlay=overlay, application=application, trusted_receipts=trust)
+                             overlay=overlay, application=application, trusted_receipts=trust,
+                             projection_claims=claims)
+                if not projected:
+                    self.assertEqual(result["evaluations"][0]["reason"], "numeric_projection_review_unverified")
                 self.assertEqual(result["upstream"], raw)
                 self.assertEqual(result["evaluations"][0]["outcome"], verdict, result["evaluations"])
                 self.assertEqual(result["status"], "blocked")
