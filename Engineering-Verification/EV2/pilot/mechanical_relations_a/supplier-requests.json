@@ -1,0 +1,41 @@
+{
+  "version": "ev2.track-a.supplier-requests@1",
+  "requests": [
+    {
+      "manufacturer": "Thomson",
+      "sku": "Electrak HD HD24-B017 (mount and stroke suffix pending design owner)",
+      "missing_field": "Allowable continuous and peak clevis transverse load and eccentric moment",
+      "units": ["N", "N*m"],
+      "conditions": "Exact ordered clevis and pin, full travel, tension and compression, aligned versus eccentric loading, relevant operating duty and ambient.",
+      "existing_citation": "Electrak HD brochure physical page 19 lists dynamic axial force, with mount interface capacity unresolved.",
+      "decision_blocked": "Cannot use actuator axial thrust as pin, clevis, shaft or bracket load capacity.",
+      "support_url": "https://www.thomsonlinear.com/en/support",
+      "question": "For HD24-B017 with the exact chosen clevis and stroke suffixes, what transverse force and eccentric moment limits apply continuously and at peak throughout travel, and what drawing, pin, duty and temperature assumptions govern them?",
+      "status": "not_contacted"
+    },
+    {
+      "manufacturer": "NSK",
+      "sku": "6204 (open type, no suffix)",
+      "missing_field": "Supplier-recommended shaft and housing fits and operating radial clearance for the design load direction and housing material",
+      "units": ["mm", "µm"],
+      "conditions": "20-mm nominal shaft size, exact tolerance grade, rotating inner ring, radial/thrust load history, lubrication, shaft/housing material and temperature delta to be supplied.",
+      "existing_citation": "CAT. No. E1103d 2025 B-10 physical page 177 supplies geometry and basic load ratings. Assembly-specific fits and post-mounting clearance need declared service conditions.",
+      "decision_blocked": "Cannot qualify seat interference, retention or operating clearance from the envelope dimensions and load ratings alone.",
+      "support_url": "https://www.nsk.com/contact-us/",
+      "question": "What shaft and housing fit and residual running-clearance limits apply to open 6204 for the supplied load history, rotating inner ring, housing material and temperatures?",
+      "status": "not_contacted"
+    },
+    {
+      "manufacturer": "Pololu / Glideforce",
+      "sku": "Pololu 2312 / LACT12-12V-20",
+      "missing_field": "Maximum allowable side load at the rod end and clevis/pin interface dimensions and load envelope",
+      "units": ["N", "mm"],
+      "conditions": "Specified stroke position, extension/retraction, joint misalignment, rated operating duty, and original manufacturer revision.",
+      "existing_citation": "Expansion manifest pololu-2312.html; product specifications provide axial force and travel but no verified installed mount envelope.",
+      "decision_blocked": "Clevis fit and lateral loading remain open even when axial and travel screens pass.",
+      "support_url": "https://www.pololu.com/contact",
+      "question": "Can you provide an exact LACT12-12V-20 clevis and rod-end drawing plus allowable side load versus stroke, with the pin material and installation conditions?",
+      "status": "not_contacted"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "12-1-conditions-for-static-equilibrium": {
+    "file": "12-1-conditions-for-static-equilibrium.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+    "bytes": 396598,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "12-2-examples-of-static-equilibrium": {
+    "file": "12-2-examples-of-static-equilibrium.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+    "bytes": 451636,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "10-6-torque": {
+    "file": "10-6-torque.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "b53e6629e50da4e36ba9c8abaff8f29cf7770b624b725f053f11fad10df990c5",
+    "bytes": 353733,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "9-6-center-of-mass": {
+    "file": "9-6-center-of-mass.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "13d4ca765ae8876322cb1af5ea12fcecb6d23c38aff2d4af7212e9fc7e173a7f",
+    "bytes": 467341,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "11-1-rolling-motion": {
+    "file": "11-1-rolling-motion.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "21745a42cb70faee39c71e272520183dee70367bbad81f68ea064e6fac89c13b",
+    "bytes": 376090,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "12-3-stress-strain-and-elastic-modulus": {
+    "file": "12-3-stress-strain-and-elastic-modulus.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+    "bytes": 390230,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "10-4-moment-of-inertia-and-rotational-kinetic-energy": {
+    "file": "10-4-moment-of-inertia-and-rotational-kinetic-energy.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "0bb104f8408c9bcccba9eb63cd70ec711085c822e8324a27611c619caad37be2",
+    "bytes": 353502,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "10-5-calculating-moments-of-inertia": {
+    "file": "10-5-calculating-moments-of-inertia.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+    "bytes": 373814,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "10-7-newtons-second-law-for-rotation": {
+    "file": "10-7-newtons-second-law-for-rotation.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-7-newtons-second-law-for-rotation",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "3d236eadc00ea5d904a123c0fb269fdc00190946451e80f63487f98a06619109",
+    "bytes": 328435,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "10-8-work-and-power-for-rotational-motion": {
+    "file": "10-8-work-and-power-for-rotational-motion.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "14666f42958842c6b744ae9963cfb7209fd9d490d4bda475e31186086765bfd6",
+    "bytes": 354014,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "6-2-friction": {
+    "file": "6-2-friction.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "df653a8526129923ac50036eaf8f3d051e90b36b078a791a834c4b38652298b3",
+    "bytes": 417260,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "7-1-work": {
+    "file": "7-1-work.html",
+    "uri": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work",
+    "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+    "sha256": "086469c415cd54323f58510fbc6f2b19e4923fc6770f2cf44f7e6499509013d9",
+    "bytes": 397916,
+    "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed"
+  },
+  "nsk-e1103d": {
+    "file": "NSK-E1103b.pdf",
+    "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf",
+    "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+    "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+    "bytes": 313040419,
+    "license": "NSK manufacturer reference only; original withheld"
+  }
+}
