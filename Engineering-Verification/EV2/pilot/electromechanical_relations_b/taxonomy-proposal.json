@@ -1,0 +1,66 @@
+{
+  "artifact_classification": {
+    "EOM-D-620001@1": [
+      "power.rail"
+    ],
+    "EOM-D-620002@1": [
+      "power.rail"
+    ],
+    "EOM-D-620003@1": [
+      "conversion.regulator"
+    ],
+    "EOM-D-620004@1": [
+      "thermal.module"
+    ],
+    "EOM-T-620001@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620002@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620003@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620004@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620005@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620006@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620007@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620008@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620009@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620010@1": [
+      "electromechanical"
+    ],
+    "EOM-T-620011@1": [
+      "protection.fuse"
+    ],
+    "EOM-T-620012@1": [
+      "protection.fuse"
+    ],
+    "EOM-T-620013@1": [
+      "protection.fuse"
+    ],
+    "EOM-T-620014@1": [
+      "protection.fuse"
+    ],
+    "EOM-V-620001@1": [
+      "protection.fuse"
+    ]
+  },
+  "classification": {
+    "EOM-R-620001@1": [
+      "protection.fuse"
+    ]
+  }
+}

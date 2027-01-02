@@ -1,0 +1,1125 @@
+{
+  "concepts": [
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Simultaneous terminal DC voltage and current as reviewed signed quantities, with positive current into the drive. Negative power denotes net export at that port only. Requires a separate receiving-path review; no PWM averaging or pack charge authorization."
+        },
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "drive port voltage",
+      "pin": "EOM-Q-620011@1",
+      "semantic_role": "drive_port_voltage",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / power_vi",
+          "method": "adapted",
+          "native_id": "power_vi.v",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Simultaneous terminal DC voltage and current as reviewed signed quantities, with positive current into the drive. Negative power denotes net export at that port only. Requires a separate receiving-path review; no PWM averaging or pack charge authorization."
+        },
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "drive port current",
+      "pin": "EOM-Q-620012@1",
+      "semantic_role": "drive_port_current",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / power_vi",
+          "method": "adapted",
+          "native_id": "power_vi.i",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Simultaneous terminal DC voltage and current as reviewed signed quantities, with positive current into the drive. Negative power denotes net export at that port only. Requires a separate receiving-path review; no PWM averaging or pack charge authorization."
+        },
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "power",
+      "label": "drive port power",
+      "pin": "EOM-Q-620013@1",
+      "semantic_role": "drive_port_power",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / power_vi",
+          "method": "adapted",
+          "native_id": "power_vi.p",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Positive DC terminal voltage bounded away from zero and simultaneous nonnegative measured or reviewed electrical demand on the same boundary. No use of shaft power or motor phase current as source input."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "power",
+      "label": "drive electrical demand",
+      "pin": "EOM-Q-620021@1",
+      "semantic_role": "drive_electrical_demand",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / reverse_pv",
+          "method": "adapted",
+          "native_id": "reverse_pv.p",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Positive DC terminal voltage bounded away from zero and simultaneous nonnegative measured or reviewed electrical demand on the same boundary. No use of shaft power or motor phase current as source input."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "voltage",
+      "label": "drive supply voltage",
+      "pin": "EOM-Q-620022@1",
+      "semantic_role": "drive_supply_voltage",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / reverse_pv",
+          "method": "adapted",
+          "native_id": "reverse_pv.v",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "V"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Positive DC terminal voltage bounded away from zero and simultaneous nonnegative measured or reviewed electrical demand on the same boundary. No use of shaft power or motor phase current as source input."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "current",
+      "label": "drive supply draw",
+      "pin": "EOM-Q-620023@1",
+      "semantic_role": "drive_supply_draw",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / reverse_pv",
+          "method": "adapted",
+          "native_id": "reverse_pv.i",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Explicit forward direction and independent applicable efficiency enclosure for the same load, input and temperature. Standby consumption and reverse regeneration require separate models."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "power",
+      "label": "converter input power",
+      "pin": "EOM-Q-620031@1",
+      "semantic_role": "converter_input_power",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / converter",
+          "method": "adapted",
+          "native_id": "converter.pin",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Explicit forward direction and independent applicable efficiency enclosure for the same load, input and temperature. Standby consumption and reverse regeneration require separate models."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "dimensionless",
+      "label": "forward efficiency",
+      "pin": "EOM-Q-620032@1",
+      "semantic_role": "forward_efficiency",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / converter",
+          "method": "adapted",
+          "native_id": "converter.eta",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "1"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Explicit forward direction and independent applicable efficiency enclosure for the same load, input and temperature. Standby consumption and reverse regeneration require separate models."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "power",
+      "label": "converter output power",
+      "pin": "EOM-Q-620033@1",
+      "semantic_role": "converter_output_power",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / converter",
+          "method": "adapted",
+          "native_id": "converter.pout",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Explicit forward direction and independent applicable efficiency enclosure for the same load, input and temperature. Standby consumption and reverse regeneration require separate models."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "power",
+      "label": "converter loss",
+      "pin": "EOM-Q-620034@1",
+      "semantic_role": "converter_loss",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / converter",
+          "method": "adapted",
+          "native_id": "converter.loss",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "W"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Absolute local ambient plus an independently reviewed temperature difference at the same thermal node and operating point. Does not derive rise from power or assume enclosure thermal resistance."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "temperature",
+      "label": "local ambient",
+      "pin": "EOM-Q-620041@1",
+      "semantic_role": "local_ambient",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / thermal_add",
+          "method": "adapted",
+          "native_id": "thermal_add.ambient",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "K"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Absolute local ambient plus an independently reviewed temperature difference at the same thermal node and operating point. Does not derive rise from power or assume enclosure thermal resistance."
+        },
+        "kind": "delta",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "temperature",
+      "label": "drive node temperature rise",
+      "pin": "EOM-Q-620042@1",
+      "semantic_role": "drive_node_temperature_rise",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / thermal_add",
+          "method": "adapted",
+          "native_id": "thermal_add.rise",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "K"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "operating_basis": "Absolute local ambient plus an independently reviewed temperature difference at the same thermal node and operating point. Does not derive rise from power or assume enclosure thermal resistance."
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "temperature",
+      "label": "drive node temperature",
+      "pin": "EOM-Q-620043@1",
+      "semantic_role": "drive_node_temperature",
+      "sources": [
+        {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / thermal_add",
+          "method": "adapted",
+          "native_id": "thermal_add.hot",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        }
+      ],
+      "unit": "K"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "applicability": "Prospective DC interruption under supplier 32 V test basis and verified severity, source, enclosure and circuit conditions; continuous duty and clearing time separate",
+          "hardware": "Verified exact 0297010.WXNV MINI 297 fuse and rated holder/termination"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "transient",
+        "variant": "EOM-V-620001@1"
+      },
+      "dimension": "current",
+      "label": "Prospective DC fault-current magnitude",
+      "pin": "EOM-Q-620001@1",
+      "semantic_role": "prospective_dc_fault_current",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p1 Specifications, Interrupting Rating; p2 Part Number 0297010._",
+          "method": "adapted",
+          "native_id": "297-0297010-interrupting.prospective_dc_fault_current",
+          "revision": "MINI 32 V series, revised 09/27/2024",
+          "sha256": "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee",
+          "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
+        }
+      ],
+      "unit": "A"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "applicability": "Prospective DC interruption under supplier 32 V test basis and verified severity, source, enclosure and circuit conditions; continuous duty and clearing time separate",
+          "hardware": "Verified exact 0297010.WXNV MINI 297 fuse and rated holder/termination"
+        },
+        "kind": "absolute",
+        "rating": "guaranteed",
+        "time_basis": "transient",
+        "variant": "EOM-V-620001@1"
+      },
+      "dimension": "current",
+      "label": "Applicable DC fuse interrupting capability",
+      "pin": "EOM-Q-620002@1",
+      "semantic_role": "dc_interrupting_capability",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p1 Specifications, Interrupting Rating; p2 Part Number 0297010._",
+          "method": "adapted",
+          "native_id": "297-0297010-interrupting.dc_interrupting_capability",
+          "revision": "MINI 32 V series, revised 09/27/2024",
+          "sha256": "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee",
+          "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
+        }
+      ],
+      "unit": "A"
+    }
+  ],
+  "import": {
+    "adapter": "EOM-A-620001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / power_vi",
+          "method": "adapted",
+          "native_id": "power_vi.v",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / power_vi",
+          "method": "adapted",
+          "native_id": "power_vi.i",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620012@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / power_vi",
+          "method": "adapted",
+          "native_id": "power_vi.p",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / reverse_pv",
+          "method": "adapted",
+          "native_id": "reverse_pv.p",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620021@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / reverse_pv",
+          "method": "adapted",
+          "native_id": "reverse_pv.v",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620022@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / reverse_pv",
+          "method": "adapted",
+          "native_id": "reverse_pv.i",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620023@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / converter",
+          "method": "adapted",
+          "native_id": "converter.pin",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620031@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / converter",
+          "method": "adapted",
+          "native_id": "converter.eta",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620032@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / converter",
+          "method": "adapted",
+          "native_id": "converter.pout",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620033@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / converter",
+          "method": "adapted",
+          "native_id": "converter.loss",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620034@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / thermal_add",
+          "method": "adapted",
+          "native_id": "thermal_add.ambient",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620041@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / thermal_add",
+          "method": "adapted",
+          "native_id": "thermal_add.rise",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620042@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Typed role on an explicitly declared engineering boundary",
+        "source": {
+          "license": "MIT",
+          "locator": "_PRESET_DOMAINS / thermal_add",
+          "method": "adapted",
+          "native_id": "thermal_add.hot",
+          "revision": "9c2f998edad84761eb5de36dd16dea7b5ca8630d",
+          "sha256": "718b942185b1f763bf159b1afa18e05411e663f963d67b9c2a71ea38841d1559",
+          "uri": "https://github.com/quantomania-rudolph/Electronics-oh-my-/blob/9c2f998edad84761eb5de36dd16dea7b5ca8630d/Engineering-Verification/EV1/B4/propagation.py"
+        },
+        "target": "EOM-Q-620043@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "getCurrent(double velocity, double voltageInput)",
+          "method": "manual",
+          "native_id": "1",
+          "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+          "sha256": "b7bee6307e95d7cdc3f6b35ae5672c2927404b2526a0fa7a7ed53d20e08a74ec",
+          "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/wpimath/src/main/java/org/wpilib/math/system/DCMotor.java"
+        },
+        "target": "EOM-T-620001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "getTorque(double current)",
+          "method": "manual",
+          "native_id": "2",
+          "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+          "sha256": "b7bee6307e95d7cdc3f6b35ae5672c2927404b2526a0fa7a7ed53d20e08a74ec",
+          "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/wpimath/src/main/java/org/wpilib/math/system/DCMotor.java"
+        },
+        "target": "EOM-T-620002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "getVoltage(double torque, double velocity)",
+          "method": "manual",
+          "native_id": "3",
+          "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+          "sha256": "b7bee6307e95d7cdc3f6b35ae5672c2927404b2526a0fa7a7ed53d20e08a74ec",
+          "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/wpimath/src/main/java/org/wpilib/math/system/DCMotor.java"
+        },
+        "target": "EOM-T-620003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "BSD-3-Clause",
+          "locator": "withReduction(double gearboxReduction)",
+          "method": "manual",
+          "native_id": "4",
+          "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+          "sha256": "b7bee6307e95d7cdc3f6b35ae5672c2927404b2526a0fa7a7ed53d20e08a74ec",
+          "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/wpimath/src/main/java/org/wpilib/math/system/DCMotor.java"
+        },
+        "target": "EOM-T-620004@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "Moment of Inertia",
+          "method": "manual",
+          "native_id": "5",
+          "revision": "Undated web specification snapshot",
+          "sha256": "ba4c8c64079d9f806466a85fd06d0ed1869512c890c8329f11becba7c025a2f9",
+          "uri": "https://www.orientalmotor.com/technology/motor-sizing-calculations.html"
+        },
+        "target": "EOM-T-620005@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "ball screw",
+          "method": "manual",
+          "native_id": "6",
+          "revision": "Undated web specification snapshot",
+          "sha256": "ba4c8c64079d9f806466a85fd06d0ed1869512c890c8329f11becba7c025a2f9",
+          "uri": "https://www.orientalmotor.com/technology/motor-sizing-calculations.html"
+        },
+        "target": "EOM-T-620006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "belt and pulley",
+          "method": "manual",
+          "native_id": "7",
+          "revision": "Undated web specification snapshot",
+          "sha256": "ba4c8c64079d9f806466a85fd06d0ed1869512c890c8329f11becba7c025a2f9",
+          "uri": "https://www.orientalmotor.com/technology/motor-sizing-calculations.html"
+        },
+        "target": "EOM-T-620007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p15, 7.3.2 Current Regulation",
+          "method": "manual",
+          "native_id": "8",
+          "revision": "SLOSE50A, revised June 2021",
+          "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f",
+          "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf"
+        },
+        "target": "EOM-T-620008@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p19, Speed @ no load/max. load",
+          "method": "manual",
+          "native_id": "9",
+          "revision": "Exact Electrak HD catalog revision pinned by expansion hd",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        },
+        "target": "EOM-T-620009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p39, Technical data",
+          "method": "manual",
+          "native_id": "10",
+          "revision": "Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        },
+        "target": "EOM-T-620010@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p5, TIME-CURRENT CURVE",
+          "method": "manual",
+          "native_id": "11",
+          "revision": "Pinned Fuseology Selection Guide snapshot",
+          "sha256": "8817a495e8da74a566e6a710de6a722364b87f86135dcb88ae859294dcdede6a",
+          "uri": "https://www.littelfuse.com/assetdocs/fuseology-selection-guide?assetguid=e0a12d55-c89a-4e06-94e0-9fe3281f889f"
+        },
+        "target": "EOM-T-620011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p5, INTERRUPTING RATING",
+          "method": "manual",
+          "native_id": "12",
+          "revision": "Pinned Fuseology Selection Guide snapshot",
+          "sha256": "8817a495e8da74a566e6a710de6a722364b87f86135dcb88ae859294dcdede6a",
+          "uri": "https://www.littelfuse.com/assetdocs/fuseology-selection-guide?assetguid=e0a12d55-c89a-4e06-94e0-9fe3281f889f"
+        },
+        "target": "EOM-T-620012@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p6, ambient temperature",
+          "method": "manual",
+          "native_id": "13",
+          "revision": "Pinned Fuseology Selection Guide snapshot",
+          "sha256": "8817a495e8da74a566e6a710de6a722364b87f86135dcb88ae859294dcdede6a",
+          "uri": "https://www.littelfuse.com/assetdocs/fuseology-selection-guide?assetguid=e0a12d55-c89a-4e06-94e0-9fe3281f889f"
+        },
+        "target": "EOM-T-620013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Reference inventory entry with no executable projection",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p3, Time-Current Characteristic",
+          "method": "manual",
+          "native_id": "14",
+          "revision": "MINI 32 V series, revised 09/27/2024",
+          "sha256": "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee",
+          "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
+        },
+        "target": "EOM-T-620014@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Keep engineering fault demand distinct from the product interrupting rating",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p1 Specifications, Interrupting Rating; p2 Part Number 0297010._",
+          "method": "adapted",
+          "native_id": "297-0297010-interrupting.prospective_dc_fault_current",
+          "revision": "MINI 32 V series, revised 09/27/2024",
+          "sha256": "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee",
+          "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
+        },
+        "target": "EOM-Q-620001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Keep engineering fault demand distinct from the product interrupting rating",
+        "source": {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p1 Specifications, Interrupting Rating; p2 Part Number 0297010._",
+          "method": "adapted",
+          "native_id": "297-0297010-interrupting.dc_interrupting_capability",
+          "revision": "MINI 32 V series, revised 09/27/2024",
+          "sha256": "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee",
+          "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
+        },
+        "target": "EOM-Q-620002@1"
+      }
+    ]
+  },
+  "library": "vocabulary",
+  "pack": "EOM-P-620002@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1",
+  "terms": [
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620001@1",
+      "reason": "Ideal DC model with R, back-EMF and terminal voltage. Needs measured constants and thermal/quadrant scope; dimensional product/division unsupported.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "getCurrent(double velocity, double voltageInput)",
+          "method": "manual",
+          "native_id": "1",
+          "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+          "sha256": "b7bee6307e95d7cdc3f6b35ae5672c2927404b2526a0fa7a7ed53d20e08a74ec",
+          "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/wpimath/src/main/java/org/wpilib/math/system/DCMotor.java"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "DC armature current from voltage and speed"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620002@1",
+      "reason": "Ideal torque constant relation. Separate friction, current command, bus draw and usable continuous torque.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "getTorque(double current)",
+          "method": "manual",
+          "native_id": "2",
+          "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+          "sha256": "b7bee6307e95d7cdc3f6b35ae5672c2927404b2526a0fa7a7ed53d20e08a74ec",
+          "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/wpimath/src/main/java/org/wpilib/math/system/DCMotor.java"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Motor torque from armature current"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620003@1",
+      "reason": "Demand voltage needs speed and torque at the motor shaft and actual winding temperature. Current regulation and controller limits are separate.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "getVoltage(double torque, double velocity)",
+          "method": "manual",
+          "native_id": "3",
+          "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+          "sha256": "b7bee6307e95d7cdc3f6b35ae5672c2927404b2526a0fa7a7ed53d20e08a74ec",
+          "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/wpimath/src/main/java/org/wpilib/math/system/DCMotor.java"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Voltage required for demanded torque and speed"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620004@1",
+      "reason": "Ideal reduction changes speed and torque oppositely; no evidence for efficiency, backdrive or actual gearhead rating.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "BSD-3-Clause",
+          "locator": "withReduction(double gearboxReduction)",
+          "method": "manual",
+          "native_id": "4",
+          "revision": "c302ba0c4089a8793cd8e57bff6a25994d0e2fa6",
+          "sha256": "b7bee6307e95d7cdc3f6b35ae5672c2927404b2526a0fa7a7ed53d20e08a74ec",
+          "uri": "https://github.com/wpilibsuite/allwpilib/blob/c302ba0c4089a8793cd8e57bff6a25994d0e2fa6/wpimath/src/main/java/org/wpilib/math/system/DCMotor.java"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Ideal gear reduction speed and torque mapping"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620005@1",
+      "reason": "Reference lead for shaft-referred inertia. Require ratio convention and inertia geometry. No engine squares or mixed-dimensional mechanical adapter.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "Moment of Inertia",
+          "method": "manual",
+          "native_id": "5",
+          "revision": "Undated web specification snapshot",
+          "sha256": "ba4c8c64079d9f806466a85fd06d0ed1869512c890c8329f11becba7c025a2f9",
+          "uri": "https://www.orientalmotor.com/technology/motor-sizing-calculations.html"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Reflected inertia through a gear ratio"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620006@1",
+      "reason": "Requires pitch, preload, direction, speed, efficiency and load. Verify published equations and exact screw variant before adoption.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "ball screw",
+          "method": "manual",
+          "native_id": "6",
+          "revision": "Undated web specification snapshot",
+          "sha256": "ba4c8c64079d9f806466a85fd06d0ed1869512c890c8329f11becba7c025a2f9",
+          "uri": "https://www.orientalmotor.com/technology/motor-sizing-calculations.html"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Ball screw linear feed and torque demand"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620007@1",
+      "reason": "Requires pitch radius, positive transmission and operating tension. No slip, strength or bearing qualification follows.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "belt and pulley",
+          "method": "manual",
+          "native_id": "7",
+          "revision": "Undated web specification snapshot",
+          "sha256": "ba4c8c64079d9f806466a85fd06d0ed1869512c890c8329f11becba7c025a2f9",
+          "uri": "https://www.orientalmotor.com/technology/motor-sizing-calculations.html"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Belt linear motion from pulley geometry"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620008@1",
+      "reason": "Linear region only; obtain exact VREF and applicable current-band accuracy. Does not produce bus current or continuous thermal capability.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p15, 7.3.2 Current Regulation",
+          "method": "manual",
+          "native_id": "8",
+          "revision": "SLOSE50A, revised June 2021",
+          "sha256": "ac69a3ee24879248ad5b1f517ca1f58aed2498d617603adcf7192c72935bdb0f",
+          "uri": "https://www.ti.com/lit/ds/symlink/drv8256.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "DRV8256P VREF to winding trip threshold"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620009@1",
+      "reason": "Endpoints only. No interpolation or guaranteed continuous behavior without actual option and load/thermal evidence.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p19, Speed @ no load/max. load",
+          "method": "manual",
+          "native_id": "9",
+          "revision": "Exact Electrak HD catalog revision pinned by expansion hd",
+          "sha256": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+          "uri": "https://www.chs.thomsonlinear.com/downloads/actuators/Electrak_HD_Actuator_bren.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Electrak HD matched load-speed and current endpoints"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620010@1",
+      "reason": "Acquire verified BMS state, charge acceptance, fault protections and topology. Positive charge recommendation does not guarantee braking acceptance.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p39, Technical data",
+          "method": "manual",
+          "native_id": "10",
+          "revision": "Rev 21, 01/2026",
+          "sha256": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+          "uri": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Exact pack reverse absorption during braking"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620011@1",
+      "reason": "Needs exact fuse and prospective fault current trajectory. No curve interpolation or conductor ampacity inferred.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p5, TIME-CURRENT CURVE",
+          "method": "manual",
+          "native_id": "11",
+          "revision": "Pinned Fuseology Selection Guide snapshot",
+          "sha256": "8817a495e8da74a566e6a710de6a722364b87f86135dcb88ae859294dcdede6a",
+          "uri": "https://www.littelfuse.com/assetdocs/fuseology-selection-guide?assetguid=e0a12d55-c89a-4e06-94e0-9fe3281f889f"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Fuse time-current and conductor protection coordination"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620012@1",
+      "reason": "Interrupt capability differs from continuous current and trip time. Exact DC source and prospective fault conditions required.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p5, INTERRUPTING RATING",
+          "method": "manual",
+          "native_id": "12",
+          "revision": "Pinned Fuseology Selection Guide snapshot",
+          "sha256": "8817a495e8da74a566e6a710de6a722364b87f86135dcb88ae859294dcdede6a",
+          "uri": "https://www.littelfuse.com/assetdocs/fuseology-selection-guide?assetguid=e0a12d55-c89a-4e06-94e0-9fe3281f889f"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Fuse voltage and safe interrupt coordination"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620013@1",
+      "reason": "Acquire rated assembly-specific ambient and duty limits. No generic derating number transferred.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p6, ambient temperature",
+          "method": "manual",
+          "native_id": "13",
+          "revision": "Pinned Fuseology Selection Guide snapshot",
+          "sha256": "8817a495e8da74a566e6a710de6a722364b87f86135dcb88ae859294dcdede6a",
+          "uri": "https://www.littelfuse.com/assetdocs/fuseology-selection-guide?assetguid=e0a12d55-c89a-4e06-94e0-9fe3281f889f"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Fuse overload and ambient derating"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-620014@1",
+      "reason": "Time-current endpoints and typical derating table are reference only. Exact environment, conductor, repeated pulse and tolerance evidence needed.",
+      "reviewer": "Builder scope disposition; independent approval pending",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "Manufacturer reference only; original withheld",
+          "locator": "PDF p3, Time-Current Characteristic",
+          "method": "manual",
+          "native_id": "14",
+          "revision": "MINI 32 V series, revised 09/27/2024",
+          "sha256": "a3d9af50efb3d50d9284b67f814317ebe0ade77966bda2861d8d205109d65aee",
+          "uri": "https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "MINI 297 pulse withstand and thermal life"
+    }
+  ]
+}
