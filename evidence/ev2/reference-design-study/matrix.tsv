@@ -1,0 +1,19 @@
+design	family	critical	applicability	primary_source	named_retrieval	exact_binding	deterministic_completion	oracle_agreement	disposition
+logger	conversion	yes	yes	exact RECOM source	400012	yes	yes	yes	shipped UNKNOWN; test-only PASS/FAIL/UNKNOWN
+logger	storage	yes	yes	exact Victron source	400013	no	no	untested	storage mode and pack artifact graph binding absent
+logger	charge	yes	yes	exact Victron source	400014	no	no	untested	installed charger and BMS required
+logger	pack_thermal	yes	yes	exact Victron source	400015	no	no	untested	pack charging measurement and conditions required
+logger	rail_current	yes	yes	declared synthetic simultaneous branch draws	200002	yes	yes	yes	EV1 arithmetic; ceiling comparison independent
+logger	wiring	yes	yes	no exact installed conductor source	miss	no	no	untested	Molex connector result cannot rate harness
+drive	motor_supply	yes	yes	exact Pololu source	miss	yes	yes	yes	authored native B5 using exact module source; no matching shipped card
+drive	motor_output	yes	yes	Pololu capability with cooling dependence	miss	no	no	untested	module mounting and thermal evidence missing
+drive	rail_power	no	yes	declared voltage and branch draws	miss	yes	yes	yes	authored EV1 B3 VI after current sum
+drive	external_control	yes	yes	Pololu IN/IN and logic levels	miss	no	no	untested	actual levels and timing missing
+drive	wiring	yes	yes	no exact installed conductor source	miss	no	no	untested	harness and terminals missing
+drive	battery_charge	no	no	not applicable	n/a	n/a	n/a	n/a	bench feed
+can	conversion	yes	yes	exact Mean Well source	miss	yes	yes	yes	authored native B5; output-window card does not cover input
+can	module_supply	yes	yes	no exact module/host window admitted	miss	no	no	untested	HGV VCC is a different chip and scope
+can	can_vio	yes	no	not applicable	n/a	n/a	n/a	n/a	internal HGV use removed from module scope
+can	termination	yes	yes	partial Seeed board resistor only	miss	no	no	untested	actual endpoints and cable evidence missing
+can	rail_current	no	yes	declared synthetic simultaneous branch draws	200002	yes	yes	yes	EV1 arithmetic; ceiling comparison independent
+can	battery_storage	no	no	not applicable	n/a	n/a	n/a	n/a	bench feed

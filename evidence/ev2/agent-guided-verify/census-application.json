@@ -1,0 +1,75 @@
+{
+  "census": {
+    "absent-receipt": "unassessed",
+    "delete": {
+      "diagnostics": [
+        "missing"
+      ],
+      "outcome": "PASS",
+      "status": "mismatch"
+    },
+    "demote": {
+      "diagnostics": [
+        "criticality_mismatch"
+      ],
+      "outcome": "PASS",
+      "status": "mismatch"
+    },
+    "duplicate-expected": "duplicate expected census key",
+    "duplicate-submitted": "duplicate coverage row or coverage references an unselected application",
+    "intact": {
+      "diagnostics": [],
+      "outcome": "PASS",
+      "status": "reconciled_census_scope"
+    },
+    "invalid-expected-scenario": "expected census requires an exact active family/subject/scenario",
+    "invalid-expected-subject": "expected census requires an exact active family/subject/scenario",
+    "invalid-submitted-scenario": "coverage requires a family and exact active graph subject",
+    "invalid-submitted-subject": "coverage requires a family and exact active graph subject",
+    "ordering": "equivalent",
+    "relabel": {
+      "diagnostics": [
+        "missing",
+        "unexpected"
+      ],
+      "outcome": "PASS",
+      "status": "mismatch"
+    },
+    "stale-receipt": "independent census receipt mismatch or stale scope",
+    "unauthorized-exclusion": {
+      "diagnostics": [
+        "exclusion_unreviewed"
+      ],
+      "outcome": "PASS",
+      "status": "mismatch"
+    },
+    "wrong-catalog-pin": "independent census receipt mismatch or stale scope",
+    "wrong-graph-lock": "independent census receipt mismatch or stale scope"
+  },
+  "numeric": {
+    "EOM-R-400013@1": [
+      "PASS",
+      "FAIL",
+      "PASS",
+      "UNKNOWN"
+    ],
+    "EOM-R-400014@1": [
+      "PASS",
+      "FAIL",
+      "PASS",
+      "UNKNOWN"
+    ],
+    "EOM-R-400015@1": [
+      "PASS",
+      "FAIL",
+      "PASS",
+      "UNKNOWN"
+    ],
+    "EOM-R-400016@1": [
+      "PASS",
+      "FAIL",
+      "PASS",
+      "UNKNOWN"
+    ]
+  }
+}

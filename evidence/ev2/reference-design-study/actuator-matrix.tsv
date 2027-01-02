@@ -1,0 +1,7 @@
+family	critical	primary_source	retrieval	graph_binding	completion	outcome	classification
+axial_force_and_lever	yes	dynamic 110 lbf exact; synthetic perpendicular arms	miss	bound and propagated	exploratory	200N under; 520N over; native UNKNOWN	unsupported shipped rule and reviewed derived-demand gap
+usable_shaft_travel	yes	exact usable 11.8 in	miss	bound	verified fixture comparison	PASS at 250mm; FAIL at 310mm; no rating UNKNOWN	unsupported shipped rule; complete shaft-only native fixture
+operating_duty	yes	25 percent and one minute in four	miss	bound	verified fixture comparison	PASS at 45/240; FAIL at 70/240; no rating UNKNOWN	unsupported shipped rule; complete duty-only native fixture
+electrical_interface	yes	nominal 12 V and 7 A inrush	miss	unbound	independent arithmetic	8 A above inrush; 6 A below; installed system UNKNOWN	actual source/driver/harness evidence missing
+speed_at_task_load	yes	endpoint speed values only	miss	unbound	unknown	UNKNOWN	relevant load curve and operating evidence missing
+mounting_and_load_path	yes	known mechanical interface only	miss	unbound	unknown	UNKNOWN	mounting, side load and fastener evidence missing

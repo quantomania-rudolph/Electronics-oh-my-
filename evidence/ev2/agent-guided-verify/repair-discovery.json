@@ -1,0 +1,756 @@
+{
+  "actuator": {
+    "assisted": {
+      "bytes": 49111,
+      "calls": 36,
+      "category_missing": [],
+      "critical_missing": [],
+      "missing": [
+        "charge",
+        "chemistry",
+        "motor",
+        "storage",
+        "wiring"
+      ],
+      "ms": 2.334,
+      "relevance": {
+        "EOM-R-200001@1": [
+          "rail_voltage"
+        ],
+        "EOM-R-200002@1": [
+          "rail_current"
+        ],
+        "EOM-R-200003@1": [],
+        "EOM-R-200004@1": [],
+        "EOM-R-200005@1": [],
+        "EOM-R-200006@1": [],
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-200011@1": [],
+        "EOM-R-200012@1": [],
+        "EOM-R-200013@1": [],
+        "EOM-R-200015@1": [
+          "thermal"
+        ],
+        "EOM-R-300010@1": [],
+        "EOM-R-400001@1": [],
+        "EOM-R-400002@1": [],
+        "EOM-R-400005@1": [
+          "protection"
+        ],
+        "EOM-R-400006@1": [],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400008@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [],
+        "EOM-R-400010@1": [],
+        "EOM-R-400011@1": []
+      }
+    },
+    "compact": {
+      "bytes": 11071,
+      "calls": 1,
+      "critical_missing": [
+        "rail_current",
+        "rail_voltage"
+      ],
+      "missing": [
+        "charge",
+        "chemistry",
+        "motor",
+        "rail_current",
+        "rail_voltage",
+        "storage",
+        "thermal",
+        "wiring"
+      ],
+      "ms": 3.58,
+      "relevance": {
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-400001@1": [],
+        "EOM-R-400002@1": [],
+        "EOM-R-400005@1": [
+          "protection"
+        ],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400008@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [],
+        "EOM-R-400010@1": [],
+        "EOM-R-400011@1": []
+      }
+    },
+    "original_text_cards": 0
+  },
+  "battery_logger": {
+    "assisted": {
+      "bytes": 48145,
+      "calls": 38,
+      "category_missing": [],
+      "critical_missing": [],
+      "missing": [
+        "storage"
+      ],
+      "ms": 1.919,
+      "relevance": {
+        "EOM-R-200001@1": [
+          "rail_voltage"
+        ],
+        "EOM-R-200002@1": [
+          "rail_current"
+        ],
+        "EOM-R-200003@1": [],
+        "EOM-R-200004@1": [],
+        "EOM-R-200005@1": [],
+        "EOM-R-200006@1": [],
+        "EOM-R-200007@1": [],
+        "EOM-R-200008@1": [],
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-200014@1": [
+          "conversion"
+        ],
+        "EOM-R-200015@1": [
+          "thermal"
+        ],
+        "EOM-R-300001@1": [
+          "analog"
+        ],
+        "EOM-R-300002@1": [
+          "analog"
+        ],
+        "EOM-R-300003@1": [
+          "analog"
+        ],
+        "EOM-R-300004@1": [
+          "analog"
+        ],
+        "EOM-R-300010@1": [],
+        "EOM-R-400006@1": [],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400008@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [
+          "charge"
+        ],
+        "EOM-R-400010@1": [
+          "charge",
+          "chemistry",
+          "thermal"
+        ],
+        "EOM-R-400011@1": [
+          "wiring"
+        ],
+        "EOM-R-400012@1": [
+          "conversion"
+        ]
+      }
+    },
+    "compact": {
+      "bytes": 8695,
+      "calls": 1,
+      "critical_missing": [
+        "rail_current",
+        "rail_voltage"
+      ],
+      "missing": [
+        "analog",
+        "conversion",
+        "rail_current",
+        "rail_voltage",
+        "storage"
+      ],
+      "ms": 1.098,
+      "relevance": {
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400008@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [
+          "charge"
+        ],
+        "EOM-R-400010@1": [
+          "charge",
+          "chemistry",
+          "thermal"
+        ],
+        "EOM-R-400011@1": [
+          "wiring"
+        ]
+      }
+    },
+    "original_text_cards": 0
+  },
+  "can_node": {
+    "assisted": {
+      "bytes": 50113,
+      "calls": 40,
+      "category_missing": [],
+      "critical_missing": [],
+      "missing": [
+        "charge",
+        "chemistry",
+        "storage",
+        "wiring"
+      ],
+      "ms": 1.627,
+      "relevance": {
+        "EOM-R-200001@1": [
+          "rail_voltage"
+        ],
+        "EOM-R-200002@1": [
+          "rail_current"
+        ],
+        "EOM-R-200003@1": [],
+        "EOM-R-200004@1": [],
+        "EOM-R-200005@1": [],
+        "EOM-R-200006@1": [],
+        "EOM-R-200007@1": [],
+        "EOM-R-200008@1": [],
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-200014@1": [
+          "conversion"
+        ],
+        "EOM-R-200015@1": [
+          "thermal"
+        ],
+        "EOM-R-300005@1": [
+          "digital"
+        ],
+        "EOM-R-300006@1": [
+          "digital"
+        ],
+        "EOM-R-300007@1": [
+          "digital"
+        ],
+        "EOM-R-300010@1": [],
+        "EOM-R-400003@1": [
+          "communications"
+        ],
+        "EOM-R-400004@1": [
+          "communications"
+        ],
+        "EOM-R-400006@1": [],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400008@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [],
+        "EOM-R-400010@1": [],
+        "EOM-R-400011@1": [],
+        "EOM-R-400012@1": []
+      }
+    },
+    "compact": {
+      "bytes": 12977,
+      "calls": 1,
+      "critical_missing": [
+        "rail_current",
+        "rail_voltage"
+      ],
+      "missing": [
+        "charge",
+        "chemistry",
+        "conversion",
+        "rail_current",
+        "rail_voltage",
+        "storage",
+        "thermal",
+        "wiring"
+      ],
+      "ms": 0.885,
+      "relevance": {
+        "EOM-R-200007@1": [],
+        "EOM-R-200008@1": [],
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-200013@1": [],
+        "EOM-R-300007@1": [
+          "digital"
+        ],
+        "EOM-R-400003@1": [
+          "communications"
+        ],
+        "EOM-R-400004@1": [
+          "communications"
+        ],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400008@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [],
+        "EOM-R-400010@1": []
+      }
+    },
+    "original_text_cards": 0
+  },
+  "motor_aux": {
+    "assisted": {
+      "bytes": 44651,
+      "calls": 36,
+      "category_missing": [],
+      "critical_missing": [],
+      "missing": [
+        "charge",
+        "chemistry",
+        "storage",
+        "wiring"
+      ],
+      "ms": 1.605,
+      "relevance": {
+        "EOM-R-200001@1": [
+          "rail_voltage"
+        ],
+        "EOM-R-200002@1": [
+          "rail_current"
+        ],
+        "EOM-R-200003@1": [],
+        "EOM-R-200004@1": [],
+        "EOM-R-200005@1": [],
+        "EOM-R-200006@1": [],
+        "EOM-R-200007@1": [],
+        "EOM-R-200008@1": [],
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-200014@1": [
+          "conversion"
+        ],
+        "EOM-R-200015@1": [
+          "thermal"
+        ],
+        "EOM-R-300010@1": [],
+        "EOM-R-400001@1": [],
+        "EOM-R-400002@1": [
+          "motor"
+        ],
+        "EOM-R-400006@1": [],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400008@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [],
+        "EOM-R-400010@1": [],
+        "EOM-R-400011@1": [],
+        "EOM-R-400012@1": [
+          "conversion"
+        ]
+      }
+    },
+    "compact": {
+      "bytes": 12678,
+      "calls": 1,
+      "critical_missing": [],
+      "missing": [
+        "charge",
+        "chemistry",
+        "conversion",
+        "storage",
+        "thermal",
+        "wiring"
+      ],
+      "ms": 1.297,
+      "relevance": {
+        "EOM-R-200001@1": [
+          "rail_voltage"
+        ],
+        "EOM-R-200002@1": [
+          "rail_current"
+        ],
+        "EOM-R-200007@1": [],
+        "EOM-R-200008@1": [],
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-400001@1": [],
+        "EOM-R-400002@1": [
+          "motor"
+        ],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400008@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [],
+        "EOM-R-400010@1": []
+      }
+    },
+    "original_text_cards": 0
+  },
+  "protected_can": {
+    "assisted": {
+      "bytes": 62304,
+      "calls": 45,
+      "category_missing": [],
+      "critical_missing": [],
+      "missing": [
+        "charge",
+        "chemistry",
+        "storage",
+        "wiring"
+      ],
+      "ms": 1.255,
+      "relevance": {
+        "EOM-R-200001@1": [
+          "rail_voltage"
+        ],
+        "EOM-R-200002@1": [
+          "rail_current"
+        ],
+        "EOM-R-200003@1": [],
+        "EOM-R-200004@1": [],
+        "EOM-R-200005@1": [],
+        "EOM-R-200006@1": [],
+        "EOM-R-200007@1": [],
+        "EOM-R-200008@1": [],
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-200011@1": [],
+        "EOM-R-200012@1": [],
+        "EOM-R-200013@1": [],
+        "EOM-R-200014@1": [
+          "conversion"
+        ],
+        "EOM-R-200015@1": [
+          "thermal"
+        ],
+        "EOM-R-300005@1": [
+          "digital"
+        ],
+        "EOM-R-300006@1": [
+          "digital"
+        ],
+        "EOM-R-300007@1": [
+          "digital"
+        ],
+        "EOM-R-300010@1": [],
+        "EOM-R-400003@1": [
+          "communications"
+        ],
+        "EOM-R-400004@1": [
+          "communications"
+        ],
+        "EOM-R-400005@1": [
+          "protection"
+        ],
+        "EOM-R-400006@1": [],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400008@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [],
+        "EOM-R-400010@1": [],
+        "EOM-R-400011@1": [],
+        "EOM-R-400012@1": [
+          "conversion"
+        ]
+      }
+    },
+    "compact": {
+      "bytes": 13023,
+      "calls": 1,
+      "critical_missing": [
+        "rail_current",
+        "rail_voltage"
+      ],
+      "missing": [
+        "charge",
+        "chemistry",
+        "conversion",
+        "digital",
+        "rail_current",
+        "rail_voltage",
+        "storage",
+        "thermal",
+        "wiring"
+      ],
+      "ms": 1.901,
+      "relevance": {
+        "EOM-R-200007@1": [],
+        "EOM-R-200008@1": [],
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-200013@1": [],
+        "EOM-R-400003@1": [
+          "communications"
+        ],
+        "EOM-R-400004@1": [
+          "communications"
+        ],
+        "EOM-R-400005@1": [
+          "protection"
+        ],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400008@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [],
+        "EOM-R-400010@1": []
+      }
+    },
+    "original_text_cards": 0
+  },
+  "redundant_supply": {
+    "assisted": {
+      "bytes": 41356,
+      "calls": 28,
+      "category_missing": [],
+      "critical_missing": [],
+      "missing": [
+        "wiring"
+      ],
+      "ms": 0.939,
+      "relevance": {
+        "EOM-R-200001@1": [
+          "rail_voltage"
+        ],
+        "EOM-R-200002@1": [
+          "rail_current"
+        ],
+        "EOM-R-200003@1": [
+          "reverse"
+        ],
+        "EOM-R-200004@1": [
+          "reverse"
+        ],
+        "EOM-R-200005@1": [
+          "reverse"
+        ],
+        "EOM-R-200006@1": [
+          "reverse"
+        ],
+        "EOM-R-200007@1": [],
+        "EOM-R-200008@1": [],
+        "EOM-R-200014@1": [
+          "conversion"
+        ],
+        "EOM-R-200015@1": [
+          "thermal"
+        ],
+        "EOM-R-300005@1": [
+          "digital"
+        ],
+        "EOM-R-300006@1": [
+          "digital"
+        ],
+        "EOM-R-300007@1": [
+          "digital"
+        ],
+        "EOM-R-300010@1": [],
+        "EOM-R-400006@1": [
+          "redundancy"
+        ],
+        "EOM-R-400010@1": [],
+        "EOM-R-400011@1": [],
+        "EOM-R-400012@1": []
+      }
+    },
+    "compact": {
+      "bytes": 11160,
+      "calls": 1,
+      "critical_missing": [
+        "rail_current",
+        "rail_voltage"
+      ],
+      "missing": [
+        "rail_current",
+        "rail_voltage",
+        "thermal",
+        "wiring"
+      ],
+      "ms": 0.962,
+      "relevance": {
+        "EOM-R-200003@1": [
+          "reverse"
+        ],
+        "EOM-R-200004@1": [
+          "reverse"
+        ],
+        "EOM-R-200005@1": [
+          "reverse"
+        ],
+        "EOM-R-200006@1": [
+          "reverse"
+        ],
+        "EOM-R-200007@1": [],
+        "EOM-R-200008@1": [],
+        "EOM-R-200014@1": [
+          "conversion"
+        ],
+        "EOM-R-300002@1": [],
+        "EOM-R-300004@1": [],
+        "EOM-R-300007@1": [
+          "digital"
+        ],
+        "EOM-R-400006@1": [
+          "redundancy"
+        ],
+        "EOM-R-400012@1": []
+      }
+    },
+    "original_text_cards": 0
+  },
+  "stepper_stage": {
+    "assisted": {
+      "bytes": 44651,
+      "calls": 36,
+      "category_missing": [],
+      "critical_missing": [],
+      "missing": [
+        "charge",
+        "chemistry",
+        "storage",
+        "wiring"
+      ],
+      "ms": 1.499,
+      "relevance": {
+        "EOM-R-200001@1": [
+          "rail_voltage"
+        ],
+        "EOM-R-200002@1": [
+          "rail_current"
+        ],
+        "EOM-R-200003@1": [],
+        "EOM-R-200004@1": [],
+        "EOM-R-200005@1": [],
+        "EOM-R-200006@1": [],
+        "EOM-R-200007@1": [],
+        "EOM-R-200008@1": [],
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-200014@1": [
+          "conversion"
+        ],
+        "EOM-R-200015@1": [
+          "thermal"
+        ],
+        "EOM-R-300010@1": [],
+        "EOM-R-400001@1": [
+          "motor"
+        ],
+        "EOM-R-400002@1": [],
+        "EOM-R-400006@1": [],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400008@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [],
+        "EOM-R-400010@1": [],
+        "EOM-R-400011@1": [],
+        "EOM-R-400012@1": []
+      }
+    },
+    "compact": {
+      "bytes": 12454,
+      "calls": 1,
+      "critical_missing": [],
+      "missing": [
+        "charge",
+        "chemistry",
+        "storage",
+        "thermal",
+        "wiring"
+      ],
+      "ms": 0.931,
+      "relevance": {
+        "EOM-R-200001@1": [
+          "rail_voltage"
+        ],
+        "EOM-R-200002@1": [
+          "rail_current"
+        ],
+        "EOM-R-200008@1": [],
+        "EOM-R-200009@1": [
+          "pack_voltage"
+        ],
+        "EOM-R-200010@1": [
+          "discharge"
+        ],
+        "EOM-R-200014@1": [
+          "conversion"
+        ],
+        "EOM-R-400001@1": [
+          "motor"
+        ],
+        "EOM-R-400002@1": [],
+        "EOM-R-400007@1": [
+          "bms"
+        ],
+        "EOM-R-400009@1": [],
+        "EOM-R-400010@1": [],
+        "EOM-R-400012@1": []
+      }
+    },
+    "original_text_cards": 0
+  }
+}

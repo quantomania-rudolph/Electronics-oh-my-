@@ -1,0 +1,17 @@
+design	family	critical	applicability	gold	poison	missing
+logger	conversion	yes	applicable	buck VIN 12.8 V PASS	6.5 V FAIL	UNKNOWN
+logger	storage	yes	applicable	exact pack at stated conditions 30 days PASS	366 days FAIL	missing charge state UNKNOWN
+logger	charge	yes	applicable	exact pack 14.2 V PASS	14.5 V FAIL	unknown enabled charging configuration UNKNOWN
+logger	pack_thermal	yes	applicable	25 C PASS	4 C FAIL	UNKNOWN
+logger	rail_current	yes	applicable	0.06+0.04=0.10 A	0.06+1.00=1.06 A over modeled limit	missing branch UNKNOWN
+logger	wiring	yes	applicable	physical path limit UNKNOWN	wrong connector UNKNOWN	UNKNOWN
+drive	motor_supply	yes	applicable	DRV8256P VM 24 V PASS	49 V FAIL	UNKNOWN
+drive	motor_regulation	yes	applicable	1.32/0.66=2 A nominal; proof UNKNOWN	3.31 V invalid linear domain	missing accuracy UNKNOWN
+drive	rail_power	no	applicable	24*(0.40+0.10)=12 W	24*(0.40+1.10)=36 W	missing branch UNKNOWN
+drive	battery_charge	no	not_applicable	bench feed N/A	N/A	N/A
+can	conversion	yes	applicable	DDR-30G-5 VIN 24 V PASS	37 V FAIL	UNKNOWN
+can	can_vcc	yes	applicable	HGV VCC 5 V PASS	3.3 V FAIL	UNKNOWN
+can	can_vio	yes	applicable	HGV VIO 3.3 V PASS	2.7 V FAIL	UNKNOWN
+can	termination	yes	applicable	endpoint and cable requirements UNKNOWN	wrong endpoint UNKNOWN	UNKNOWN
+can	rail_current	no	applicable	0.05+0.02=0.07 A	0.05+0.24=0.29 A over modeled limit	missing branch UNKNOWN
+can	battery_storage	no	not_applicable	bench feed N/A	N/A	N/A

@@ -1,0 +1,8 @@
+scope	pin	condition	input	expected
+CAN fixture	500001	6 A rating only with exact G-5 at modeled nominal line and derating conditions	0.07 A	PASS with test-only receipt
+CAN fixture	500001	same	6.01 A	FAIL with test-only receipt
+CAN fixture	500001	same	absent explicit binding	UNKNOWN
+CAN fixture	500001	same source claimed but supplied bytes do not match	exact electricity state	UNKNOWN if no authenticated copy exists
+actuator	500073	exact moving axial 12 V variant, authenticated bytes required	200/485/520 N	PASS/PASS/FAIL numeric only
+actuator	500074	exact shaft travel source, no clearance assumption	0.25/0.31 m	PASS/FAIL numeric only
+actuator	500075,500076	frozen cycle conditions	61/244 and 60/200	PASS/FAIL and FAIL/PASS numeric only

@@ -1,0 +1,583 @@
+{
+  "calls": [
+    {
+      "bytes": 2596,
+      "command": "library.py:build",
+      "ms": 2818.744,
+      "status": 0
+    },
+    {
+      "bytes": 13488,
+      "command": "library.py:discover",
+      "ms": 98.742,
+      "status": 0
+    },
+    {
+      "bytes": 10715,
+      "command": "library.py:discover",
+      "ms": 102.496,
+      "status": 0
+    },
+    {
+      "bytes": 10818,
+      "command": "library.py:discover",
+      "ms": 113.442,
+      "status": 0
+    },
+    {
+      "bytes": 7426,
+      "command": "library.py:discover",
+      "ms": 101.035,
+      "status": 0
+    },
+    {
+      "bytes": 11721,
+      "command": "library.py:discover",
+      "ms": 159.596,
+      "status": 0
+    },
+    {
+      "bytes": 7521,
+      "command": "library.py:discover",
+      "ms": 111.75,
+      "status": 0
+    },
+    {
+      "bytes": 19626,
+      "command": "cli.py:run",
+      "ms": 344.73,
+      "status": 1
+    },
+    {
+      "bytes": 19622,
+      "command": "cli.py:run",
+      "ms": 288.938,
+      "status": 1
+    },
+    {
+      "bytes": 19750,
+      "command": "cli.py:run",
+      "ms": 314.034,
+      "status": 1
+    },
+    {
+      "bytes": 2270,
+      "command": "cli.py:run",
+      "ms": 177.79,
+      "status": 1
+    },
+    {
+      "bytes": 16223,
+      "command": "cli.py:run",
+      "ms": 171.347,
+      "status": 1
+    },
+    {
+      "bytes": 16227,
+      "command": "cli.py:run",
+      "ms": 197.865,
+      "status": 1
+    },
+    {
+      "bytes": 16353,
+      "command": "cli.py:run",
+      "ms": 246.995,
+      "status": 1
+    },
+    {
+      "bytes": 2289,
+      "command": "cli.py:run",
+      "ms": 202.698,
+      "status": 1
+    },
+    {
+      "bytes": 19983,
+      "command": "cli.py:run",
+      "ms": 169.099,
+      "status": 1
+    },
+    {
+      "bytes": 19985,
+      "command": "cli.py:run",
+      "ms": 239.496,
+      "status": 1
+    },
+    {
+      "bytes": 20109,
+      "command": "cli.py:run",
+      "ms": 206.518,
+      "status": 1
+    },
+    {
+      "bytes": 2667,
+      "command": "cli.py:run",
+      "ms": 191.104,
+      "status": 1
+    },
+    {
+      "bytes": 19626,
+      "command": "cli.py:run",
+      "ms": 199.097,
+      "status": 1
+    },
+    {
+      "bytes": 4342,
+      "command": "ev2.py:guided-plan",
+      "ms": 1526.346,
+      "status": 0
+    },
+    {
+      "bytes": 4354,
+      "command": "ev2.py:guided-plan",
+      "ms": 1449.778,
+      "status": 0
+    },
+    {
+      "bytes": 29041,
+      "command": "ev2.py:guided-run",
+      "ms": 1521.16,
+      "status": 1
+    },
+    {
+      "bytes": 29041,
+      "command": "ev2.py:guided-run",
+      "ms": 1465.916,
+      "status": 1
+    },
+    {
+      "bytes": 19626,
+      "command": "cli.py:run",
+      "ms": 214.717,
+      "status": 1
+    },
+    {
+      "bytes": 4342,
+      "command": "ev2.py:guided-plan",
+      "ms": 1371.549,
+      "status": 0
+    },
+    {
+      "bytes": 4354,
+      "command": "ev2.py:guided-plan",
+      "ms": 1684.908,
+      "status": 0
+    },
+    {
+      "bytes": 28751,
+      "command": "ev2.py:guided-run",
+      "ms": 1703.332,
+      "status": 1
+    },
+    {
+      "bytes": 28751,
+      "command": "ev2.py:guided-run",
+      "ms": 1733.918,
+      "status": 1
+    },
+    {
+      "bytes": 17704,
+      "command": "ev2.py:guided-export",
+      "ms": 1678.221,
+      "status": 0
+    },
+    {
+      "bytes": 19626,
+      "command": "cli.py:run",
+      "ms": 251.057,
+      "status": 1
+    },
+    {
+      "bytes": 28751,
+      "command": "ev2.py:guided-run",
+      "ms": 1906.223,
+      "status": 1
+    },
+    {
+      "bytes": 10858,
+      "command": "ev2.py:guided-run",
+      "ms": 1770.726,
+      "status": 1
+    },
+    {
+      "bytes": 0,
+      "command": "ev2.py:guided-run",
+      "ms": 1655.616,
+      "status": 2
+    },
+    {
+      "bytes": 19750,
+      "command": "cli.py:run",
+      "ms": 201.194,
+      "status": 1
+    },
+    {
+      "bytes": 4342,
+      "command": "ev2.py:guided-plan",
+      "ms": 1392.168,
+      "status": 0
+    },
+    {
+      "bytes": 4354,
+      "command": "ev2.py:guided-plan",
+      "ms": 1400.55,
+      "status": 0
+    },
+    {
+      "bytes": 29033,
+      "command": "ev2.py:guided-run",
+      "ms": 1388.849,
+      "status": 1
+    },
+    {
+      "bytes": 29033,
+      "command": "ev2.py:guided-run",
+      "ms": 1316.904,
+      "status": 1
+    },
+    {
+      "bytes": 19626,
+      "command": "cli.py:run",
+      "ms": 186.341,
+      "status": 1
+    },
+    {
+      "bytes": 4342,
+      "command": "ev2.py:guided-plan",
+      "ms": 1387.368,
+      "status": 0
+    },
+    {
+      "bytes": 4354,
+      "command": "ev2.py:guided-plan",
+      "ms": 1328.721,
+      "status": 0
+    },
+    {
+      "bytes": 28164,
+      "command": "ev2.py:guided-run",
+      "ms": 1370.25,
+      "status": 1
+    },
+    {
+      "bytes": 28164,
+      "command": "ev2.py:guided-run",
+      "ms": 1170.898,
+      "status": 1
+    },
+    {
+      "bytes": 19626,
+      "command": "cli.py:run",
+      "ms": 166.107,
+      "status": 1
+    },
+    {
+      "bytes": 4342,
+      "command": "ev2.py:guided-plan",
+      "ms": 1678.882,
+      "status": 0
+    },
+    {
+      "bytes": 4354,
+      "command": "ev2.py:guided-plan",
+      "ms": 1369.439,
+      "status": 0
+    },
+    {
+      "bytes": 28217,
+      "command": "ev2.py:guided-run",
+      "ms": 1342.543,
+      "status": 1
+    },
+    {
+      "bytes": 28217,
+      "command": "ev2.py:guided-run",
+      "ms": 1391.637,
+      "status": 1
+    }
+  ],
+  "discovery": {
+    "can": {
+      "named": {
+        "EOM-R-200001@1": "Forward rail voltage fits the sink intersection",
+        "EOM-R-200002@1": "Forward rail current fits the source envelope",
+        "EOM-R-200014@1": "Regulator output fits its requested voltage window",
+        "EOM-R-400003@1": "TCAN1051HGV VCC supply window",
+        "EOM-R-400004@1": "TCAN1051HGV VIO supply window",
+        "EOM-R-400012@1": "R-78E5.0-0.5 exact 5 V regulator input window",
+        "EOM-R-500001@1": "DDR-30G-5: continuous output current",
+        "EOM-R-500050@1": "Pololu-4039: PWM command frequency ceiling",
+        "EOM-R-500071@1": "Thomson HD24-B017: DC supply terminal range"
+      },
+      "text": [
+        "EOM-R-400003@1",
+        "EOM-R-200007@1",
+        "EOM-R-400004@1",
+        "EOM-R-200008@1",
+        "EOM-R-200013@1",
+        "EOM-R-500050@1",
+        "EOM-R-500056@1",
+        "EOM-R-500058@1",
+        "EOM-R-300005@1",
+        "EOM-R-300006@1",
+        "EOM-R-500063@1",
+        "EOM-R-300007@1"
+      ]
+    },
+    "drive": {
+      "named": {
+        "EOM-R-200001@1": "Forward rail voltage fits the sink intersection",
+        "EOM-R-200002@1": "Forward rail current fits the source envelope",
+        "EOM-R-300010@1": "series resistor dissipation containment",
+        "EOM-R-400001@1": "STSPIN820 motor driver VS operating window",
+        "EOM-R-400002@1": "MC33926 motor driver steady-state VPWR",
+        "EOM-R-400016@1": "DRV8256P VREF linear current-regulation domain",
+        "EOM-R-500069@1": "Thomson HD24-B017: full-load duty at 25 C",
+        "EOM-R-500071@1": "Thomson HD24-B017: DC supply terminal range",
+        "EOM-R-500072@1": "Thomson HD24-B017: ambient operating range"
+      },
+      "text": [
+        "EOM-R-400001@1",
+        "EOM-R-200001@1",
+        "EOM-R-400002@1",
+        "EOM-R-200002@1",
+        "EOM-R-400016@1",
+        "EOM-R-500048@1",
+        "EOM-R-500052@1",
+        "EOM-R-500054@1",
+        "EOM-R-500049@1",
+        "EOM-R-500053@1",
+        "EOM-R-500055@1",
+        "EOM-R-500057@1"
+      ]
+    },
+    "logger": {
+      "named": {
+        "EOM-R-200001@1": "Forward rail voltage fits the sink intersection",
+        "EOM-R-200002@1": "Forward rail current fits the source envelope",
+        "EOM-R-200014@1": "Regulator output fits its requested voltage window",
+        "EOM-R-400009@1": "BQ25798 configured charge target vs P42A V3 per-cell profile",
+        "EOM-R-400010@1": "P42A V3 lithium-ion cell charge temperature",
+        "EOM-R-400011@1": "Molex Mini-Fit Jr BMI connector current ceiling under table conditions",
+        "EOM-R-400012@1": "R-78E5.0-0.5 exact 5 V regulator input window",
+        "EOM-R-400013@1": "Victron LFP-Smart 12.8 V 100 Ah storage duration",
+        "EOM-R-400014@1": "Victron LFP-Smart 12.8 V 100 Ah configured pack-terminal charge voltage",
+        "EOM-R-400015@1": "Victron LFP-Smart 12.8 V 100 Ah charging temperature",
+        "EOM-R-500040@1": "DRC-100B: charge-channel current ceiling",
+        "EOM-R-500071@1": "Thomson HD24-B017: DC supply terminal range"
+      },
+      "text": [
+        "EOM-R-200009@1",
+        "EOM-R-400013@1",
+        "EOM-R-200007@1",
+        "EOM-R-400011@1",
+        "EOM-R-200010@1",
+        "EOM-R-200008@1",
+        "EOM-R-400010@1",
+        "EOM-R-400014@1",
+        "EOM-R-400009@1",
+        "EOM-R-400015@1",
+        "EOM-R-500040@1",
+        "EOM-R-500065@1"
+      ]
+    }
+  },
+  "guided": {
+    "logger": {
+      "gold": {
+        "bound_state": "bound",
+        "outcome": "PASS",
+        "reason": "INCLUSION_PROVED"
+      },
+      "missing": {
+        "bound_state": "missing",
+        "outcome": "UNKNOWN",
+        "reason": "rule_binding_unresolved"
+      },
+      "poison": {
+        "bound_state": "bound",
+        "outcome": "FAIL",
+        "reason": "VIOLATION_PROVED"
+      },
+      "shipped": {
+        "bound_state": "bound",
+        "outcome": "UNKNOWN",
+        "reason": "record_candidate"
+      },
+      "stale-census-receipt": {
+        "exit": 2,
+        "outcome": "REJECTED"
+      },
+      "stale-lineage": {
+        "bound_state": "missing",
+        "outcome": "UNKNOWN",
+        "reason": "rule_binding_unresolved"
+      },
+      "tampered-catalog-copy-with-authentic-B6-copy": {
+        "outcome": "PASS",
+        "reason": "INCLUSION_PROVED"
+      },
+      "tampered-source": {
+        "outcome": "UNKNOWN",
+        "reason": "record_source_unverified"
+      }
+    }
+  },
+  "native": {
+    "can": {
+      "gold": {
+        "current": [
+          "7/100",
+          "7/100"
+        ],
+        "independent_budget": "within",
+        "native_checks": {
+          "r0.l0": "PASS"
+        },
+        "power": [
+          "7/20",
+          "7/20"
+        ],
+        "upstream": "blocked"
+      },
+      "missing-pdf": {
+        "current": null,
+        "native_checks": {},
+        "power": null,
+        "upstream": "blocked"
+      },
+      "rail-poison": {
+        "current": [
+          "29/100",
+          "29/100"
+        ],
+        "independent_budget": "over",
+        "native_checks": {
+          "r0.l0": "PASS"
+        },
+        "power": [
+          "29/20",
+          "29/20"
+        ],
+        "upstream": "blocked"
+      },
+      "supply-poison": {
+        "current": [
+          "7/100",
+          "7/100"
+        ],
+        "native_checks": {
+          "r0.l0": "FAIL"
+        },
+        "power": [
+          "7/20",
+          "7/20"
+        ],
+        "upstream": "blocked"
+      }
+    },
+    "drive": {
+      "gold": {
+        "current": [
+          "1/2",
+          "1/2"
+        ],
+        "independent_budget": "within",
+        "native_checks": {
+          "r0.l0": "PASS"
+        },
+        "power": [
+          "12",
+          "12"
+        ],
+        "upstream": "blocked"
+      },
+      "missing-pdf": {
+        "current": null,
+        "native_checks": {},
+        "power": null,
+        "upstream": "blocked"
+      },
+      "rail-poison": {
+        "current": [
+          "3/2",
+          "3/2"
+        ],
+        "independent_budget": "over",
+        "native_checks": {
+          "r0.l0": "PASS"
+        },
+        "power": [
+          "36",
+          "36"
+        ],
+        "upstream": "blocked"
+      },
+      "supply-poison": {
+        "current": [
+          "1/2",
+          "1/2"
+        ],
+        "native_checks": {
+          "r0.l0": "FAIL"
+        },
+        "power": [
+          "49/2",
+          "49/2"
+        ],
+        "upstream": "blocked"
+      }
+    },
+    "logger": {
+      "gold": {
+        "current": [
+          "1/10",
+          "1/10"
+        ],
+        "independent_budget": "within",
+        "native_checks": {
+          "r0.l0": "PASS"
+        },
+        "power": [
+          "1/2",
+          "1/2"
+        ],
+        "upstream": "blocked"
+      },
+      "missing-pdf": {
+        "current": null,
+        "native_checks": {},
+        "power": null,
+        "upstream": "blocked"
+      },
+      "rail-poison": {
+        "current": [
+          "53/50",
+          "53/50"
+        ],
+        "independent_budget": "over",
+        "native_checks": {
+          "r0.l0": "PASS"
+        },
+        "power": [
+          "53/10",
+          "53/10"
+        ],
+        "upstream": "blocked"
+      },
+      "supply-poison": {
+        "current": [
+          "1/10",
+          "1/10"
+        ],
+        "native_checks": {
+          "r0.l0": "FAIL"
+        },
+        "power": [
+          "1/2",
+          "1/2"
+        ],
+        "upstream": "blocked"
+      }
+    }
+  }
+}

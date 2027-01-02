@@ -1,0 +1,107 @@
+{
+  "ddr30": {
+    "status": "exact",
+    "observed": "7f88cbe504a9688ead8c239941de58c8f1fde0b930c922461748804b9f615d72",
+    "expected": "7f88cbe504a9688ead8c239941de58c8f1fde0b930c922461748804b9f615d72"
+  },
+  "rdn": {
+    "status": "exact",
+    "observed": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439",
+    "expected": "5704b0cf523461e1028a4825f9f4bfd447753a32a286d1fe077f8d84d4aa3439"
+  },
+  "recom": {
+    "status": "exact",
+    "observed": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
+    "expected": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96"
+  },
+  "victron": {
+    "status": "exact",
+    "observed": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0",
+    "expected": "190a3d6b0f28bc063e7786e70841997513949bd2e8d8cecbaf8ba7895fe5e2d0"
+  },
+  "connector": {
+    "status": "exact",
+    "observed": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0",
+    "expected": "67b4148b048ebe90302793282b1455bde684dae747e1fa2230b0f8f9898b8ad0"
+  },
+  "HDR-60": {
+    "status": "exact",
+    "observed": "4af7626ce92441bb4806c4d3c47eef0345d1cc45091523ecca1cb70fae6ad80d",
+    "expected": "4af7626ce92441bb4806c4d3c47eef0345d1cc45091523ecca1cb70fae6ad80d"
+  },
+  "NDR-120": {
+    "status": "exact",
+    "observed": "103ea34704a3aaccc51e81256375222cee50f178f930ec624a969d36c3e65500",
+    "expected": "103ea34704a3aaccc51e81256375222cee50f178f930ec624a969d36c3e65500"
+  },
+  "DDR-60": {
+    "status": "exact",
+    "observed": "43a4971b4985df29cc2a55a310a604b2b6edb9c91d762ff7f0d76be66b1d617c",
+    "expected": "43a4971b4985df29cc2a55a310a604b2b6edb9c91d762ff7f0d76be66b1d617c"
+  },
+  "DDR-120": {
+    "status": "exact",
+    "observed": "0d9b59264c0c5cbae8101d60b858e9169814921c71c067b450c312b670180327",
+    "expected": "0d9b59264c0c5cbae8101d60b858e9169814921c71c067b450c312b670180327"
+  },
+  "RSD-60": {
+    "status": "exact",
+    "observed": "0255ea8800b54bd52e46a29414dcba0501dae1326d1d306a2aba04bf817441c6",
+    "expected": "0255ea8800b54bd52e46a29414dcba0501dae1326d1d306a2aba04bf817441c6"
+  },
+  "DRC-100": {
+    "status": "exact",
+    "observed": "ff51309960dfbb2efc9d348905ccb40a592de1bf97ac391377b2616c364f05f1",
+    "expected": "ff51309960dfbb2efc9d348905ccb40a592de1bf97ac391377b2616c364f05f1"
+  },
+  "NPB-120": {
+    "status": "exact",
+    "observed": "384963e5972a3cded15f1e7dc7390c1ceaeae1b582f8afb19dbe07ab1a588342",
+    "expected": "384963e5972a3cded15f1e7dc7390c1ceaeae1b582f8afb19dbe07ab1a588342"
+  },
+  "4039": {
+    "status": "mismatch",
+    "observed": "cddecfa8228f1177abebb717e7eaa7c322936d92ac57c085a6322c4553fcfa87",
+    "expected": "aa57db14634166573041b0b33a169a4f72c7ff3303fdc5dece4a0165a63ffc3b"
+  },
+  "2878": {
+    "status": "mismatch",
+    "observed": "4c288e10cdd13133dcd3a5c830073329e88ebee7831d038e037e61c45fb439a4",
+    "expected": "dc38121087de7d9a2c524b5abf34190753e2273c08e3baec5103cd55dc940fbb"
+  },
+  "1212": {
+    "status": "mismatch",
+    "observed": "4456adc0fc826283eefc95f1347ec98487cfc17907c43b650d39754640ab80e5",
+    "expected": "371765c8c7e1d16a2dcffe50f3ffea969716a77decdcb03b30890cb1be294d81"
+  },
+  "2991": {
+    "status": "mismatch",
+    "observed": "7edff3886e3b688b55e72257838321fd7e61a8a9cd3d24764cc97f89b945ef13",
+    "expected": "ac7ba79e640ad6b34010549e860d4437fecddab744c3aa45dad3dc0aa32872da"
+  },
+  "2851": {
+    "status": "mismatch",
+    "observed": "f91144f1cdfd7ddf7e1a9f9589be6c9640e8492281731bfe102d0bc7f7ae0cfc",
+    "expected": "dc697e8e287ac4d35610e69c872c3b0ccd872bc2528d9a51c3b0031341e4e8fa"
+  },
+  "3784": {
+    "status": "mismatch",
+    "observed": "a3c143b15ce99808f074cd22150cd820e5842ed756466d9fbfff70204637f1f1",
+    "expected": "71403780ccc98e22cc4b744106eaf85059a7c13b42fb8b9a37b1cb58e4005f9e"
+  },
+  "xm430": {
+    "status": "exact",
+    "observed": "38038f5b32cbbb7e3c26570658855986be33589b06eb6d15e6259db338caafd3",
+    "expected": "38038f5b32cbbb7e3c26570658855986be33589b06eb6d15e6259db338caafd3"
+  },
+  "hd": {
+    "status": "exact",
+    "observed": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a",
+    "expected": "7790d35439c8ddd64419048ab443f46b1bf1139dfe4b962068ba645d000c346a"
+  },
+  "2312": {
+    "status": "mismatch",
+    "observed": "e5adcb68a603bdff9ff37d0f7643d4d0e289a8b40ebbc735ce80209187d3a477",
+    "expected": "1b60322cb32716814391d481e76eae141e5f20dec27380004506785f1eb5e6c3"
+  }
+}

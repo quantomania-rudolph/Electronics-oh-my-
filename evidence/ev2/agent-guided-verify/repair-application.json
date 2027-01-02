@@ -1,0 +1,91 @@
+{
+  "numeric": 48,
+  "coverage": {
+    "export": {
+      "authentic": 0,
+      "absent": 2,
+      "altered": 2,
+      "missing-receipt": 2,
+      "stale-receipt": 2,
+      "inventory-removed": 2
+    },
+    "hidden_after_fresh_review": true,
+    "hidden_report_status": "blocked"
+  },
+  "st": {
+    "gold": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "poison": {
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "missing": {
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    }
+  },
+  "nxp": {
+    "gold": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "poison": {
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "missing": {
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    }
+  },
+  "can": {
+    "gold": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "poison": {
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "missing": {
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    }
+  },
+  "logger": {
+    "shipped": {
+      "outcome": "UNKNOWN",
+      "reason": "record_candidate"
+    },
+    "adverse": {
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "lower": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "gold": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "upper": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "over": {
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "wrong-variant": {
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    },
+    "missing": {
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    }
+  }
+}

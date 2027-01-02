@@ -1,0 +1,76 @@
+{
+  "500048": {
+    "24": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "49": {
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "None": {
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    }
+  },
+  "500073": {
+    "200": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "485": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "520": {
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "None": {
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    }
+  },
+  "500074": {
+    "0.25": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "0.31": {
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "None": {
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    }
+  },
+  "500075": {
+    "0.25": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "0.3": {
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "None": {
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    }
+  },
+  "500076": {
+    "60": {
+      "outcome": "PASS",
+      "reason": "INCLUSION_PROVED"
+    },
+    "61": {
+      "outcome": "FAIL",
+      "reason": "VIOLATION_PROVED"
+    },
+    "None": {
+      "outcome": "UNKNOWN",
+      "reason": "rule_binding_unresolved"
+    }
+  }
+}

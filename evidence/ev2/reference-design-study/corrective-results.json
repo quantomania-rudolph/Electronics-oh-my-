@@ -1,0 +1,93 @@
+{
+  "duty": {
+    "45/240": {
+      "combined": "PASS",
+      "continuous": "PASS",
+      "ratio": "PASS"
+    },
+    "60/200": {
+      "combined": "FAIL",
+      "continuous": "PASS",
+      "ratio": "FAIL"
+    },
+    "60/240": {
+      "combined": "PASS",
+      "continuous": "PASS",
+      "ratio": "PASS"
+    },
+    "60/None": {
+      "combined": "UNKNOWN",
+      "continuous": "PASS",
+      "ratio": "UNKNOWN"
+    },
+    "61/244": {
+      "combined": "FAIL",
+      "continuous": "FAIL",
+      "ratio": "PASS"
+    },
+    "70/240": {
+      "combined": "FAIL",
+      "continuous": "FAIL",
+      "ratio": "FAIL"
+    }
+  },
+  "force": {
+    "absent-overlay-trust": {
+      "design_ceiling_arithmetic": "within",
+      "force": "200",
+      "native_force": "UNKNOWN",
+      "reason": "guard_unknown:geometry",
+      "supplier": "UNKNOWN"
+    },
+    "gold": {
+      "design_ceiling_arithmetic": "within",
+      "force": "200",
+      "native_force": "UNKNOWN",
+      "reason": "INCLUSION_PROVED",
+      "supplier": "PASS"
+    },
+    "no-source": {
+      "design_ceiling_arithmetic": "unavailable",
+      "force": null,
+      "native_force": "unavailable",
+      "reason": "record_source_unverified",
+      "supplier": "UNKNOWN"
+    },
+    "poison": {
+      "design_ceiling_arithmetic": "over",
+      "force": "520",
+      "native_force": "UNKNOWN",
+      "reason": "VIOLATION_PROVED",
+      "supplier": "FAIL"
+    },
+    "split": {
+      "design_ceiling_arithmetic": "over",
+      "force": "485",
+      "native_force": "UNKNOWN",
+      "reason": "INCLUSION_PROVED",
+      "supplier": "PASS"
+    },
+    "stale-lineage": {
+      "design_ceiling_arithmetic": "within",
+      "force": "300",
+      "native_force": "UNKNOWN",
+      "reason": "rule_binding_unresolved",
+      "supplier": "UNKNOWN"
+    },
+    "wrong-linkage": {
+      "design_ceiling_arithmetic": "within",
+      "force": "200",
+      "native_force": "UNKNOWN",
+      "reason": "rule_binding_unresolved",
+      "supplier": "UNKNOWN"
+    },
+    "wrong-role": {
+      "design_ceiling_arithmetic": "within",
+      "force": "200",
+      "native_force": "UNKNOWN",
+      "reason": "rule_binding_unresolved",
+      "supplier": "UNKNOWN"
+    }
+  },
+  "native_cli_calls": 14
+}

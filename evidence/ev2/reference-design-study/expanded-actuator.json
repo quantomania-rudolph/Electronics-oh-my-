@@ -1,0 +1,115 @@
+{
+  "calls": [
+    {
+      "bytes": 2596,
+      "command": "library.py:build",
+      "ms": 2763.768,
+      "status": 0
+    },
+    {
+      "bytes": 11925,
+      "command": "library.py:discover",
+      "ms": 65.105,
+      "status": 0
+    },
+    {
+      "bytes": 21372,
+      "command": "cli.py:run",
+      "ms": 277.52,
+      "status": 1
+    },
+    {
+      "bytes": 21372,
+      "command": "cli.py:run",
+      "ms": 367.183,
+      "status": 1
+    },
+    {
+      "bytes": 21618,
+      "command": "cli.py:run",
+      "ms": 311.402,
+      "status": 1
+    },
+    {
+      "bytes": 21618,
+      "command": "cli.py:run",
+      "ms": 392.079,
+      "status": 1
+    },
+    {
+      "bytes": 2297,
+      "command": "cli.py:run",
+      "ms": 277.414,
+      "status": 1
+    },
+    {
+      "bytes": 2297,
+      "command": "cli.py:run",
+      "ms": 242.601,
+      "status": 1
+    }
+  ],
+  "cards": [
+    "EOM-R-500066@1",
+    "EOM-R-400001@1",
+    "EOM-R-500067@1",
+    "EOM-R-400002@1",
+    "EOM-R-500068@1",
+    "EOM-R-400016@1",
+    "EOM-R-500070@1",
+    "EOM-R-500073@1",
+    "EOM-R-500075@1",
+    "EOM-R-500074@1",
+    "EOM-R-500076@1",
+    "EOM-R-500069@1"
+  ],
+  "gold": {
+    "checks": {
+      "duty": {
+        "diagnostic": "INCLUSION_PROVED",
+        "status": "PASS"
+      },
+      "force": {
+        "diagnostic": "UNREVIEWED_DEMAND",
+        "exploratory_comparison": "INCLUSION_PROVED",
+        "status": "UNKNOWN"
+      },
+      "travel": {
+        "diagnostic": "INCLUSION_PROVED",
+        "status": "PASS"
+      }
+    },
+    "force": [
+      "200",
+      "200"
+    ],
+    "status": "blocked"
+  },
+  "missing": {
+    "checks": {},
+    "force": null,
+    "status": "blocked"
+  },
+  "poison": {
+    "checks": {
+      "duty": {
+        "diagnostic": "VIOLATION_PROVED",
+        "status": "FAIL"
+      },
+      "force": {
+        "diagnostic": "UNREVIEWED_DEMAND",
+        "exploratory_comparison": "VIOLATION_PROVED",
+        "status": "UNKNOWN"
+      },
+      "travel": {
+        "diagnostic": "VIOLATION_PROVED",
+        "status": "FAIL"
+      }
+    },
+    "force": [
+      "520",
+      "520"
+    ],
+    "status": "blocked"
+  }
+}
