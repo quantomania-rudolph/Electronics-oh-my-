@@ -1,0 +1,154 @@
+{
+  "dependencies": [
+    {
+      "bindings": {
+        "a": {
+          "concept": "EOM-Q-520031@1",
+          "conditions": {
+            "scope_basis": "vertical equilibrium with independently reviewed opposite support reaction"
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "a"
+        },
+        "b": {
+          "concept": "EOM-Q-520032@1",
+          "conditions": {
+            "scope_basis": "vertical equilibrium with independently reviewed opposite support reaction"
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "b"
+        }
+      },
+      "definition": "mech_a_relation_3@1",
+      "operator": "difference",
+      "outputs": {
+        "out": {
+          "concept": "EOM-Q-520033@1",
+          "conditions": {
+            "scope_basis": "vertical equilibrium with independently reviewed opposite support reaction"
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "out"
+        }
+      },
+      "pin": "EOM-D-520003@1",
+      "rationale": "Given total downward load and externally reviewed upward opposite reaction, compute complement. A negative signed output flags possible contact loss; check unilateral support separately.",
+      "review": {
+        "reason": "Scenario, incidence, signs and supplied inputs require review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "relation"
+      },
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Center of Gravity of a Car",
+          "method": "manual",
+          "native_id": "mech-a-3",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        }
+      ],
+      "title": "Vertical reaction from reviewed complement load"
+    },
+    {
+      "bindings": {
+        "force": {
+          "concept": "EOM-Q-520121@1",
+          "conditions": {
+            "scope_basis": "fixed pose and positive independently reviewed force gain under static moment balance"
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "force"
+        },
+        "ratio": {
+          "concept": "EOM-Q-520122@1",
+          "conditions": {
+            "scope_basis": "fixed pose and positive independently reviewed force gain under static moment balance"
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "ratio"
+        }
+      },
+      "definition": "mech_a_relation_12@1",
+      "operator": "fulcrum",
+      "outputs": {
+        "out": {
+          "concept": "EOM-Q-520123@1",
+          "conditions": {
+            "scope_basis": "fixed pose and positive independently reviewed force gain under static moment balance"
+          },
+          "origin": "reviewed_derived",
+          "scope": "relation",
+          "subject_role": "out"
+        }
+      },
+      "pin": "EOM-D-520012@1",
+      "rationale": "Use a separately reviewed load-arm to actuator-arm ratio at the declared pose. No geometry derivation or joint, stroke, or load capacity is implied.",
+      "review": {
+        "reason": "Scenario, incidence, signs and supplied inputs require review.",
+        "state": "candidate"
+      },
+      "selector": {
+        "scope": "relation"
+      },
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces in the Forearm",
+          "method": "manual",
+          "native_id": "mech-a-12",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      ],
+      "title": "Axial actuator force from reviewed positive lever gain"
+    }
+  ],
+  "import": {
+    "adapter": "EOM-A-520001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Center of Gravity of a Car",
+          "method": "manual",
+          "native_id": "mech-a-3",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        },
+        "target": "EOM-D-520003@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces in the Forearm",
+          "method": "manual",
+          "native_id": "mech-a-12",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        },
+        "target": "EOM-D-520012@1"
+      }
+    ]
+  },
+  "library": "dependency",
+  "pack": "EOM-P-520002@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1"
+}

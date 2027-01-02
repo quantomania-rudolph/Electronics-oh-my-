@@ -1,0 +1,2038 @@
+{
+  "concepts": [
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "vertical equilibrium with independently reviewed opposite support reaction"
+        },
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "force",
+      "label": "a",
+      "pin": "EOM-Q-520031@1",
+      "semantic_role": "a",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Center of Gravity of a Car",
+          "method": "manual",
+          "native_id": "mech-a-3:a",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        }
+      ],
+      "unit": "N"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "vertical equilibrium with independently reviewed opposite support reaction"
+        },
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "force",
+      "label": "b",
+      "pin": "EOM-Q-520032@1",
+      "semantic_role": "b",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Center of Gravity of a Car",
+          "method": "manual",
+          "native_id": "mech-a-3:b",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        }
+      ],
+      "unit": "N"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "vertical equilibrium with independently reviewed opposite support reaction"
+        },
+        "kind": "signed",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "force",
+      "label": "out",
+      "pin": "EOM-Q-520033@1",
+      "semantic_role": "out",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Center of Gravity of a Car",
+          "method": "manual",
+          "native_id": "mech-a-3:out",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        }
+      ],
+      "unit": "N"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "fixed pose and positive independently reviewed force gain under static moment balance"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "force",
+      "label": "force",
+      "pin": "EOM-Q-520121@1",
+      "semantic_role": "force",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces in the Forearm",
+          "method": "manual",
+          "native_id": "mech-a-12:force",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      ],
+      "unit": "N"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "fixed pose and positive independently reviewed force gain under static moment balance"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "dimensionless",
+      "label": "ratio",
+      "pin": "EOM-Q-520122@1",
+      "semantic_role": "ratio",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces in the Forearm",
+          "method": "manual",
+          "native_id": "mech-a-12:ratio",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      ],
+      "unit": "1"
+    },
+    {
+      "aliases": [],
+      "context": {
+        "conditions": {
+          "scope_basis": "fixed pose and positive independently reviewed force gain under static moment balance"
+        },
+        "kind": "absolute",
+        "rating": "model_derived",
+        "time_basis": "steady_state"
+      },
+      "dimension": "force",
+      "label": "out",
+      "pin": "EOM-Q-520123@1",
+      "semantic_role": "out",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces in the Forearm",
+          "method": "manual",
+          "native_id": "mech-a-12:out",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      ],
+      "unit": "N"
+    }
+  ],
+  "import": {
+    "adapter": "EOM-A-520001@1",
+    "revision": "1",
+    "trace": [
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "First Equilibrium Condition",
+          "method": "manual",
+          "native_id": "mech-a-1",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        },
+        "target": "EOM-T-520001@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Second Equilibrium Condition",
+          "method": "manual",
+          "native_id": "mech-a-2",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        },
+        "target": "EOM-T-520002@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A Breaking Tension",
+          "method": "manual",
+          "native_id": "mech-a-4",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        },
+        "target": "EOM-T-520004@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "The Torque Balance",
+          "method": "manual",
+          "native_id": "mech-a-5",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        },
+        "target": "EOM-T-520005@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A Ladder Resting Against a Wall",
+          "method": "manual",
+          "native_id": "mech-a-6",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        },
+        "target": "EOM-T-520006@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces on Door Hinges",
+          "method": "manual",
+          "native_id": "mech-a-7",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        },
+        "target": "EOM-T-520007@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Defining Torque",
+          "method": "manual",
+          "native_id": "mech-a-8",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "b53e6629e50da4e36ba9c8abaff8f29cf7770b624b725f053f11fad10df990c5",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque"
+        },
+        "target": "EOM-T-520008@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Calculating Net Torque",
+          "method": "manual",
+          "native_id": "mech-a-9",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "b53e6629e50da4e36ba9c8abaff8f29cf7770b624b725f053f11fad10df990c5",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque"
+        },
+        "target": "EOM-T-520009@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Center of Mass of Continuous Objects",
+          "method": "manual",
+          "native_id": "mech-a-10",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "13d4ca765ae8876322cb1af5ea12fcecb6d23c38aff2d4af7212e9fc7e173a7f",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass"
+        },
+        "target": "EOM-T-520010@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Calculating the Center of Mass",
+          "method": "manual",
+          "native_id": "mech-a-11",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "13d4ca765ae8876322cb1af5ea12fcecb6d23c38aff2d4af7212e9fc7e173a7f",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass"
+        },
+        "target": "EOM-T-520011@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces in the Forearm",
+          "method": "manual",
+          "native_id": "mech-a-13",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        },
+        "target": "EOM-T-520013@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Rolling Motion without Slipping",
+          "method": "manual",
+          "native_id": "mech-a-14",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "21745a42cb70faee39c71e272520183dee70367bbad81f68ea064e6fac89c13b",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion"
+        },
+        "target": "EOM-T-520014@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Defining Torque",
+          "method": "manual",
+          "native_id": "mech-a-15",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "b53e6629e50da4e36ba9c8abaff8f29cf7770b624b725f053f11fad10df990c5",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque"
+        },
+        "target": "EOM-T-520015@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Tensile or Compressive Stress",
+          "method": "manual",
+          "native_id": "mech-a-16",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        },
+        "target": "EOM-T-520016@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Stretching a Rod",
+          "method": "manual",
+          "native_id": "mech-a-17",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        },
+        "target": "EOM-T-520017@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Shear Stress, Strain, and Modulus",
+          "method": "manual",
+          "native_id": "mech-a-18",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        },
+        "target": "EOM-T-520018@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Shear Stress, Strain, and Modulus",
+          "method": "manual",
+          "native_id": "mech-a-19",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        },
+        "target": "EOM-T-520019@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Tensile or Compressive Stress",
+          "method": "manual",
+          "native_id": "mech-a-20",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        },
+        "target": "EOM-T-520020@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Moment of Inertia",
+          "method": "manual",
+          "native_id": "mech-a-21",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "0bb104f8408c9bcccba9eb63cd70ec711085c822e8324a27611c619caad37be2",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+        },
+        "target": "EOM-T-520021@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Parallel-Axis Theorem",
+          "method": "manual",
+          "native_id": "mech-a-22",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        },
+        "target": "EOM-T-520022@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "compound objects",
+          "method": "manual",
+          "native_id": "mech-a-23",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        },
+        "target": "EOM-T-520023@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A uniform thin disk about an axis through the center",
+          "method": "manual",
+          "native_id": "mech-a-24",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        },
+        "target": "EOM-T-520024@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A uniform thin rod with an axis through the center",
+          "method": "manual",
+          "native_id": "mech-a-25",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        },
+        "target": "EOM-T-520025@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Applying the Rotational Dynamics Equation",
+          "method": "manual",
+          "native_id": "mech-a-26",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "3d236eadc00ea5d904a123c0fb269fdc00190946451e80f63487f98a06619109",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-7-newtons-second-law-for-rotation"
+        },
+        "target": "EOM-T-520026@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Rotational Kinetic Energy",
+          "method": "manual",
+          "native_id": "mech-a-27",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "0bb104f8408c9bcccba9eb63cd70ec711085c822e8324a27611c619caad37be2",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+        },
+        "target": "EOM-T-520027@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Work for Rotational Motion",
+          "method": "manual",
+          "native_id": "mech-a-28",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "14666f42958842c6b744ae9963cfb7209fd9d490d4bda475e31186086765bfd6",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion"
+        },
+        "target": "EOM-T-520028@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Power for Rotational Motion",
+          "method": "manual",
+          "native_id": "mech-a-29",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "14666f42958842c6b744ae9963cfb7209fd9d490d4bda475e31186086765bfd6",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion"
+        },
+        "target": "EOM-T-520029@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Magnitude of Static Friction",
+          "method": "manual",
+          "native_id": "mech-a-30",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "df653a8526129923ac50036eaf8f3d051e90b36b078a791a834c4b38652298b3",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+        },
+        "target": "EOM-T-520030@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Magnitude of Kinetic Friction",
+          "method": "manual",
+          "native_id": "mech-a-31",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "df653a8526129923ac50036eaf8f3d051e90b36b078a791a834c4b38652298b3",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+        },
+        "target": "EOM-T-520031@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Work Done by Forces that Vary",
+          "method": "manual",
+          "native_id": "mech-a-32",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "086469c415cd54323f58510fbc6f2b19e4923fc6770f2cf44f7e6499509013d9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work"
+        },
+        "target": "EOM-T-520032@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Conservation of Mechanical Energy in Rolling Motion",
+          "method": "manual",
+          "native_id": "mech-a-33",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "21745a42cb70faee39c71e272520183dee70367bbad81f68ea064e6fac89c13b",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion"
+        },
+        "target": "EOM-T-520033@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 22, Basic rating life",
+          "method": "manual",
+          "native_id": "mech-a-34",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        },
+        "target": "EOM-T-520034@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 22, hours for bearings that run at a constant speed",
+          "method": "manual",
+          "native_id": "mech-a-35",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        },
+        "target": "EOM-T-520035@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 23, Correction of Basic Rating Life",
+          "method": "manual",
+          "native_id": "mech-a-36",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        },
+        "target": "EOM-T-520036@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 177, Dynamic Equivalent Load",
+          "method": "manual",
+          "native_id": "mech-a-37",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        },
+        "target": "EOM-T-520037@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 177, Static Equivalent Load",
+          "method": "manual",
+          "native_id": "mech-a-38",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        },
+        "target": "EOM-T-520038@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 177, Abutment and Fillet Dimensions",
+          "method": "manual",
+          "native_id": "mech-a-39",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        },
+        "target": "EOM-T-520039@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Center of Gravity of a Car",
+          "method": "manual",
+          "native_id": "mech-a-3:a",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        },
+        "target": "EOM-Q-520031@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Center of Gravity of a Car",
+          "method": "manual",
+          "native_id": "mech-a-3:b",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        },
+        "target": "EOM-Q-520032@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Center of Gravity of a Car",
+          "method": "manual",
+          "native_id": "mech-a-3:out",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        },
+        "target": "EOM-Q-520033@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces in the Forearm",
+          "method": "manual",
+          "native_id": "mech-a-12:force",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        },
+        "target": "EOM-Q-520121@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces in the Forearm",
+          "method": "manual",
+          "native_id": "mech-a-12:ratio",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        },
+        "target": "EOM-Q-520122@1"
+      },
+      {
+        "decision": "accepted",
+        "reason": "Catalog discovery only; execution admission is separate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces in the Forearm",
+          "method": "manual",
+          "native_id": "mech-a-12:out",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        },
+        "target": "EOM-Q-520123@1"
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Resolve external forces in a common frame; zero resultant requires static equilibrium and a complete free-body inventory.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "First Equilibrium Condition",
+          "method": "manual",
+          "native_id": "mech-a-1:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Balance signed external moments about one declared point; include applied couples.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Second Equilibrium Condition",
+          "method": "manual",
+          "native_id": "mech-a-2:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Solve cable tensions from the attachment angles and external load; a cable cannot carry compression.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A Breaking Tension",
+          "method": "manual",
+          "native_id": "mech-a-4:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Represent weight using the center of gravity under uniform gravity; include beam self-weight separately from payload.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "The Torque Balance",
+          "method": "manual",
+          "native_id": "mech-a-5:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Resolve simultaneous support reactions with declared contact normals, friction basis, and load placement.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A Ladder Resting Against a Wall",
+          "method": "manual",
+          "native_id": "mech-a-6:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Calculate lateral hinge-force couple from the applied moment and known hinge spacing; extra hinges may make loads indeterminate.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces on Door Hinges",
+          "method": "manual",
+          "native_id": "mech-a-7:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Torque equals force times perpendicular distance, with signed orientation. An offset measured along the link may differ.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Defining Torque",
+          "method": "manual",
+          "native_id": "mech-a-8:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "b53e6629e50da4e36ba9c8abaff8f29cf7770b624b725f053f11fad10df990c5",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Sum all signed moments about the same axis and at the same operating state.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Calculating Net Torque",
+          "method": "manual",
+          "native_id": "mech-a-9:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "b53e6629e50da4e36ba9c8abaff8f29cf7770b624b725f053f11fad10df990c5",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Integrate mass-weighted position over a specified density distribution; use a common datum.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Center of Mass of Continuous Objects",
+          "method": "manual",
+          "native_id": "mech-a-10:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "13d4ca765ae8876322cb1af5ea12fcecb6d23c38aff2d4af7212e9fc7e173a7f",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Compute mass-weighted positions of installed modules in one frame; include harness and payload where material.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Calculating the Center of Mass",
+          "method": "manual",
+          "native_id": "mech-a-11:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "13d4ca765ae8876322cb1af5ea12fcecb6d23c38aff2d4af7212e9fc7e173a7f",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Resolve joint reaction from actuator and external load vectors after solving moment balance; transmitted joint load differs from actuator force.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces in the Forearm",
+          "method": "manual",
+          "native_id": "mech-a-13:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. At a constant effective radius and no slip, angular displacement produces proportional linear displacement.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Rolling Motion without Slipping",
+          "method": "manual",
+          "native_id": "mech-a-14:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "21745a42cb70faee39c71e272520183dee70367bbad81f68ea064e6fac89c13b",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Obtain the perpendicular moment arm from link length and angle between link and force; zero transmission angle invalidates a force inverse.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Defining Torque",
+          "method": "manual",
+          "native_id": "mech-a-15:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "b53e6629e50da4e36ba9c8abaff8f29cf7770b624b725f053f11fad10df990c5",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Divide concentric axial load by net resisting area, using correct section and load direction; excludes stress concentrations and buckling.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Tensile or Compressive Stress",
+          "method": "manual",
+          "native_id": "mech-a-16:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Uniform prismatic element and small, linear-elastic strain; extension depends on load, length, area and modulus.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Stretching a Rod",
+          "method": "manual",
+          "native_id": "mech-a-17:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Divide transverse force by effective shearing plane area; validate plane count and load split independently.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Shear Stress, Strain, and Modulus",
+          "method": "manual",
+          "native_id": "mech-a-18:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Requires small simple shear, effective thickness, loaded area and shear modulus; excludes fastener slip.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Shear Stress, Strain, and Modulus",
+          "method": "manual",
+          "native_id": "mech-a-19:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Use elongation relative to original gauge length; elastic model and strength checks are independent.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Tensile or Compressive Stress",
+          "method": "manual",
+          "native_id": "mech-a-20:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Sum each point mass times squared distance to the same axis; internal part inertia needs its own model.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Moment of Inertia",
+          "method": "manual",
+          "native_id": "mech-a-21:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "0bb104f8408c9bcccba9eb63cd70ec711085c822e8324a27611c619caad37be2",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Shift mass inertia to a parallel axis using mass and squared perpendicular displacement.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Parallel-Axis Theorem",
+          "method": "manual",
+          "native_id": "mech-a-22:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Add individual inertias referred to a common axis; do not sum unshifted centroidal inertias.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "compound objects",
+          "method": "manual",
+          "native_id": "mech-a-23:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Use the uniform solid disk model only for geometry and density matching its assumptions.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A uniform thin disk about an axis through the center",
+          "method": "manual",
+          "native_id": "mech-a-24:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Requires slender uniform link and a transverse axis through its center; real actuators may need supplier mass properties.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A uniform thin rod with an axis through the center",
+          "method": "manual",
+          "native_id": "mech-a-25:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Use total reflected inertia about the declared axis; applied actuator torque must also overcome external loads.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Applying the Rotational Dynamics Equation",
+          "method": "manual",
+          "native_id": "mech-a-26:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "3d236eadc00ea5d904a123c0fb269fdc00190946451e80f63487f98a06619109",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-7-newtons-second-law-for-rotation"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Use axis-specific inertia and angular speed; kinetic energy alone does not establish braking time or safety.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Rotational Kinetic Energy",
+          "method": "manual",
+          "native_id": "mech-a-27:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "0bb104f8408c9bcccba9eb63cd70ec711085c822e8324a27611c619caad37be2",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Integrate signed applied torque over angular displacement; constant torque is a specific case.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Work for Rotational Motion",
+          "method": "manual",
+          "native_id": "mech-a-28:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "14666f42958842c6b744ae9963cfb7209fd9d490d4bda475e31186086765bfd6",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Use signed torque times angular speed measured on the same shaft and at the same time.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Power for Rotational Motion",
+          "method": "manual",
+          "native_id": "mech-a-29:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "14666f42958842c6b744ae9963cfb7209fd9d490d4bda475e31186086765bfd6",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Use independently relevant static friction coefficient and normal reaction; static friction is bounded rather than fixed at its maximum.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Magnitude of Static Friction",
+          "method": "manual",
+          "native_id": "mech-a-30:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "df653a8526129923ac50036eaf8f3d051e90b36b078a791a834c4b38652298b3",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Estimate sliding friction from kinetic coefficient and normal load in the validated regime, opposing relative slip.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Magnitude of Kinetic Friction",
+          "method": "manual",
+          "native_id": "mech-a-31:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "df653a8526129923ac50036eaf8f3d051e90b36b078a791a834c4b38652298b3",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Integrate axial force along actual travel; account separately for energy losses and transient overload.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Work Done by Forces that Vary",
+          "method": "manual",
+          "native_id": "mech-a-32:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "086469c415cd54323f58510fbc6f2b19e4923fc6770f2cf44f7e6499509013d9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Combine translational center-of-mass and rotational kinetic energies; conservation requires accounting for external work and losses.",
+        "source": {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Conservation of Mechanical Energy in Rolling Motion",
+          "method": "manual",
+          "native_id": "mech-a-33:execution",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "21745a42cb70faee39c71e272520183dee70367bbad81f68ea064e6fac89c13b",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Use basic dynamic rating and equivalent dynamic load in the bearing life model for a ball bearing. Basic rating life is a statistical fatigue measure.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 22, Basic rating life",
+          "method": "manual",
+          "native_id": "mech-a-34:execution",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Convert basic life revolutions at known constant speed. Variable speed requires an independently reviewed operating histogram.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 22, hours for bearings that run at a constant speed",
+          "method": "manual",
+          "native_id": "mech-a-35:execution",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Requires target reliability, lubrication and contamination conditions. Avoid treating the basic life as an adjusted field prediction.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 23, Correction of Basic Rating Life",
+          "method": "manual",
+          "native_id": "mech-a-36:execution",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Resolve bearing radial and axial reactions then select applicable catalog factors for the exact bearing, loading regime and arrangement.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 177, Dynamic Equivalent Load",
+          "method": "manual",
+          "native_id": "mech-a-37:execution",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Use the distinct static equivalent load equation and applicable factors. Evaluate shock and static safety separately from fatigue.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 177, Static Equivalent Load",
+          "method": "manual",
+          "native_id": "mech-a-38:execution",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      },
+      {
+        "decision": "rejected",
+        "reason": "No exact standard adapter and reviewed configuration. Compare shaft and housing shoulder diameters and fillet geometry against the exact bearing row and mounting tolerances.",
+        "source": {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 177, Abutment and Fillet Dimensions",
+          "method": "manual",
+          "native_id": "mech-a-39:execution",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      }
+    ]
+  },
+  "library": "vocabulary",
+  "pack": "EOM-P-520001@1",
+  "purpose": "catalog",
+  "schema_version": "ev2.catalog@1",
+  "terms": [
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520001@1",
+      "reason": "Resolve external forces in a common frame; zero resultant requires static equilibrium and a complete free-body inventory.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "First Equilibrium Condition",
+          "method": "manual",
+          "native_id": "mech-a-1",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Translational equilibrium"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520002@1",
+      "reason": "Balance signed external moments about one declared point; include applied couples.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Second Equilibrium Condition",
+          "method": "manual",
+          "native_id": "mech-a-2",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Rotational equilibrium"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520004@1",
+      "reason": "Solve cable tensions from the attachment angles and external load; a cable cannot carry compression.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A Breaking Tension",
+          "method": "manual",
+          "native_id": "mech-a-4",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "99ec9cc3e4158e97edc20a5abfe775e988534dc6cd4463d42f3192990b178e97",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Inclined cable force components"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520005@1",
+      "reason": "Represent weight using the center of gravity under uniform gravity; include beam self-weight separately from payload.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "The Torque Balance",
+          "method": "manual",
+          "native_id": "mech-a-5",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Distributed mass represented by pivot moment"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520006@1",
+      "reason": "Resolve simultaneous support reactions with declared contact normals, friction basis, and load placement.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A Ladder Resting Against a Wall",
+          "method": "manual",
+          "native_id": "mech-a-6",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Floor and wall support load path"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520007@1",
+      "reason": "Calculate lateral hinge-force couple from the applied moment and known hinge spacing; extra hinges may make loads indeterminate.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces on Door Hinges",
+          "method": "manual",
+          "native_id": "mech-a-7",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Hinge force couple"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520008@1",
+      "reason": "Torque equals force times perpendicular distance, with signed orientation. An offset measured along the link may differ.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Defining Torque",
+          "method": "manual",
+          "native_id": "mech-a-8",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "b53e6629e50da4e36ba9c8abaff8f29cf7770b624b725f053f11fad10df990c5",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Force line of action to torque"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520009@1",
+      "reason": "Sum all signed moments about the same axis and at the same operating state.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Calculating Net Torque",
+          "method": "manual",
+          "native_id": "mech-a-9",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "b53e6629e50da4e36ba9c8abaff8f29cf7770b624b725f053f11fad10df990c5",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Concurrent multi-load torque aggregation"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520010@1",
+      "reason": "Integrate mass-weighted position over a specified density distribution; use a common datum.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Center of Mass of Continuous Objects",
+          "method": "manual",
+          "native_id": "mech-a-10",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "13d4ca765ae8876322cb1af5ea12fcecb6d23c38aff2d4af7212e9fc7e173a7f",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Distributed assembly mass centroid"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520011@1",
+      "reason": "Compute mass-weighted positions of installed modules in one frame; include harness and payload where material.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Calculating the Center of Mass",
+          "method": "manual",
+          "native_id": "mech-a-11",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "13d4ca765ae8876322cb1af5ea12fcecb6d23c38aff2d4af7212e9fc7e173a7f",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Purchased module assembly center of mass"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520013@1",
+      "reason": "Resolve joint reaction from actuator and external load vectors after solving moment balance; transmitted joint load differs from actuator force.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Forces in the Forearm",
+          "method": "manual",
+          "native_id": "mech-a-13",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "cc7d7bd0f1f77c10cc1598cb78d2ab652c3a20be1adf7aded556edc1954fed01",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Pin-joint reaction from applied forces"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520014@1",
+      "reason": "At a constant effective radius and no slip, angular displacement produces proportional linear displacement.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Rolling Motion without Slipping",
+          "method": "manual",
+          "native_id": "mech-a-14",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "21745a42cb70faee39c71e272520183dee70367bbad81f68ea064e6fac89c13b",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Rolling radius to linear travel"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520015@1",
+      "reason": "Obtain the perpendicular moment arm from link length and angle between link and force; zero transmission angle invalidates a force inverse.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Defining Torque",
+          "method": "manual",
+          "native_id": "mech-a-15",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "b53e6629e50da4e36ba9c8abaff8f29cf7770b624b725f053f11fad10df990c5",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Planar linkage transmission angle"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520016@1",
+      "reason": "Divide concentric axial load by net resisting area, using correct section and load direction; excludes stress concentrations and buckling.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Tensile or Compressive Stress",
+          "method": "manual",
+          "native_id": "mech-a-16",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Axial average stress"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520017@1",
+      "reason": "Uniform prismatic element and small, linear-elastic strain; extension depends on load, length, area and modulus.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Stretching a Rod",
+          "method": "manual",
+          "native_id": "mech-a-17",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Elastic axial displacement"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520018@1",
+      "reason": "Divide transverse force by effective shearing plane area; validate plane count and load split independently.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Shear Stress, Strain, and Modulus",
+          "method": "manual",
+          "native_id": "mech-a-18",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Average section shear stress"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520019@1",
+      "reason": "Requires small simple shear, effective thickness, loaded area and shear modulus; excludes fastener slip.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Shear Stress, Strain, and Modulus",
+          "method": "manual",
+          "native_id": "mech-a-19",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Linear elastic shear displacement"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520020@1",
+      "reason": "Use elongation relative to original gauge length; elastic model and strength checks are independent.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Tensile or Compressive Stress",
+          "method": "manual",
+          "native_id": "mech-a-20",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a2a468902cded8255b9530d0110f14968f4c5905edc10445e82a82b1ce395cdc",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Longitudinal strain from gauge readings"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520021@1",
+      "reason": "Sum each point mass times squared distance to the same axis; internal part inertia needs its own model.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Moment of Inertia",
+          "method": "manual",
+          "native_id": "mech-a-21",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "0bb104f8408c9bcccba9eb63cd70ec711085c822e8324a27611c619caad37be2",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Lumped rotary inertia"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520022@1",
+      "reason": "Shift mass inertia to a parallel axis using mass and squared perpendicular displacement.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Parallel-Axis Theorem",
+          "method": "manual",
+          "native_id": "mech-a-22",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Shift inertia from centroidal axis"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520023@1",
+      "reason": "Add individual inertias referred to a common axis; do not sum unshifted centroidal inertias.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "compound objects",
+          "method": "manual",
+          "native_id": "mech-a-23",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Aggregate distributed component inertias"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520024@1",
+      "reason": "Use the uniform solid disk model only for geometry and density matching its assumptions.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A uniform thin disk about an axis through the center",
+          "method": "manual",
+          "native_id": "mech-a-24",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Thin disk axial inertia"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520025@1",
+      "reason": "Requires slender uniform link and a transverse axis through its center; real actuators may need supplier mass properties.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "A uniform thin rod with an axis through the center",
+          "method": "manual",
+          "native_id": "mech-a-25",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "a8ee3a24463a58f68d91d7a15b5196beb5c6add9e0952340c2839fa3be2888e9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Uniform slender link transverse inertia"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520026@1",
+      "reason": "Use total reflected inertia about the declared axis; applied actuator torque must also overcome external loads.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Applying the Rotational Dynamics Equation",
+          "method": "manual",
+          "native_id": "mech-a-26",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "3d236eadc00ea5d904a123c0fb269fdc00190946451e80f63487f98a06619109",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-7-newtons-second-law-for-rotation"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Fixed-axis net torque from angular acceleration"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520027@1",
+      "reason": "Use axis-specific inertia and angular speed; kinetic energy alone does not establish braking time or safety.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Rotational Kinetic Energy",
+          "method": "manual",
+          "native_id": "mech-a-27",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "0bb104f8408c9bcccba9eb63cd70ec711085c822e8324a27611c619caad37be2",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Rotating assembly kinetic energy"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520028@1",
+      "reason": "Integrate signed applied torque over angular displacement; constant torque is a specific case.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Work for Rotational Motion",
+          "method": "manual",
+          "native_id": "mech-a-28",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "14666f42958842c6b744ae9963cfb7209fd9d490d4bda475e31186086765bfd6",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Torque work over angular travel"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520029@1",
+      "reason": "Use signed torque times angular speed measured on the same shaft and at the same time.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Power for Rotational Motion",
+          "method": "manual",
+          "native_id": "mech-a-29",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "14666f42958842c6b744ae9963cfb7209fd9d490d4bda475e31186086765bfd6",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Shaft mechanical power at shared operating point"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520030@1",
+      "reason": "Use independently relevant static friction coefficient and normal reaction; static friction is bounded rather than fixed at its maximum.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Magnitude of Static Friction",
+          "method": "manual",
+          "native_id": "mech-a-30",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "df653a8526129923ac50036eaf8f3d051e90b36b078a791a834c4b38652298b3",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Traction capacity before slip"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520031@1",
+      "reason": "Estimate sliding friction from kinetic coefficient and normal load in the validated regime, opposing relative slip.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Magnitude of Kinetic Friction",
+          "method": "manual",
+          "native_id": "mech-a-31",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "df653a8526129923ac50036eaf8f3d051e90b36b078a791a834c4b38652298b3",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Sliding friction load"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520032@1",
+      "reason": "Integrate axial force along actual travel; account separately for energy losses and transient overload.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Work Done by Forces that Vary",
+          "method": "manual",
+          "native_id": "mech-a-32",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "086469c415cd54323f58510fbc6f2b19e4923fc6770f2cf44f7e6499509013d9",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Linear actuator work over a stroke"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520033@1",
+      "reason": "Combine translational center-of-mass and rotational kinetic energies; conservation requires accounting for external work and losses.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "CC BY-NC-SA 4.0, citation only; no source content redistributed",
+          "locator": "Conservation of Mechanical Energy in Rolling Motion",
+          "method": "manual",
+          "native_id": "mech-a-33",
+          "revision": "University Physics Volume 1, online snapshot, exact bytes below",
+          "sha256": "21745a42cb70faee39c71e272520183dee70367bbad81f68ea064e6fac89c13b",
+          "uri": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Rolling translation plus rotation energy"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520034@1",
+      "reason": "Use basic dynamic rating and equivalent dynamic load in the bearing life model for a ball bearing. Basic rating life is a statistical fatigue measure.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 22, Basic rating life",
+          "method": "manual",
+          "native_id": "mech-a-34",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Ball bearing dynamic rating and fatigue life"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520035@1",
+      "reason": "Convert basic life revolutions at known constant speed. Variable speed requires an independently reviewed operating histogram.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 22, hours for bearings that run at a constant speed",
+          "method": "manual",
+          "native_id": "mech-a-35",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Bearing revolutions to service hours"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520036@1",
+      "reason": "Requires target reliability, lubrication and contamination conditions. Avoid treating the basic life as an adjusted field prediction.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 23, Correction of Basic Rating Life",
+          "method": "manual",
+          "native_id": "mech-a-36",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Bearing reliability and operating life adjustment"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520037@1",
+      "reason": "Resolve bearing radial and axial reactions then select applicable catalog factors for the exact bearing, loading regime and arrangement.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 177, Dynamic Equivalent Load",
+          "method": "manual",
+          "native_id": "mech-a-37",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Combined radial and thrust bearing fatigue load"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520038@1",
+      "reason": "Use the distinct static equivalent load equation and applicable factors. Evaluate shock and static safety separately from fatigue.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 177, Static Equivalent Load",
+          "method": "manual",
+          "native_id": "mech-a-38",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Combined radial and thrust bearing static load"
+    },
+    {
+      "candidates": [],
+      "language": "en",
+      "pin": "EOM-T-520039@1",
+      "reason": "Compare shaft and housing shoulder diameters and fillet geometry against the exact bearing row and mounting tolerances.",
+      "reviewer": "Builder scope disposition; reference only.",
+      "source_unit": "reference-only",
+      "sources": [
+        {
+          "license": "NSK manufacturer reference only; original withheld",
+          "locator": "Physical PDF page 177, Abutment and Fillet Dimensions",
+          "method": "manual",
+          "native_id": "mech-a-39",
+          "revision": "CAT. No. E1103d 2025 B-10 (internal PDF metadata; URL filename differs)",
+          "sha256": "504803cbf5c65ea990d2971c2cf26424aebac2cb14318d4a122baa68c4dec86c",
+          "uri": "https://www.nsk.com/content/dam/nsk/common/catalogs/ctrgPdf/bearings/e1103b.pdf"
+        }
+      ],
+      "state": "out_of_scope",
+      "token": "Bearing seating and shaft shoulder compatibility"
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+[
+  {
+    "source": "12-1-conditions-for-static-equilibrium",
+    "anchor": "First Equilibrium Condition",
+    "family": "statics",
+    "title": "Translational equilibrium",
+    "basis": "Resolve external forces in a common frame; zero resultant requires static equilibrium and a complete free-body inventory."
+  },
+  {
+    "source": "12-1-conditions-for-static-equilibrium",
+    "anchor": "Second Equilibrium Condition",
+    "family": "statics",
+    "title": "Rotational equilibrium",
+    "basis": "Balance signed external moments about one declared point; include applied couples."
+  },
+  {
+    "source": "12-1-conditions-for-static-equilibrium",
+    "anchor": "Center of Gravity of a Car",
+    "family": "statics",
+    "title": "Vertical reaction from reviewed complement load",
+    "basis": "Given total downward load and externally reviewed upward opposite reaction, compute complement. A negative signed output flags possible contact loss; check unilateral support separately.",
+    "operator": "difference",
+    "scope_basis": "vertical equilibrium with independently reviewed opposite support reaction",
+    "roles": [
+      [
+        "a",
+        "N",
+        "signed",
+        "bindings"
+      ],
+      [
+        "b",
+        "N",
+        "signed",
+        "bindings"
+      ],
+      [
+        "out",
+        "N",
+        "signed",
+        "outputs"
+      ]
+    ],
+    "oracle": {
+      "good": [
+        [
+          "120",
+          "130"
+        ],
+        [
+          "70",
+          "80"
+        ],
+        [
+          "40",
+          "60"
+        ]
+      ],
+      "boundary": [
+        [
+          "100",
+          "100"
+        ],
+        [
+          "100",
+          "100"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "negative": [
+        [
+          "80",
+          "80"
+        ],
+        [
+          "100",
+          "100"
+        ],
+        [
+          "-20",
+          "-20"
+        ]
+      ]
+    }
+  },
+  {
+    "source": "12-1-conditions-for-static-equilibrium",
+    "anchor": "A Breaking Tension",
+    "family": "statics",
+    "title": "Inclined cable force components",
+    "basis": "Solve cable tensions from the attachment angles and external load; a cable cannot carry compression."
+  },
+  {
+    "source": "12-2-examples-of-static-equilibrium",
+    "anchor": "The Torque Balance",
+    "family": "statics",
+    "title": "Distributed mass represented by pivot moment",
+    "basis": "Represent weight using the center of gravity under uniform gravity; include beam self-weight separately from payload."
+  },
+  {
+    "source": "12-2-examples-of-static-equilibrium",
+    "anchor": "A Ladder Resting Against a Wall",
+    "family": "statics",
+    "title": "Floor and wall support load path",
+    "basis": "Resolve simultaneous support reactions with declared contact normals, friction basis, and load placement."
+  },
+  {
+    "source": "12-2-examples-of-static-equilibrium",
+    "anchor": "Forces on Door Hinges",
+    "family": "statics",
+    "title": "Hinge force couple",
+    "basis": "Calculate lateral hinge-force couple from the applied moment and known hinge spacing; extra hinges may make loads indeterminate."
+  },
+  {
+    "source": "10-6-torque",
+    "anchor": "Defining Torque",
+    "family": "statics",
+    "title": "Force line of action to torque",
+    "basis": "Torque equals force times perpendicular distance, with signed orientation. An offset measured along the link may differ."
+  },
+  {
+    "source": "10-6-torque",
+    "anchor": "Calculating Net Torque",
+    "family": "statics",
+    "title": "Concurrent multi-load torque aggregation",
+    "basis": "Sum all signed moments about the same axis and at the same operating state."
+  },
+  {
+    "source": "9-6-center-of-mass",
+    "anchor": "Center of Mass of Continuous Objects",
+    "family": "statics",
+    "title": "Distributed assembly mass centroid",
+    "basis": "Integrate mass-weighted position over a specified density distribution; use a common datum."
+  },
+  {
+    "source": "9-6-center-of-mass",
+    "anchor": "Calculating the Center of Mass",
+    "family": "statics",
+    "title": "Purchased module assembly center of mass",
+    "basis": "Compute mass-weighted positions of installed modules in one frame; include harness and payload where material."
+  },
+  {
+    "source": "12-2-examples-of-static-equilibrium",
+    "anchor": "Forces in the Forearm",
+    "family": "joints",
+    "title": "Axial actuator force from reviewed positive lever gain",
+    "basis": "Use a separately reviewed load-arm to actuator-arm ratio at the declared pose. No geometry derivation or joint, stroke, or load capacity is implied.",
+    "operator": "fulcrum",
+    "scope_basis": "fixed pose and positive independently reviewed force gain under static moment balance",
+    "roles": [
+      [
+        "force",
+        "N",
+        "absolute",
+        "bindings"
+      ],
+      [
+        "ratio",
+        "1",
+        "absolute",
+        "bindings"
+      ],
+      [
+        "out",
+        "N",
+        "absolute",
+        "outputs"
+      ]
+    ],
+    "oracle": {
+      "good": [
+        [
+          "100",
+          "110"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "200",
+          "330"
+        ]
+      ],
+      "boundary": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "2"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "negative": [
+        [
+          "100",
+          "100"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        null
+      ]
+    }
+  },
+  {
+    "source": "12-2-examples-of-static-equilibrium",
+    "anchor": "Forces in the Forearm",
+    "family": "joints",
+    "title": "Pin-joint reaction from applied forces",
+    "basis": "Resolve joint reaction from actuator and external load vectors after solving moment balance; transmitted joint load differs from actuator force."
+  },
+  {
+    "source": "11-1-rolling-motion",
+    "anchor": "Rolling Motion without Slipping",
+    "family": "joints",
+    "title": "Rolling radius to linear travel",
+    "basis": "At a constant effective radius and no slip, angular displacement produces proportional linear displacement."
+  },
+  {
+    "source": "10-6-torque",
+    "anchor": "Defining Torque",
+    "family": "joints",
+    "title": "Planar linkage transmission angle",
+    "basis": "Obtain the perpendicular moment arm from link length and angle between link and force; zero transmission angle invalidates a force inverse."
+  },
+  {
+    "source": "12-3-stress-strain-and-elastic-modulus",
+    "anchor": "Tensile or Compressive Stress",
+    "family": "mounts",
+    "title": "Axial average stress",
+    "basis": "Divide concentric axial load by net resisting area, using correct section and load direction; excludes stress concentrations and buckling."
+  },
+  {
+    "source": "12-3-stress-strain-and-elastic-modulus",
+    "anchor": "Stretching a Rod",
+    "family": "mounts",
+    "title": "Elastic axial displacement",
+    "basis": "Uniform prismatic element and small, linear-elastic strain; extension depends on load, length, area and modulus."
+  },
+  {
+    "source": "12-3-stress-strain-and-elastic-modulus",
+    "anchor": "Shear Stress, Strain, and Modulus",
+    "family": "mounts",
+    "title": "Average section shear stress",
+    "basis": "Divide transverse force by effective shearing plane area; validate plane count and load split independently."
+  },
+  {
+    "source": "12-3-stress-strain-and-elastic-modulus",
+    "anchor": "Shear Stress, Strain, and Modulus",
+    "family": "mounts",
+    "title": "Linear elastic shear displacement",
+    "basis": "Requires small simple shear, effective thickness, loaded area and shear modulus; excludes fastener slip."
+  },
+  {
+    "source": "12-3-stress-strain-and-elastic-modulus",
+    "anchor": "Tensile or Compressive Stress",
+    "family": "mounts",
+    "title": "Longitudinal strain from gauge readings",
+    "basis": "Use elongation relative to original gauge length; elastic model and strength checks are independent."
+  },
+  {
+    "source": "10-4-moment-of-inertia-and-rotational-kinetic-energy",
+    "anchor": "Moment of Inertia",
+    "family": "dynamics",
+    "title": "Lumped rotary inertia",
+    "basis": "Sum each point mass times squared distance to the same axis; internal part inertia needs its own model."
+  },
+  {
+    "source": "10-5-calculating-moments-of-inertia",
+    "anchor": "Parallel-Axis Theorem",
+    "family": "dynamics",
+    "title": "Shift inertia from centroidal axis",
+    "basis": "Shift mass inertia to a parallel axis using mass and squared perpendicular displacement."
+  },
+  {
+    "source": "10-5-calculating-moments-of-inertia",
+    "anchor": "compound objects",
+    "family": "dynamics",
+    "title": "Aggregate distributed component inertias",
+    "basis": "Add individual inertias referred to a common axis; do not sum unshifted centroidal inertias."
+  },
+  {
+    "source": "10-5-calculating-moments-of-inertia",
+    "anchor": "A uniform thin disk about an axis through the center",
+    "family": "dynamics",
+    "title": "Thin disk axial inertia",
+    "basis": "Use the uniform solid disk model only for geometry and density matching its assumptions."
+  },
+  {
+    "source": "10-5-calculating-moments-of-inertia",
+    "anchor": "A uniform thin rod with an axis through the center",
+    "family": "dynamics",
+    "title": "Uniform slender link transverse inertia",
+    "basis": "Requires slender uniform link and a transverse axis through its center; real actuators may need supplier mass properties."
+  },
+  {
+    "source": "10-7-newtons-second-law-for-rotation",
+    "anchor": "Applying the Rotational Dynamics Equation",
+    "family": "dynamics",
+    "title": "Fixed-axis net torque from angular acceleration",
+    "basis": "Use total reflected inertia about the declared axis; applied actuator torque must also overcome external loads."
+  },
+  {
+    "source": "10-4-moment-of-inertia-and-rotational-kinetic-energy",
+    "anchor": "Rotational Kinetic Energy",
+    "family": "dynamics",
+    "title": "Rotating assembly kinetic energy",
+    "basis": "Use axis-specific inertia and angular speed; kinetic energy alone does not establish braking time or safety."
+  },
+  {
+    "source": "10-8-work-and-power-for-rotational-motion",
+    "anchor": "Work for Rotational Motion",
+    "family": "dynamics",
+    "title": "Torque work over angular travel",
+    "basis": "Integrate signed applied torque over angular displacement; constant torque is a specific case."
+  },
+  {
+    "source": "10-8-work-and-power-for-rotational-motion",
+    "anchor": "Power for Rotational Motion",
+    "family": "dynamics",
+    "title": "Shaft mechanical power at shared operating point",
+    "basis": "Use signed torque times angular speed measured on the same shaft and at the same time."
+  },
+  {
+    "source": "6-2-friction",
+    "anchor": "Magnitude of Static Friction",
+    "family": "dynamics",
+    "title": "Traction capacity before slip",
+    "basis": "Use independently relevant static friction coefficient and normal reaction; static friction is bounded rather than fixed at its maximum."
+  },
+  {
+    "source": "6-2-friction",
+    "anchor": "Magnitude of Kinetic Friction",
+    "family": "dynamics",
+    "title": "Sliding friction load",
+    "basis": "Estimate sliding friction from kinetic coefficient and normal load in the validated regime, opposing relative slip."
+  },
+  {
+    "source": "7-1-work",
+    "anchor": "Work Done by Forces that Vary",
+    "family": "dynamics",
+    "title": "Linear actuator work over a stroke",
+    "basis": "Integrate axial force along actual travel; account separately for energy losses and transient overload."
+  },
+  {
+    "source": "11-1-rolling-motion",
+    "anchor": "Conservation of Mechanical Energy in Rolling Motion",
+    "family": "dynamics",
+    "title": "Rolling translation plus rotation energy",
+    "basis": "Combine translational center-of-mass and rotational kinetic energies; conservation requires accounting for external work and losses."
+  },
+  {
+    "source": "nsk-e1103d",
+    "page": 22,
+    "anchor": "Basic rating life",
+    "title": "Ball bearing dynamic rating and fatigue life",
+    "basis": "Use basic dynamic rating and equivalent dynamic load in the bearing life model for a ball bearing. Basic rating life is a statistical fatigue measure.",
+    "family": "mounts"
+  },
+  {
+    "source": "nsk-e1103d",
+    "page": 22,
+    "anchor": "hours for bearings that run at a constant speed",
+    "title": "Bearing revolutions to service hours",
+    "basis": "Convert basic life revolutions at known constant speed. Variable speed requires an independently reviewed operating histogram.",
+    "family": "mounts"
+  },
+  {
+    "source": "nsk-e1103d",
+    "page": 23,
+    "anchor": "Correction of Basic Rating Life",
+    "title": "Bearing reliability and operating life adjustment",
+    "basis": "Requires target reliability, lubrication and contamination conditions. Avoid treating the basic life as an adjusted field prediction.",
+    "family": "mounts"
+  },
+  {
+    "source": "nsk-e1103d",
+    "page": 177,
+    "anchor": "Dynamic Equivalent Load",
+    "title": "Combined radial and thrust bearing fatigue load",
+    "basis": "Resolve bearing radial and axial reactions then select applicable catalog factors for the exact bearing, loading regime and arrangement.",
+    "family": "mounts"
+  },
+  {
+    "source": "nsk-e1103d",
+    "page": 177,
+    "anchor": "Static Equivalent Load",
+    "title": "Combined radial and thrust bearing static load",
+    "basis": "Use the distinct static equivalent load equation and applicable factors. Evaluate shock and static safety separately from fatigue.",
+    "family": "mounts"
+  },
+  {
+    "source": "nsk-e1103d",
+    "page": 177,
+    "anchor": "Abutment and Fillet Dimensions",
+    "title": "Bearing seating and shaft shoulder compatibility",
+    "basis": "Compare shaft and housing shoulder diameters and fillet geometry against the exact bearing row and mounting tolerances.",
+    "family": "mounts"
+  }
+]
